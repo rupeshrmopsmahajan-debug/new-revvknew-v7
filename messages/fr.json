@@ -1,0 +1,1479 @@
+{
+  "Meta": {
+    "title": "Revvknew",
+    "description": "Your site description"
+  },
+  "Home": {
+    "title": "This is Home",
+    "description": "An unexpected error occurred. Please try again."
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "body": "The page you are looking for may have moved, changed its address, or is temporarily unavailable.",
+    "home": "Return Home",
+    "back": "Go Back"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "Header": {
+    "accessibility": {
+      "mainNavigation": "Main",
+      "mobileNavigation": "Mobile",
+      "home": "Home",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "navigation": {
+      "expertise": "Expertise",
+      "methodologies": "Methodologies",
+      "verticals": "Verticals",
+      "impact": "impact",
+      "studio": "Our studio"
+    },
+    "buttons": {
+      "bookCall": "Let's talk"
+    },
+    "Expertise": {
+      "columns": [
+        {
+          "title": "Lead Generation",
+          "links": [
+            {
+              "label": "BANT Lead Gen",
+              "href": "/expertise/bant-lead-gen"
+            },
+            {
+              "label": "Executive Appointments",
+              "href": "/expertise/executive-appointments"
+            },
+            {
+              "label": "SQL Generation",
+              "href": "/expertise/sql-generation"
+            },
+            {
+              "label": "Custom List Building",
+              "href": "/expertise/custom-list-building"
+            },
+            {
+              "label": "Data Enrichment",
+              "href": "/expertise/data-enrichment"
+            },
+            {
+              "label": "Data Profiling",
+              "href": "/expertise/data-profiling"
+            }
+          ]
+        },
+        {
+          "title": "ABM & Targeting",
+          "links": [
+            {
+              "label": "ABM Strategy",
+              "href": "/expertise/abm-strategy"
+            },
+            {
+              "label": "Intent Data Syndication",
+              "href": "/expertise/intent-data-syndication"
+            },
+            {
+              "label": "Intent Mapping",
+              "href": "/expertise/intent-mapping"
+            },
+            {
+              "label": "B2B Targeting",
+              "href": "/expertise/b2b-targeting"
+            },
+            {
+              "label": "Demand Orchestration",
+              "href": "/expertise/demand-orchestration"
+            },
+            {
+              "label": "Funnel Acceleration",
+              "href": "/expertise/funnel-acceleration"
+            }
+          ]
+        },
+        {
+          "title": "Digital Marketing",
+          "links": [
+            {
+              "label": "Content Syndication",
+              "href": "/expertise/content-syndication"
+            },
+            {
+              "label": "Email Marketing",
+              "href": "/expertise/email-marketing"
+            },
+            {
+              "label": "Paid Social",
+              "href": "/expertise/paid-social"
+            },
+            {
+              "label": "Programmatic Display",
+              "href": "/expertise/programmatic-display"
+            },
+            {
+              "label": "YouTube Growth",
+              "href": "/expertise/youtube-growth"
+            },
+            {
+              "label": "Multilingual Campaigns",
+              "href": "/expertise/multilingual-campaign"
+            }
+          ]
+        },
+        {
+          "title": "Market Intelligence",
+          "links": [
+            {
+              "label": "Market Research",
+              "href": "/expertise/market-research"
+            },
+            {
+              "label": "Survey Intelligence",
+              "href": "/expertise/survey-intelligence"
+            },
+            {
+              "label": "Performance Analytics",
+              "href": "/expertise/performance-analytics"
+            },
+            {
+              "label": "CRM Integration",
+              "href": "/expertise/crm-integration"
+            },
+            {
+              "label": "Webinar Management",
+              "href": "/expertise/webinar-management"
+            },
+            {
+              "label": "Event Registrations",
+              "href": "/expertise/event-registrations"
+            }
+          ]
+        }
+      ],
+      "buttons": {
+        "browseAllFeatures": "Explore our expertise",
+        "buildingNext": "Where B2B growth is heading",
+        "tryItOut": "Get in touch"
+      },
+      "media": {
+        "image": "/header/expertise-banner-1.webp",
+        "imageAlt": "Revvknew Media",
+        "title": "Building Smarter B2B Growth Through Data, Content and AI"
+      }
+    },
+    "Impact": {
+      "resourceCenter": {
+        "image": "/header/impact-banner-1.webp",
+        "imageAlt": "",
+        "title": "Client Success Stories",
+        "description": "Real enterprise results. Real revenue impact.",
+        "button": "Explore insights"
+      },
+      "exploreTitle": "Explore",
+      "explore": [
+        {
+          "label": "Industry Blogs",
+          "description": "Expert insights. Trends. Practical growth ideas.",
+          "href": "/blogs"
+        },
+        {
+          "label": "Research Reports",
+          "description": "Market intelligence. Data-backed business insights.",
+          "href": "/research"
+        },
+        {
+          "label": "Strategic Whitepapers",
+          "description": "In-depth analysis. Actionable business guidance.",
+          "href": "/whitepapers"
+        },
+        {
+          "label": "ROI & Value Tools",
+          "description": "Measure ROI. Calculate potential business value.",
+          "href": "/tools"
+        },
+        {
+          "label": "Agency Partner Portal",
+          "description": "Resources, assets, and tools for agency partners.",
+          "href": "/media-kit",
+          "external": true
+        }
+      ],
+      "updates": [
+        {
+          "title": "Enterprise Financial",
+          "description": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows.",
+          "href": "/casestudies/north-american-financial-services-provider-increases-engagement-by-51-through-automated-engagement-workflows",
+          "image": "/header/impact-banner-2.webp",
+          "imageAlt": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows."
+        },
+        {
+          "title": "Asia-Pacific Healthcare",
+          "description": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy.",
+          "href": "/casestudies/asia-pacific-healthcare-organization-improves-lead-conversion-by-34-through-funnel-aligned-video-strategy",
+          "image": "/header/impact-banner-3.webp",
+          "imageAlt": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy."
+        }
+      ]
+    },
+    "Methodologies": {
+      "columns": [
+        {
+          "title": "Media Methodologies",
+          "items": [
+            {
+              "key": "videoIntentSequencing",
+              "label": "Video Intent Sequencing",
+              "description": "Turn viewers into verified leads with multi-step YouTube engagement workflows.",
+              "icon": "helpCircle",
+              "href": "/methodologies/video-intent-sequencing"
+            },
+            {
+              "key": "paidSocialOptimization",
+              "label": "Paid Social Optimization",
+              "description": "Reduce cost-per-lead on LinkedIn, Meta, and TikTok with intent-based audience targeting.",
+              "icon": "gripVertical",
+              "href": "/methodologies/paid-social-optimization"
+            },
+            {
+              "key": "whiteLabelReporting",
+              "label": "White-Label Reporting",
+              "description": "Deliver client-ready campaign dashboards with your branding and no external logos.",
+              "icon": "chartBar",
+              "href": "/methodologies/white-label-reporting"
+            },
+            {
+              "key": "webinarAcceleration",
+              "label": "Webinar Acceleration",
+              "description": "Recognize real-time buying signals across every stage of the customer journey.",
+              "icon": "share",
+              "href": "/methodologies/webinar-acceleration"
+            }
+          ]
+        },
+        {
+          "title": "Enterprise Methodologies",
+          "items": [
+            {
+              "key": "inMarketMQLConversion",
+              "label": "In-Market MQL Conversion",
+              "description": "Spot in-market buyers early and convert them into MQLs.",
+              "icon": "stack2",
+              "href": "/methodologies/in-market-mql-conversion"
+            },
+            {
+              "key": "banttoSQLTransition",
+              "label": "BANT-to-SQL Transition",
+              "description": "Convert verified buyers into sales-accepted leads via scoring.",
+              "icon": "code",
+              "href": "/methodologies/bant-to-sql-transition"
+            },
+            {
+              "key": "abmAccountExpansion",
+              "label": "ABM Account Expansion",
+              "description": "Expand enterprise accounts using intent and multichannel outreach.",
+              "icon": "trendingUp",
+              "href": "/methodologies/abm-account-expansion"
+            },
+            {
+              "key": "predictiveDataEnrichment",
+              "label": "Predictive Data Enrichment",
+              "description": "Predict buyer intent using 87+ signals and real-time alerts.",
+              "icon": "components",
+              "href": "/methodologies/predictive-data-enrichment"
+            },
+            {
+              "key": "globalMarketHarmonization",
+              "label": "Global Market Harmonization",
+              "description": "Coordinate campaigns across regions and languages.",
+              "icon": "components",
+              "href": "/methodologies/global-market-harmonization"
+            }
+          ]
+        },
+        {
+          "title": "",
+          "items": [
+            {
+              "key": "about",
+              "label": "Behind the signal",
+              "description": "Meet the team building the future of buyer intelligence",
+              "icon": "list",
+              "href": "/our-studio"
+            },
+            {
+              "key": "contact",
+              "label": "Drop us a line",
+              "description": "Questions, demos, or partnerships; we're here to help",
+              "icon": "chevronRight",
+              "href": "/contact-us"
+            }
+          ]
+        }
+      ],
+      "media": {
+        "image": "/header/methodologies-banner-1.webp",
+        "imageAlt": "banner",
+        "title": "Cutting internal lead processing expenditure workflows by 52%.",
+        "href": "/casestudies/north-american-financial-institution-optimization"
+      }
+    },
+    "Verticals": {
+      "productsTitle": "Industries",
+      "products": [
+        {
+          "key": "billing",
+          "label": "Technology & Emerging SaaS",
+          "description": "Reach the decision-makers shaping technology",
+          "icon": "creditCard",
+          "href": "/verticals/technology-and-emerging-saas"
+        },
+        {
+          "key": "collections",
+          "label": "FinTech & Financial Services",
+          "description": "Connect with buyers across financial services",
+          "icon": "calendarCheck",
+          "href": "/verticals/finTech-and-financial-services"
+        },
+        {
+          "key": "revenueRecognition",
+          "label": "Healthcare & Life Sciences",
+          "description": "Build meaningful connections across complex industries",
+          "icon": "chartBar",
+          "href": "/verticals/finTech-and-financial-services"
+        },
+        {
+          "key": "reporting",
+          "label": "Life Sciences & Healthcare",
+          "description": "Patient privacy and engagement can coexist.",
+          "icon": "fileText",
+          "href": "/verticals/life-sciences-and-healthcare"
+        },
+        {
+          "key": "payments",
+          "label": "Retail & Consumer Goods",
+          "description": "Performance improves when strategy and execution align.",
+          "icon": "cashBanknote",
+          "href": "/verticals/retail-and-consumer-goods"
+        }
+      ],
+      "platform": [
+        {
+          "label": "Real Estate & Infrastructure",
+          "description": "Markets move fast. Your data should too.",
+          "href": "/verticals/real-astate-and-infrastructure"
+        },
+        {
+          "label": "Manufacturing & Industrials",
+          "description": "Multi-market complexity handled at scale.",
+          "href": "/verticals/manufacturing-and-industrials"
+        },
+        {
+          "label": "Public & Philanthropic",
+          "description": "Long decision cycles require precision and timing.",
+          "href": "/verticals/public-philanthropic"
+        }
+      ],
+      "guide": {
+        "eyebrow": "Brand Assets",
+        "title": "Media & Press Kit",
+        "button": "Access kit",
+        "href": "/media-kit"
+      },
+      "cards": [
+        {
+          "title": "Enterprise Financial",
+          "description": "North American Financial Institution Optimization",
+          "image": "/header/vertical-banner-1.webp",
+          "imageAlt": "North American Financial Institution Optimization",
+          "href": "/casestudies/north-american-financial-institution-optimization"
+        },
+        {
+          "title": "Enterprise IT",
+          "description": "RegTech Company Increases SQL Growth by +210% Through ABM.",
+          "image": "/header/vertical-banner-2.webp",
+          "imageAlt": "RegTech Company Increases SQL Growth by +210% Through ABM.",
+          "href": "/casestudies/regtech-company-increases-sql-growth-by-210-through-abm"
+        }
+      ]
+    }
+  },
+  "Footer": {
+    "homeAriaLabel": "Go to homepage",
+    "description": "B2B marketing, data intelligence and media solutions for brands building meaningful growth.",
+    "email": "njagani@revvknew.com",
+    "headings": {
+      "social": "Follow us",
+      "askAI": "Ask AI about us",
+      "mediaProperties": "Explore our media properties"
+    },
+    "navigation": {
+      "desktop": "Footer",
+      "mobile": "Footer mobile"
+    },
+    "linkGroups": {
+      "expertise": {
+        "title": "Expertise",
+        "links": {
+          "bantLeadGen": {
+            "label": "B2B Lead Generation",
+            "href": "#bant-lead-gen"
+          },
+          "executiveAppointments": {
+            "label": "Account-Based Marketing",
+            "href": "#executive-appointments"
+          },
+          "sqlGeneration": {
+            "label": "Lead Qualification",
+            "href": "#sql-generation"
+          },
+          "contentSyndication": {
+            "label": "Content Syndication",
+            "href": "#content-syndication"
+          },
+          "emailMarketing": {
+            "label": "Email Marketing",
+            "href": "#email-marketing"
+          }
+        }
+      },
+      "methodologies": {
+        "title": "Methodologies",
+        "links": {
+          "paidSocialOptimization": {
+            "label": "Marketing Intelligence",
+            "href": "#paid-social-optimization"
+          },
+          "whiteLabelReporting": {
+            "label": "Marketing Analytics",
+            "href": "#white-label-reporting"
+          },
+          "webinarAcceleration": {
+            "label": "Webinar Marketing",
+            "href": "#webinar-acceleration"
+          },
+          "inMarketMqlConversion": {
+            "label": "Buyer Intent Strategy",
+            "href": "#in-market-mql-conversion"
+          },
+          "abmAccountExpansion": {
+            "label": "ABM Account Expansion",
+            "href": "#abm-account-expansion"
+          }
+        }
+      },
+      "verticals": {
+        "title": "Industries",
+        "links": {
+          "technologySaas": {
+            "label": "Technology & SaaS",
+            "href": "#tech-saas"
+          },
+          "fintechFinancialServices": {
+            "label": "FinTech & Financial Services",
+            "href": "#fintech"
+          },
+          "lifeSciencesHealthcare": {
+            "label": "Life Sciences & Healthcare",
+            "href": "#life-sciences"
+          },
+          "retailConsumerGoods": {
+            "label": "Retail & Consumer Goods",
+            "href": "#retail"
+          },
+          "manufacturingIndustrials": {
+            "label": "Manufacturing & Industrials",
+            "href": "#manufacturing"
+          }
+        }
+      },
+      "company": {
+        "title": "Company",
+        "links": {
+          "ourStudio": {
+            "label": "About Revknew",
+            "href": "#our-studio"
+          },
+          "growthScience": {
+            "label": "B2B Growth Insights",
+            "href": "#growth-science"
+          },
+          "clientSuccessStories": {
+            "label": "Our Media Network",
+            "href": "#client-success-stories"
+          },
+          "roiValueTools": {
+            "label": "Marketing Resources",
+            "href": "#roi-value-tools"
+          },
+          "complianceOutcomes": {
+            "label": "Contact & Enquiries",
+            "href": "#compliance-outcomes"
+          }
+        }
+      }
+    },
+    "socialLinks": {
+      "linkedin": {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com"
+      },
+      "instagram": {
+        "label": "Instagram",
+        "href": "https://instagram.com"
+      },
+      "x": {
+        "label": "X",
+        "href": "https://x.com"
+      },
+      "facebook": {
+        "label": "Facebook",
+        "href": "https://facebook.com"
+      },
+      "youtube": {
+        "label": "YouTube",
+        "href": "https://youtube.com"
+      }
+    },
+    "askAiPrompt": "Tell me about Revvknew Media and their B2B demand generation and media solutions.",
+    "askAiLinks": {
+      "claude": {
+        "label": "Claude",
+        "href": "https://claude.ai/new?q=",
+        "icon": "/logo/ai-icons/claude-ai-icon.svg",
+        "invertInDark": false
+      },
+      "chatgpt": {
+        "label": "ChatGPT",
+        "href": "https://chatgpt.com/?q=",
+        "icon": "/logo/ai-icons/chatgpt-icon.svg",
+        "invertInDark": true
+      },
+      "gemini": {
+        "label": "Gemini",
+        "href": "https://gemini.google.com/app?q=",
+        "icon": "/logo/ai-icons/google-gemini-icon.svg",
+        "invertInDark": false
+      }
+    },
+    "mediaProperties": {
+      "artificialIntelligenceInTech": {
+        "name": "Artificial Intelligence in Tech",
+        "href": "https://artificialintech.com",
+        "logo": "artificialintech.svg",
+        "scale": 1.5
+      },
+      "cxoTechHub": {
+        "name": "CXO Tech Hub",
+        "href": "https://cxotechhub.com",
+        "logo": "cxotechhub.svg",
+        "scale": 1
+      },
+      "dataCenterAllianz": {
+        "name": "Data Center Allianz",
+        "href": "https://datacenterallianz.com",
+        "logo": "datacenterallianz.svg",
+        "scale": 1
+      },
+      "digitalTechnologi": {
+        "name": "Digital Technologi",
+        "href": "https://digitaltechnologi.com",
+        "logo": "digitaltechnologi.svg",
+        "scale": 1.25
+      },
+      "finTechVire": {
+        "name": "FinTech Vire",
+        "href": "https://fintechvire.com",
+        "logo": "fintechvire.svg",
+        "scale": 0.75
+      },
+      "marTechAvenue": {
+        "name": "MarTech Avenue",
+        "href": "https://martechavenue.com",
+        "logo": "martechavenue.svg",
+        "scale": 1
+      }
+    },
+    "legalLinks": {
+      "cookiePolicy": {
+        "label": "Cookie Policy",
+        "href": "/cookie-policy"
+      },
+      "privacyPolicy": {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      }
+    },
+    "copyright": "© {year} Revknew Media. All rights reserved."
+  },
+  "cookie-consent": {
+    "title": "We use cookies",
+    "description": "Necessary cookies keep the site working. With your permission we also use a few for analytics and to measure campaigns.",
+    "privacy": "Privacy policy",
+    "acceptAll": "Accept all",
+    "save": "Save choices",
+    "manage": "Manage",
+    "alwaysOn": "Always on",
+    "categories": {
+      "necessary": {
+        "name": "Necessary",
+        "description": "Sign-in, security, and remembering this choice."
+      },
+      "analytics": {
+        "name": "Analytics",
+        "description": "Page views and feature usage, aggregated."
+      },
+      "marketing": {
+        "name": "Marketing",
+        "description": "Attribution for the campaigns that brought you here."
+      }
+    }
+  },
+  "Privacy": {
+    "meta": {
+      "title": "Privacy Policy | Revvknew",
+      "description": "How Revvknew collects, uses, shares and protects your personal information, and the choices you have."
+    },
+    "hero": {
+      "title": "Privacy Policy",
+      "subtitle": "What we collect, why we collect it, and how you stay in control of it.",
+      "updated": "Last updated: 10 December 2026"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "current": "Privacy Policy"
+    },
+    "tocTitle": "On this page",
+    "intro": "Revvknew (\"we\", \"our\", \"us\") respects your privacy. This policy explains what personal information we collect when you visit our website or use our services, how we use it, who we share it with, and the rights you have over it. By using our website or services, you agree to the practices described here.",
+    "sections": [
+      {
+        "id": "information-we-collect",
+        "title": "Information we collect",
+        "paragraphs": [
+          "We collect two kinds of information: details you give us directly, and details that are collected automatically when you use our website."
+        ],
+        "subsections": [
+          {
+            "id": "information-you-provide",
+            "title": "Information you provide",
+            "paragraphs": [
+              "You may give us personal information when you create an account, request a demo, contact us, subscribe to updates or take part in a survey. This can include:"
+            ],
+            "items": [
+              {
+                "title": "Contact details:",
+                "text": "your name, email address, phone number and company name."
+              },
+              {
+                "title": "Account and billing details:",
+                "text": "login credentials, billing address and payment information. Card details are handled by our payment provider and are not stored on our servers."
+              },
+              {
+                "title": "Messages:",
+                "text": "anything you write to us through forms, email or chat, including attachments."
+              }
+            ]
+          },
+          {
+            "id": "information-collected-automatically",
+            "title": "Information collected automatically",
+            "paragraphs": [
+              "When you browse our website, we and our service providers automatically collect technical data that does not directly identify you, such as:"
+            ],
+            "items": [
+              {
+                "title": "Device and browser data:",
+                "text": "IP address, browser type, operating system, screen size and language."
+              },
+              {
+                "title": "Usage data:",
+                "text": "pages viewed, links clicked, referring website, and the date and time of each visit."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-we-use-information",
+        "title": "How we use your information",
+        "paragraphs": [
+          "We use the information we collect to:"
+        ],
+        "items": [
+          {
+            "title": "Provide our services:",
+            "text": "set up and manage your account, deliver what you ask for and process payments."
+          },
+          {
+            "title": "Communicate with you:",
+            "text": "answer your questions, send service notices and, where you have agreed, share product updates and offers."
+          },
+          {
+            "title": "Improve Revvknew:",
+            "text": "understand how the website is used so we can fix problems and build better features."
+          },
+          {
+            "title": "Keep things safe:",
+            "text": "detect, prevent and respond to fraud, abuse and technical issues."
+          },
+          {
+            "title": "Meet legal obligations:",
+            "text": "comply with applicable laws, tax rules and lawful requests from authorities."
+          }
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookies and similar technologies",
+        "paragraphs": [
+          "We use cookies and similar technologies to keep the website working, remember your choices and, with your permission, measure usage and marketing campaigns. Necessary cookies are always on because the site cannot work without them. Analytics and marketing cookies are only set if you allow them.",
+          "You can change your mind at any time. Your choice is saved in your browser, so clearing your browser data will bring the banner back."
+        ],
+        "cookieButton": "Cookie settings"
+      },
+      {
+        "id": "sharing",
+        "title": "How we share your information",
+        "paragraphs": [
+          "We do not sell your personal information. We share it only in these cases:"
+        ],
+        "items": [
+          {
+            "title": "Service providers:",
+            "text": "trusted companies that help us run Revvknew, such as hosting, analytics, customer support and payment processing. They may use your data only to provide services to us."
+          },
+          {
+            "title": "Legal reasons:",
+            "text": "when the law, a court order or a valid government request requires it, or when we need to protect our rights, users or the public."
+          },
+          {
+            "title": "Business changes:",
+            "text": "if Revvknew is involved in a merger, acquisition or sale of assets, your information may be transferred. We will tell you before it becomes subject to a different privacy policy."
+          },
+          {
+            "title": "With your consent:",
+            "text": "in any other situation, we will ask you first."
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "title": "How long we keep your information",
+        "paragraphs": [
+          "We keep personal information only for as long as we need it for the purposes in this policy, including to meet legal, accounting and reporting requirements. When we no longer need it, we delete it or anonymise it. Account data is removed after you close your account, except where we must keep certain records, such as invoices, for longer under the law."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "How we protect your information",
+        "paragraphs": [
+          "We use technical and organisational safeguards to protect your information, including encryption in transit, access controls and regular security reviews. No online service can be completely secure, so we cannot guarantee absolute security. If a breach affects your personal information, we will notify you and the relevant authorities as the law requires."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "Your rights and choices",
+        "paragraphs": [
+          "Depending on where you live, you may have the right to:"
+        ],
+        "items": [
+          {
+            "title": "Access:",
+            "text": "ask for a copy of the personal information we hold about you."
+          },
+          {
+            "title": "Correct:",
+            "text": "ask us to fix information that is inaccurate or incomplete."
+          },
+          {
+            "title": "Delete:",
+            "text": "ask us to erase your information, unless we have a legal reason to keep it."
+          },
+          {
+            "title": "Withdraw consent:",
+            "text": "stop us from using your information where we rely on your consent, including unsubscribing from marketing emails at any time."
+          },
+          {
+            "title": "Complain:",
+            "text": "raise a concern with us or with your local data protection authority."
+          }
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Children's privacy",
+        "paragraphs": [
+          "Our services are not directed to children under 18, and we do not knowingly collect their personal information. If you believe a child has given us personal information, contact us and we will delete it."
+        ]
+      },
+      {
+        "id": "international-transfers",
+        "title": "International data transfers",
+        "paragraphs": [
+          "Our service providers may process your information in countries other than your own. When we transfer data across borders, we take steps to make sure it stays protected in line with this policy and applicable law."
+        ]
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy from time to time. When we make an important change, we will update the date at the top of this page and, where appropriate, notify you by email or on the website. Please review this page now and then to stay informed."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "If you have questions about this policy or want to use any of your rights, get in touch and we will reply as soon as we can.",
+      "email": "privacy@revvknew.com",
+      "phone": "+91 00000 00000",
+      "phoneRaw": "+910000000000",
+      "address": "Revvknew, Pune, Maharashtra, India"
+    },
+    "help": {
+      "title": "Need help?",
+      "text": "Our team can walk you through this policy and your options.",
+      "cta": "Contact support",
+      "href": "/contact-us"
+    }
+  },
+  "Cookies": {
+    "meta": {
+      "title": "Cookie Policy | Revvknew",
+      "description": "Which cookies and similar technologies Revvknew uses, why we use them, and how you can control them."
+    },
+    "hero": {
+      "title": "Cookie Policy",
+      "subtitle": "What we store in your browser, why, and how to change your mind.",
+      "updated": "Last updated: 10 December 2026"
+    },
+    "breadcrumb": {
+      "home": "Home",
+      "current": "Cookie Policy"
+    },
+    "tocTitle": "On this page",
+    "intro": "This policy explains how Revvknew (\"we\", \"our\", \"us\") uses cookies and similar technologies on our website. It lists what we use, what each one does and how long it lasts, so you can decide what to allow.",
+    "related": {
+      "text": "For how we handle personal information more broadly, read our",
+      "cta": "Privacy Policy.",
+      "href": "/privacy-policy"
+    },
+    "columns": {
+      "name": "Name",
+      "purpose": "Purpose",
+      "duration": "Duration"
+    },
+    "sections": [
+      {
+        "id": "what-are-cookies",
+        "title": "What cookies are",
+        "paragraphs": [
+          "Cookies are small text files that a website saves in your browser. They let the site remember you between pages and visits, for example your language or whether you have signed in.",
+          "We also use similar technologies, such as local storage, which keeps small pieces of data in your browser in the same way. In this policy, \"cookies\" covers both."
+        ]
+      },
+      {
+        "id": "why-we-use-cookies",
+        "title": "Why we use cookies",
+        "paragraphs": [
+          "We use cookies to:"
+        ],
+        "items": [
+          {
+            "title": "Keep the website working:",
+            "text": "remember your language, theme and cookie choices, and keep our services secure."
+          },
+          {
+            "title": "Understand usage:",
+            "text": "see which pages are visited and how features are used, so we can improve Revvknew."
+          },
+          {
+            "title": "Measure campaigns:",
+            "text": "find out which of our marketing efforts brought you here."
+          }
+        ]
+      },
+      {
+        "id": "types-of-cookies",
+        "title": "Cookies we use",
+        "paragraphs": [
+          "We group cookies into three categories. Necessary cookies are always on. Analytics and marketing cookies are only set after you allow them."
+        ],
+        "categories": [
+          {
+            "id": "necessary-cookies",
+            "title": "Necessary",
+            "description": "Needed for the website to work. You cannot switch these off.",
+            "status": "Always on",
+            "cookies": [
+              {
+                "name": "cookie-consent",
+                "purpose": "Remembers the cookie choices you made in the banner.",
+                "duration": "Until you clear browser data"
+              },
+              {
+                "name": "NEXT_LOCALE",
+                "purpose": "Remembers the language you selected.",
+                "duration": "1 year"
+              },
+              {
+                "name": "theme",
+                "purpose": "Remembers whether you prefer light or dark mode.",
+                "duration": "Until you clear browser data"
+              }
+            ]
+          },
+          {
+            "id": "analytics-cookies",
+            "title": "Analytics",
+            "description": "Help us understand how visitors use the website. The data is aggregated.",
+            "status": "Only with your permission",
+            "cookies": [
+              {
+                "name": "_ga",
+                "purpose": "Distinguishes visitors so usage can be counted accurately.",
+                "duration": "2 years"
+              },
+              {
+                "name": "_ga_*",
+                "purpose": "Keeps session state for our analytics reports.",
+                "duration": "2 years"
+              }
+            ]
+          },
+          {
+            "id": "marketing-cookies",
+            "title": "Marketing",
+            "description": "Help us measure which campaigns brought you to Revvknew.",
+            "status": "Only with your permission",
+            "cookies": [
+              {
+                "name": "_fbp",
+                "purpose": "Attributes visits to our advertising campaigns.",
+                "duration": "3 months"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "third-party-cookies",
+        "title": "Third-party cookies",
+        "paragraphs": [
+          "Some cookies are set by companies we work with, such as our analytics and advertising providers. These companies have their own privacy policies, and we do not control how they use the data they collect. We only load their cookies after you give permission."
+        ]
+      },
+      {
+        "id": "manage-cookies",
+        "title": "How to manage cookies",
+        "paragraphs": [
+          "You can change your cookie choices at any time with the button below. Your choice applies to the browser you are using now.",
+          "You can also block or delete cookies in your browser settings. If you block necessary cookies, parts of the website may stop working, and you may be asked for your choices again on your next visit."
+        ],
+        "cookieButton": "Cookie settings"
+      },
+      {
+        "id": "changes",
+        "title": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy when we change the cookies we use or when the law changes. When we make an important change, we will update the date at the top of this page and ask for your consent again where required."
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact us",
+      "text": "If you have questions about how we use cookies, email us and we will reply as soon as we can.",
+      "email": "privacy@revvknew.com"
+    },
+    "help": {
+      "title": "Change your choices",
+      "text": "You can update which cookies we use whenever you like.",
+      "button": "Cookie settings",
+      "cta": "Contact support",
+      "href": "/contact"
+    }
+  },
+  "Contact": {
+    "hero": {
+      "title": "Seeing is believing.",
+      "description": "We’d love to show you a demo in action. Get specific use cases, personalized pricing, and answers to all your questions.",
+      "eyebrow": "Built for creativity, loved for efficiency",
+      "audienceLabel": "B2B audience connections"
+    },
+    "stats": {
+      "manualTasks": "Manual tasks eliminated",
+      "consistency": "Design consistency",
+      "assets": "Assets created"
+    },
+    "security": {
+      "heading": "Security",
+      "items": {
+        "soc2": {
+          "title": "SOC 2 Type II",
+          "description": "Certified security controls."
+        },
+        "oauth": {
+          "title": "Scoped OAuth",
+          "description": "Least-privilege access, per tool and per user."
+        },
+        "audit": {
+          "title": "Every action logged",
+          "description": "User, team, project, action, and outcome."
+        },
+        "sso": {
+          "title": "SSO & SCIM",
+          "description": "Single sign-on with directory-synced access."
+        }
+      }
+    },
+    "links": {
+      "existing": "Existing customer or support question? <support>Support</support>",
+      "exploring": "Just exploring? <docs>Docs</docs>"
+    },
+    "flip": {
+      "title": "Let’s talk",
+      "eyebrow": "Your Needs",
+      "bookCall": "Book a call"
+    },
+    "book": {
+      "title": "Book a call",
+      "eyebrow": "Choose a time for your invite",
+      "back": "Back to form",
+      "iframeTitle": "Book a call with our team"
+    },
+    "form": {
+      "fields": {
+        "firstName": {
+          "label": "First Name",
+          "placeholder": "Enter first name"
+        },
+        "lastName": {
+          "label": "Last Name",
+          "placeholder": "Enter last name"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "you@company.com"
+        },
+        "companyName": {
+          "label": "Company Name",
+          "placeholder": "Company name"
+        },
+        "jobTitle": {
+          "label": "Job Title",
+          "placeholder": "e.g. VP of Demand Gen"
+        },
+        "phoneNumber": {
+          "label": "Phone Number",
+          "placeholder": "Enter phone number"
+        },
+        "services": {
+          "label": "What do you need help with?",
+          "placeholder": "Select services..."
+        },
+        "message": {
+          "label": "How Can We Help?",
+          "placeholder": "Tell us about your goals, target audience, or timeline..."
+        }
+      },
+      "consent": "By submitting this form, you agree to our <privacy>Privacy Policy</privacy>.",
+      "success": "Thanks, we’ll be in touch shortly.",
+      "submit": "Send Message",
+      "genericError": "Could not send your message. Please try again."
+    }
+  },
+  "MediaKit": {
+    "hero": {
+      "title": "Everything you need to feature our work",
+      "lead": "Logos, brand guidelines, audience data and project highlights for press, partners and event teams.",
+      "cta": "Download media kit"
+    },
+    "form": {
+      "intro": "Choose a media kit and tell us where to send updates. Your download starts right after.",
+      "type": "Media kit type",
+      "email": "Email",
+      "emailPlaceholder": "name@company.com",
+      "jobTitle": "Job title",
+      "jobTitlePlaceholder": "Head of Partnerships",
+      "cancel": "Cancel",
+      "submit": "Download media kit",
+      "submitting": "Preparing download",
+      "emailRequired": "Please enter your email.",
+      "error": "Something went wrong. Please try again.",
+      "successTitle": "Your media kit is downloading.",
+      "successHint": "Nothing happened?",
+      "again": "Download again"
+    },
+    "types": {
+      "ENTERPRISE_CORPORATE": "Enterprise / Corporate Media Kits",
+      "PUBLISHER_MEDIA_PARTNER": "Publisher / Media Partner Kits",
+      "DEMAND_GEN_AGENCY": "Demand Gen / Agency Capability Kits",
+      "LEAD_GEN_SPONSORSHIP": "Lead Gen / Campaign Sponsorship Kits"
+    },
+    "stats": {
+      "ariaLabel": "Media kit statistics",
+      "headline": "The numbers behind the work",
+      "tabsLabel": "Media kit categories",
+      "cta": "Get the full media kit",
+      "categories": {
+        "audience": {
+          "label": "Audience",
+          "stats": {
+            "teams": "Teams connected",
+            "readers": "Newsletter readers",
+            "decisionMakers": "Decision makers"
+          },
+          "highlights": {
+            "subscribers": "48K subscribers",
+            "operations": "Operations leads",
+            "openRate": "41% open rate",
+            "energy": "Energy managers",
+            "countries": "18 countries"
+          }
+        },
+        "reach": {
+          "label": "Reach",
+          "stats": {
+            "visits": "Yearly site visits",
+            "press": "Press features",
+            "countries": "Countries"
+          },
+          "highlights": {
+            "articles": "120+ articles",
+            "visits": "2.4M visits",
+            "time": "3.1 min on site",
+            "inboxes": "48K inboxes",
+            "followers": "310K followers"
+          }
+        },
+        "impact": {
+          "label": "Impact",
+          "stats": {
+            "capacity": "Clean capacity",
+            "co2": "CO₂ avoided",
+            "projects": "Projects delivered"
+          },
+          "highlights": {
+            "installed": "340 MW installed",
+            "co2": "1.2M t CO₂ avoided",
+            "projects": "210+ projects",
+            "countries": "18 countries",
+            "communities": "Communities served"
+          }
+        },
+        "partners": {
+          "label": "Partners",
+          "stats": {
+            "partners": "Active partners",
+            "awards": "Industry awards",
+            "repeat": "Repeat clients"
+          },
+          "highlights": {
+            "partners": "85+ partners",
+            "awards": "12 awards",
+            "repeat": "94% repeat",
+            "reports": "Co-authored reports",
+            "events": "Joint events"
+          }
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Trusted by publishers, agencies and enterprise teams",
+      "lead": "Hear how partners, press and sponsors feel about working with us.",
+      "items": {
+        "enterprise": {
+          "quote": "The media kit gave our procurement team everything they needed in one download. with no back and forth.",
+          "name": "Aisha Raman",
+          "role": "Head of Marketing, Northwind"
+        },
+        "publisher": {
+          "quote": "Clear rate cards and placements made the partnership easy to approve.",
+          "name": "Daniel Okoye",
+          "role": "Partnerships Lead, Bright Press"
+        },
+        "agency": {
+          "quote": "Our clients get consistent assets and a clear process every time.",
+          "name": "Mei Tanaka",
+          "role": "Director, Kintsugi Agency"
+        },
+        "leadgen": {
+          "quote": "The sponsorship kit showed up front, so we could plan with confidence.",
+          "name": "Lucas Meyer",
+          "role": "Demand Gen Manager, Labsbo"
+        },
+        "events": {
+          "quote": "Fast replies, accurate numbers and a team that follows through.",
+          "name": "Priya Nair",
+          "role": "Event Marketing, OdeaoLabs"
+        },
+        "reporting": {
+          "quote": "Reporting is transparent and easy to share with leadership.",
+          "name": "Tom Becker",
+          "role": "VP Growth, Boxefi"
+        },
+        "partner": {
+          "quote": "Working with this team has been one of our strongest partnerships. The audience quality, the communication for the year.",
+          "name": "Sofia Alvarez",
+          "role": "CMO, Spectrum"
+        }
+      }
+    }
+  },
+  "About": {
+    "intro": {
+      "eyebrow": "About Lumen Studio",
+      "title": "We design digital products people actually enjoy using",
+      "description": "Lumen is an independent studio of designers, motion artists and engineers. We help ambitious teams turn fuzzy ideas into products that look sharp, feel alive and ship on time.",
+      "primary_label": "See our results",
+      "primary_href": "#results",
+      "secondary_label": "How we work",
+      "secondary_href": "#workflow",
+      "pillars": [
+        "Brand",
+        "Product",
+        "Motion",
+        "Engineering"
+      ],
+      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80",
+      "image_alt": "The Lumen team collaborating around laptops in a bright studio"
+    },
+    "numbers": {
+      "eyebrow": "Our impact",
+      "title_1": "We partner with founders",
+      "title_2": "and product teams",
+      "title_3": "to ship work that moves the needle.",
+      "pill_images": [
+        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+      ],
+      "description": "Fourteen years, one idea: great craft compounds. Here is what that looks like in numbers.",
+      "stats": [
+        {
+          "value": "120+",
+          "label": "Projects shipped"
+        },
+        {
+          "value": "14",
+          "label": "Years in business"
+        },
+        {
+          "value": "98%",
+          "label": "Client retention"
+        },
+        {
+          "value": "$48M",
+          "label": "Revenue influenced"
+        }
+      ],
+      "testimonials": [
+        {
+          "quote": "Lumen felt like an extension of our own team. They challenged our assumptions and still hit every deadline.",
+          "name": "Priya Nair",
+          "role": "Head of Product, Finlo"
+        },
+        {
+          "quote": "The motion system they built is the reason our product finally feels premium. Support tickets about confusion dropped overnight.",
+          "name": "Marcus Heller",
+          "role": "CEO, Orbitly"
+        }
+      ]
+    },
+    "services": {
+      "label": "(Services)",
+      "intro": "From core brand foundations to cross-functional moments.",
+      "cta_label": "Let's work together",
+      "cta_href": "#contact",
+      "items": [
+        {
+          "id": "identities",
+          "indexLabel": "1",
+          "category": "(Identities)",
+          "headline": "Creating motion identities that are compelling and distinct.",
+          "description": "We craft motion identities that embody the core and character of brands. Each identity is created with intention: distinct, differentiated and scalable into broader systems.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Designer sketching a brand identity at a desk"
+          }
+        },
+        {
+          "id": "systems",
+          "indexLabel": "2",
+          "category": "(Systems)",
+          "headline": "Building motion systems that scale your identity.",
+          "description": "We build motion systems that scale across formats, teams and touchpoints, keeping everything consistent through detailed guidelines and toolkits.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Team reviewing a design system on laptops"
+          }
+        },
+        {
+          "id": "guidelines",
+          "indexLabel": "3",
+          "category": "(Guidelines)",
+          "headline": "Developing motion guidelines that ensure consistency and excellence.",
+          "description": "We write best practices and documentation that empower internal and external teams to keep the identity consistent and the output at the highest standard.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Laptop showing documentation and code"
+          }
+        },
+        {
+          "id": "toolkits",
+          "indexLabel": "4",
+          "category": "(Toolkits)",
+          "headline": "Delivering production-ready motion toolkits for product teams.",
+          "description": "We translate motion principles into reusable code tokens, easing curves and component libraries, bridging design and engineering without friction.",
+          "image": {
+            "src": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1280&q=80",
+            "alt": "Developers working on a component library"
+          }
+        }
+      ]
+    },
+    "principles": {
+      "eyebrow": "How we think",
+      "title": "Six principles behind every project",
+      "description": "Tools change every year. These habits do not, and they are why clients keep coming back.",
+      "items": [
+        {
+          "icon": "IconTopologyStar3",
+          "title": "Start from the system",
+          "description": "We map the whole product before designing a single screen, so every decision fits a bigger picture."
+        },
+        {
+          "icon": "IconFileCode2",
+          "title": "Design and code stay in sync",
+          "description": "Designers and engineers share one source of truth, so what ships matches what was approved."
+        },
+        {
+          "icon": "IconActivity",
+          "title": "Progress you can see",
+          "description": "Weekly demos on a live build mean no surprises, and feedback always lands on something real."
+        },
+        {
+          "icon": "IconKey",
+          "title": "Ownership is yours",
+          "description": "Every file, token and line of code is handed over cleanly. You never depend on us to keep shipping."
+        },
+        {
+          "icon": "IconBolt",
+          "title": "Small teams, fast loops",
+          "description": "A senior crew of four to six people moves faster than a bench of twenty, with less overhead."
+        },
+        {
+          "icon": "IconTerminal2",
+          "title": "Measured outcomes",
+          "description": "We agree on success metrics up front and report against them after launch, not just at kickoff."
+        }
+      ]
+    },
+    "results": {
+      "eyebrow": "Case studies",
+      "title": "Real results for real teams",
+      "description": "A few of the outcomes our clients are proudest of, in their own words.",
+      "items": [
+        {
+          "id": 1,
+          "headline": "Unified design system workflow",
+          "quote": "Lumen gave our design and engineering teams one shared language. Components are reusable and consistent, and we now ship features noticeably faster.",
+          "name": "Aarav Mehta",
+          "role": "Frontend Lead, Finlo",
+          "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
+          "icon": "IconDeviceDesktop",
+          "metrics": [
+            {
+              "value": "40%",
+              "label": "Faster delivery",
+              "sub": "Feature shipping speed"
+            },
+            {
+              "value": "95%",
+              "label": "Developer satisfaction",
+              "sub": "Based on internal survey"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "headline": "Intuitive dashboard experience",
+          "quote": "The new dashboard removed the constant context switching. Our ops team has far better clarity across every project we run.",
+          "name": "Sophia Patel",
+          "role": "Operations Manager, Orbitly",
+          "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80",
+          "icon": "IconLayoutDashboard",
+          "metrics": [
+            {
+              "value": "3.5x",
+              "label": "Efficiency gain",
+              "sub": "Across workflows"
+            },
+            {
+              "value": "70%",
+              "label": "Fewer errors",
+              "sub": "In daily reporting"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "headline": "Seamless team collaboration",
+          "quote": "The collaboration tooling changed how we communicate. Everything is more transparent and new hires are productive in days, not weeks.",
+          "name": "David Liu",
+          "role": "Team Lead, Northbeam",
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80",
+          "icon": "IconUsers",
+          "metrics": [
+            {
+              "value": "2x",
+              "label": "Faster onboarding",
+              "sub": "For new hires"
+            },
+            {
+              "value": "88%",
+              "label": "Collaboration boost",
+              "sub": "Teamwide adoption"
+            }
+          ]
+        }
+      ]
+    },
+    "network": {
+      "eyebrow": "Our media network",
+      "title": "Ideas and insights across industries",
+      "description": "Focused platforms covering technology, leadership and business trends.",
+      "cta": "Explore platform",
+      "platforms": [
+        {
+          "company": "CXO Tech Hub",
+          "logo": "cxotechhub.svg",
+          "image": "/about/shader-banner.jpg",
+          "link": "https://example.com",
+          "tags": "Technology / Business leadership",
+          "title": "Technology insights for modern leaders",
+          "subtitle": "Innovation, leadership and enterprise technology."
+        },
+        {
+          "company": "Data Center Allianz",
+          "logo": "datacenterallianz.svg",
+          "link": "https://example.com",
+          "tags": "Data centers / Digital infrastructure",
+          "title": "Inside the future of digital infrastructure",
+          "subtitle": "Data centers, cloud and infrastructure trends."
+        },
+        {
+          "company": "Digital Technologi",
+          "logo": "digitaltechnologi.svg",
+          "link": "https://example.com",
+          "tags": "Digital innovation / Emerging technology",
+          "title": "Ideas shaping digital business",
+          "subtitle": "New technology and what it means for companies."
+        }
+      ]
+    }
+  }
+}

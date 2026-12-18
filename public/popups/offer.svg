@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="240" fill="#c92d6a"/>
+  <circle cx="90" cy="40" r="110" fill="#fff" fill-opacity=".10"/>
+  <circle cx="570" cy="220" r="130" fill="#fff" fill-opacity=".10"/>
+  <text x="320" y="135" text-anchor="middle" font-family="system-ui, sans-serif" font-size="78" font-weight="700" fill="#fff">30% OFF</text>
+  <text x="320" y="175" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#fbdae7">Pro plan, this week only</text>
+  <path d="M120 130v34M103 147h34M520 62v28M506 76h28" stroke="#fbdae7" stroke-width="6" stroke-linecap="round"/>
+</svg>

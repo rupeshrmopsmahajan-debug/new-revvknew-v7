@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" preserveAspectRatio="xMidYMid slice">
+  <rect width="640" height="240" fill="#1b1d1e"/>
+  <circle cx="90" cy="40" r="110" fill="#fff" fill-opacity=".10"/>
+  <circle cx="570" cy="220" r="130" fill="#fff" fill-opacity=".10"/>
+  <text x="320" y="128" text-anchor="middle" font-family="system-ui, sans-serif" font-size="70" font-weight="700" fill="#fff">TIPS</text>
+  <text x="320" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#fbdae7">In your inbox every week</text>
+</svg>

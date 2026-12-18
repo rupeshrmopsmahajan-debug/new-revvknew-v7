@@ -1,0 +1,20 @@
+import { AboutIntro } from '@/components/about/AboutIntro';
+import { AboutNumbers } from '@/components/about/AboutNumbers';
+import { AboutServices } from '@/components/about/AboutServices';
+import { AboutPrinciples } from '@/components/about/AboutPrinciples';
+import { AboutResults } from '@/components/about/AboutResults';
+import { NetworkSection } from '@/components/about/NetworkSection';
+
+export default async function AboutPage() {
+  return (
+    <>
+      <AboutIntro />
+      <AboutNumbers />
+       <AboutServices />
+        <AboutPrinciples />
+           <AboutResults />
+           <NetworkSection />
+     
+    </>
+  );
+}

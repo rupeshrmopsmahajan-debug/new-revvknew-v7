@@ -1,0 +1,70 @@
+@utility bg-primary-soft {
+  background-color: color-mix(in oklab, var(--primary) 12%, transparent);
+}
+
+:root {
+  --header-h: 5rem;
+  --header-h-lg: 5.25rem;
+}
+
+@layer components {
+  .panel-eyebrow {
+    @apply mb-4 text-xs font-semibold tracking-[0.14em] text-muted-foreground uppercase;
+  }
+
+  .panel-item {
+    @apply -mx-2 flex items-start gap-3 rounded-lg p-2 transition-colors duration-200 hover:bg-primary-soft focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none motion-reduce:transition-none;
+  }
+
+  .panel-title {
+    @apply block text-sm leading-tight font-medium text-foreground transition-transform duration-200 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none;
+  }
+
+  .panel-desc {
+    @apply mt-1 block text-xs leading-snug text-muted-foreground transition-colors duration-200 group-hover:text-foreground/70 motion-reduce:transition-none;
+  }
+
+  .panel-icon {
+    @apply flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-primary;
+  }
+
+  .panel-strip {
+    @apply flex flex-col gap-3 rounded-xl bg-muted/60 px-5 py-4 shadow-2xs transition-colors duration-200 ease-out hover:bg-primary-soft motion-reduce:transition-none;
+  }
+
+  .panel-footer {
+    @apply flex flex-wrap gap-3 pt-5;
+  }
+
+  .panel-card {
+    @apply block overflow-hidden rounded-xl bg-card text-card-foreground shadow-xs transition-shadow duration-300 ease-out hover:shadow-md focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none motion-reduce:transition-none;
+  }
+
+  .panel-card-title {
+    @apply text-base leading-snug font-semibold text-card-foreground;
+  }
+
+  .panel-card-desc {
+    @apply mt-1 text-sm leading-snug text-muted-foreground;
+  }
+
+  .panel-thumb {
+    @apply overflow-hidden bg-muted;
+  }
+
+  .panel-card-img {
+    @apply size-full object-cover;
+  }
+
+  .panel-media {
+    @apply relative isolate flex min-h-72 flex-col justify-end overflow-hidden rounded-xl bg-linear-to-br from-primary to-secondary p-5 text-primary-foreground shadow-sm transition-shadow duration-300 ease-out hover:shadow-lg focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none motion-reduce:transition-none;
+  }
+
+  .panel-media-img {
+    @apply absolute inset-0 -z-20 size-full object-cover;
+  }
+
+  .panel-media-title {
+    @apply text-lg leading-snug font-semibold text-white;
+  }
+}
