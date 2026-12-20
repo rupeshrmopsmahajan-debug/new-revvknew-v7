@@ -15,6 +15,7 @@ import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { useId, useRef, useState } from 'react';
 import { cn } from '@/lib/cn';
 import ArrowPill from './ArrowPill';
+import { Button } from '../ui/Button';
 
 const ICONS = {
   IconAward,
@@ -58,7 +59,7 @@ function Chip({ iconName, label, featured }) {
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-xs font-medium whitespace-nowrap shadow-sm lg:text-sm',
+        'inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-xs font-medium whitespace-nowrap lg:text-sm',
         featured
           ? 'border-primary/30 bg-accent text-accent-foreground'
           : 'border-border bg-card text-foreground',
@@ -226,7 +227,7 @@ export function MediaKitStatsClient({
                   const isActive = category.id === active.id;
                   const Icon = ICONS[category.icon];
                   return (
-                    <button
+                    <Button
                       key={category.id}
                       ref={(el) => {
                         tabRefs.current[index] = el;
@@ -234,6 +235,7 @@ export function MediaKitStatsClient({
                       id={`${uid}-tab-${category.id}`}
                       type="button"
                       role="tab"
+                      variant="secondary"
                       aria-selected={isActive}
                       aria-controls={isActive ? panelId : undefined}
                       tabIndex={isActive ? 0 : -1}
@@ -248,7 +250,7 @@ export function MediaKitStatsClient({
                     >
                       {Icon && <Icon aria-hidden="true" className="size-4 shrink-0" />}
                       {category.label}
-                    </button>
+                    </Button>
                   );
                 })}
               </div>

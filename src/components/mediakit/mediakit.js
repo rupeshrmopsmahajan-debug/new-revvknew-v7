@@ -1,5 +1,3 @@
- 
-
 export const MEDIA_KITS = [
   { value: 'ENTERPRISE_CORPORATE', file: '/downloads/enterprise-corporate-media-kit.pdf' },
   { value: 'PUBLISHER_MEDIA_PARTNER', file: '/downloads/publisher-media-partner-kit.pdf' },
@@ -8,5 +6,3 @@ export const MEDIA_KITS = [
 ];
 
 export const MEDIA_KIT_TYPES = MEDIA_KITS.map((kit) => kit.value);
-
- 

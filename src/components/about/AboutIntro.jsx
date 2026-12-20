@@ -25,20 +25,20 @@ export function AboutIntro() {
 
             <h1
               id="about-intro-title"
-              className=" text-[clamp(2.25rem,4.6vw,4rem)] leading-[1.06] font-medium tracking-tighter text-balance"
+              className="text-[clamp(2.25rem,4.6vw,4rem)] leading-[1.06] font-medium tracking-tighter text-balance"
               style={{ '--d': '80ms' }}
             >
               {t('title')}
             </h1>
 
             <p
-              className="section-lead  mt-6 max-w-xl text-pretty text-secondary-foreground/75"
+              className="section-lead mt-6 max-w-xl text-pretty text-secondary-foreground/75"
               style={{ '--d': '160ms' }}
             >
               {t('description')}
             </p>
 
-            <div className=" mt-9 flex flex-col gap-3 sm:flex-row" style={{ '--d': '240ms' }}>
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row" style={{ '--d': '240ms' }}>
               <Button
                 as="a"
                 href={t('primary_href')}
@@ -58,9 +58,8 @@ export function AboutIntro() {
         </div>
 
         <div className="relative h-88 w-full sm:h-96 md:col-span-6 md:h-auto">
-         
           <RevealImage
-          src={t('image')}
+            src={t('image')}
             alt={t('image_alt')}
             fill
             priority

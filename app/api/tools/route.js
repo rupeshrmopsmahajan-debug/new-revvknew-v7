@@ -5,20 +5,6 @@ import { prisma } from '@/lib/prisma';
 const toSlug = (text) => slugify(String(text ?? ''), { lower: true, strict: true, trim: true });
 const reply = (body, status = 200) => NextResponse.json(body, { status });
 
-// export async function GET(request) {
-//   try {
-//     const category = new URL(request.url).searchParams.get('category');
-//     const tools = await prisma.tools.findMany({
-//       where: category ? { category: toSlug(category) } : {},
-//       orderBy: { createdAt: 'desc' },
-//     });
-//     return reply({ success: true, count: tools.length, data: tools });
-//   } catch (error) {
-//     console.error(error);
-//     return reply({ success: false, message: 'Failed to fetch tools' }, 500);
-//   }
-// }
-
 export async function POST(request) {
   const body = await request.json().catch(() => null);
   const rows = (Array.isArray(body) ? body : [body]).map((item) => ({

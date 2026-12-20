@@ -5,13 +5,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import { cn } from '@/lib/cn';
 import { RevealImage } from '../ui/RevealImage';
 
-const ACCENTS = [
-  'var(--primary)',
-  'var(--primary)',
-  'var(--primary)',
-  'var(--primary)',
- 
-];
+const ACCENTS = ['var(--primary)', 'var(--primary)', 'var(--primary)', 'var(--primary)'];
 
 const EASE = [0.16, 1, 0.3, 1];
 
@@ -44,7 +38,7 @@ const ServiceCard = memo(function ServiceCard({ item, index, total, progress, di
       <motion.article
         aria-labelledby={headingId}
         style={{ scale, transformOrigin: 'top center', '--card-accent': accent }}
-        className="relative min-h-124 w-full overflow-hidden rounded-t-xl border border-b-0 border-border bg-card text-card-foreground shadow-lg will-change-transform sm:min-h-140"
+        className="relative min-h-124 w-full overflow-hidden rounded-t-xl border border-b-0 border-border bg-card text-card-foreground will-change-transform sm:min-h-140"
       >
         <div
           aria-hidden="true"

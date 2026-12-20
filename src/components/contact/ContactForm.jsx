@@ -1,4 +1,3 @@
- 
 'use client';
 
 import { IconArrowRight, IconCheck } from '@tabler/icons-react';
@@ -29,7 +28,14 @@ const EMPTY = {
 const TEXT_FIELDS = [
   { name: 'firstName', max: MAX.name, required: true, autoComplete: 'given-name' },
   { name: 'lastName', max: MAX.name, required: true, autoComplete: 'family-name' },
-  { name: 'email', max: MAX.email, required: true, autoComplete: 'email', type: 'email', wide: true },
+  {
+    name: 'email',
+    max: MAX.email,
+    required: true,
+    autoComplete: 'email',
+    type: 'email',
+    wide: true,
+  },
   { name: 'companyName', max: MAX.work, autoComplete: 'organization' },
   { name: 'jobTitle', max: MAX.work, autoComplete: 'organization-title' },
 ];

@@ -1,0 +1,181 @@
+@keyframes s4-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes s4-head-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.s4-card,
+.s4-head {
+  opacity: 0;
+}
+
+.s4-card[data-in='true'] {
+  animation: s4-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+.s4-head[data-in='true'] {
+  animation: s4-head-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sv .sv-fb {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.sv-spark-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.sv-spark-area {
+  opacity: 0;
+}
+.sv-spark-node,
+.sv-spark-dot {
+  transform: scale(0);
+}
+.sv-spark-pulse {
+  opacity: 0;
+}
+
+.sv[data-play='true'] .sv-spark-line {
+  animation: sv-draw 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+}
+.sv[data-play='true'] .sv-spark-area {
+  animation: sv-fade 1s ease-out 0.9s forwards;
+}
+.sv[data-play='true'] .sv-spark-node {
+  animation: sv-pop 0.4s ease-out forwards;
+  animation-delay: calc(0.7s + var(--i, 0) * 0.25s);
+}
+.sv[data-play='true'] .sv-spark-dot {
+  animation: sv-pop 0.4s ease-out 1.7s forwards;
+}
+.sv[data-loop='true'] .sv-spark-pulse {
+  animation: sv-pulse 2.4s ease-out 2s infinite;
+}
+
+.sv-ring-arc {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+}
+.sv[data-play='true'] .sv-ring-arc {
+  animation: sv-ring 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+}
+
+.sv-bar {
+  transform: scaleY(0);
+  transform-box: fill-box;
+  transform-origin: bottom;
+}
+.sv[data-play='true'] .sv-bar {
+  animation: sv-grow 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: calc(0.2s + var(--i, 0) * 0.15s);
+}
+
+.sv-sonar {
+  opacity: 0;
+}
+.sv[data-loop='true'] .sv-sonar {
+  animation: sv-sonar 2.8s ease-out infinite;
+}
+.sv[data-loop='true'] .sv-sonar-2 {
+  animation-delay: 1.4s;
+}
+.sv-sonar-nodes {
+  --sonar-scale: 5;
+}
+.sv-sonar-globe {
+  --sonar-scale: 1.7;
+}
+
+@keyframes sv-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes sv-fade {
+  to {
+    opacity: 1;
+  }
+}
+@keyframes sv-pop {
+  to {
+    transform: scale(1);
+  }
+}
+@keyframes sv-grow {
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes sv-ring {
+  to {
+    stroke-dashoffset: var(--offset, 15);
+  }
+}
+@keyframes sv-pulse {
+  0% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(3.2);
+  }
+}
+@keyframes sv-sonar {
+  0% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(var(--sonar-scale, 1.7));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .s4-card,
+  .s4-head {
+    opacity: 1;
+    animation: none !important;
+  }
+  .sv-spark-line {
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+  .sv-spark-area {
+    opacity: 1;
+    animation: none !important;
+  }
+  .sv-spark-node,
+  .sv-spark-dot,
+  .sv-bar {
+    transform: none;
+    animation: none !important;
+  }
+  .sv-ring-arc {
+    stroke-dashoffset: var(--offset, 15);
+    animation: none !important;
+  }
+  .sv-sonar,
+  .sv-spark-pulse {
+    animation: none !important;
+    opacity: 0;
+  }
+}

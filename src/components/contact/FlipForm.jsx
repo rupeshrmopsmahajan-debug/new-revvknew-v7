@@ -1,4 +1,3 @@
-
 'use client';
 
 import { IconCalendarEvent } from '@tabler/icons-react';
@@ -50,17 +49,11 @@ export default function FlipForm() {
               {t('bookCall')}
             </Button> */}
 
- <div className="flex items-center justify-center">
-  
-      <BubbleButton onClick={openCalendar}>
-       <IconCalendarEvent stroke={1.75} aria-hidden="true" /> {t('bookCall')}
-      </BubbleButton>
-    </div>
-
-
-
-
-
+            <div className="flex items-center justify-center">
+              <BubbleButton onClick={openCalendar}>
+                <IconCalendarEvent stroke={1.75} aria-hidden="true" /> {t('bookCall')}
+              </BubbleButton>
+            </div>
           </div>
           <ContactForm />
         </div>

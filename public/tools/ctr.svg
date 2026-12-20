@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="18" fill="#c92d6a" fill-opacity=".14"/>
-  <path d="M22 20l24 11-10 4-5 10z" fill="#c92d6a"/><path d="M36 35l10 10" stroke="#c92d6a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 15l3 3M28 11v4M11 28h4" stroke="#c92d6a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="1920" height="600" role="img" aria-label="Click-Through Rate formula" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Sans MS','Patrick Hand',cursive">
+  <rect width="1920" height="600" fill="#f5f5f5"/>
+  <text x="430" y="285" text-anchor="middle" font-size="71" fill="#d74a7e">Click-Through Rate</text>
+  <text x="430" y="375" text-anchor="middle" font-size="71" fill="#d74a7e">(CTR)</text>
+  <line x1="795" y1="302" x2="855" y2="302" stroke="#d74a7e" stroke-width="7" stroke-linecap="round"/>
+  <line x1="795" y1="330" x2="855" y2="330" stroke="#d74a7e" stroke-width="7" stroke-linecap="round"/>
+  <text x="1230" y="262" text-anchor="middle" font-size="62" fill="#1b1d1e">Total Clicks</text>
+  <line x1="900" y1="318" x2="1560" y2="318" stroke="#1b1d1e" stroke-width="4" stroke-linecap="round"/>
+  <text x="1230" y="415" text-anchor="middle" font-size="62" fill="#1b1d1e">Total Impressions</text>
+  <text x="1590" y="335" font-size="58" fill="#1b1d1e">× 100</text>
 </svg>

@@ -10,11 +10,7 @@ function PhotoPill({ src }) {
       aria-hidden="true"
       className="relative mx-1.5 inline-block size-10 overflow-hidden rounded-full border border-border bg-accent align-middle sm:mx-2 sm:size-14"
     >
-
-     <RevealImage
-          src={src} alt="" fill sizes="56px" className="object-cover"
-          />
-
+      <RevealImage src={src} alt="" fill sizes="56px" className="object-cover" />
     </span>
   );
 }
@@ -62,10 +58,7 @@ export function AboutNumbers() {
         {stats.length > 0 && (
           <dl className="mt-12 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
             {stats.map((stat) => (
-              <div
-                key={stat.label}
-                className="flex flex-col-reverse rounded-xl bg-card p-5 sm:p-8"
-              >
+              <div key={stat.label} className="flex flex-col-reverse rounded-xl bg-card p-5 sm:p-8">
                 <dt className="mt-2 text-sm text-muted-foreground">{stat.label}</dt>
                 <dd className="text-3xl font-semibold tracking-tight text-primary sm:text-5xl">
                   <CountUpValue value={stat.value} />

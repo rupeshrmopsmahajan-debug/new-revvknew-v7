@@ -1,0 +1,92 @@
+@property --p {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+
+@layer components {
+  /* Layout switch: pinned only on >=640px when motion is allowed, otherwise the static hero. */
+  .hero-pinned {
+    display: none;
+  }
+
+  @media (min-width: 640px) and (prefers-reduced-motion: no-preference) {
+    .hero-static {
+      display: none;
+    }
+    .hero-pinned {
+      display: block;
+    }
+  }
+
+  .hero-pinned {
+    --gap: 16px;
+    --r: calc(var(--radius) + 4px);
+    --top: 28svh;
+    --bot: 4svh;
+    --side: 4vw;
+    --pad: 2rem;
+
+    /* --p (0 -> 1) is the scroll progress; everything below derives from it. */
+    --t: clamp(0, calc(var(--p) / 0.3), 1);
+    --open: calc(1 - var(--t) * var(--t) * (3 - 2 * var(--t)));
+    --head-t: clamp(0, calc(var(--p) / 0.2), 1);
+    --head-o: calc(1 - clamp(0, calc(var(--p) / 0.14), 1));
+    --content-t: clamp(0, calc((var(--p) - 0.26) / 0.18), 1);
+    --shade-t: clamp(0, calc((var(--p) - 0.12) / 0.28), 1);
+    --scale-t: clamp(0, calc(var(--p) / 0.35), 1);
+
+    /* Frame insets (shared by the clip-path and the play button). */
+    --inset-t: calc(var(--gap) + var(--open) * (var(--top) - var(--gap)));
+    --inset-b: calc(var(--gap) + var(--open) * (var(--bot) - var(--gap)));
+    --inset-x: calc(var(--gap) + var(--open) * (var(--side) - var(--gap)));
+  }
+
+  @media (min-width: 1024px) {
+    .hero-pinned {
+      --pad: 3rem;
+    }
+  }
+
+  .hero-frame {
+    clip-path: inset(var(--inset-t) var(--inset-x) var(--inset-b) var(--inset-x) round var(--r));
+  }
+
+  .hero-head {
+    opacity: var(--head-o);
+    transform: translate3d(0, calc(var(--head-t) * -24svh), 0);
+  }
+
+  .hero-video {
+    transform: scale(calc(1.2 - 0.2 * var(--scale-t)));
+  }
+
+  .hero-shade {
+    opacity: var(--shade-t);
+  }
+
+  .hero-content {
+    padding-bottom: calc(var(--gap) + var(--pad) + 0.75rem);
+    opacity: var(--content-t);
+    transform: translate3d(0, calc((1 - var(--content-t)) * 32px), 0);
+  }
+
+  .hero-play {
+    right: calc(var(--inset-x) + var(--pad));
+    bottom: calc(var(--inset-b) + var(--pad));
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .hero-pinned {
+    animation: hero-progress linear both;
+    animation-timeline: view();
+    animation-range: contain 0% contain 100%;
+  }
+
+  @keyframes hero-progress {
+    to {
+      --p: 1;
+    }
+  }
+}

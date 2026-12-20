@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="1920" height="600" role="img" aria-label="MQL to SQL Rate formula" font-family="'Segoe Print','Bradley Hand','Chalkboard SE','Comic Sans MS','Patrick Hand',cursive">
+  <rect width="1920" height="600" fill="#f5f5f5"/>
+  <text x="430" y="340" text-anchor="middle" font-size="72" fill="#d74a7e">MQL to SQL Rate</text>
+  <line x1="795" y1="302" x2="855" y2="302" stroke="#d74a7e" stroke-width="7" stroke-linecap="round"/>
+  <line x1="795" y1="330" x2="855" y2="330" stroke="#d74a7e" stroke-width="7" stroke-linecap="round"/>
+  <text x="1230" y="262" text-anchor="middle" font-size="62" fill="#1b1d1e">Total SQLs</text>
+  <line x1="900" y1="318" x2="1560" y2="318" stroke="#1b1d1e" stroke-width="4" stroke-linecap="round"/>
+  <text x="1230" y="415" text-anchor="middle" font-size="62" fill="#1b1d1e">Total MQLs</text>
+  <text x="1590" y="335" font-size="58" fill="#1b1d1e">× 100</text>
+</svg>

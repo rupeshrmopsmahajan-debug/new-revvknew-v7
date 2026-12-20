@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { Link } from '@/features/i18n/navigation';
 
 import { SECURITY_FEATURES, STATS } from './contact-data';
+import CountUpValue from '../ui/CountUpValue';
 
 const linkClass = 'font-medium text-foreground underline underline-offset-4 hover:text-primary';
 
@@ -16,7 +17,11 @@ export default async function ContactInfo() {
             <dt className="mt-1.5 text-[11px] tracking-wider text-muted-foreground uppercase">
               {t(`stats.${key}`)}
             </dt>
-            <dd className="text-2xl tracking-tight sm:text-3xl">{value}</dd>
+            <dd className="text-2xl tracking-tight sm:text-3xl">
+              <CountUpValue value={value} />
+
+              {/* {value} */}
+            </dd>
           </div>
         ))}
       </dl>

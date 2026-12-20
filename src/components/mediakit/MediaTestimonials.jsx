@@ -8,15 +8,13 @@ const TESTIMONIAL_COLUMNS = [
       key: 'enterprise',
       tone: 'card',
       size: 'lg',
-      image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
     {
       key: 'publisher',
       tone: 'primary',
       size: 'sm',
-      image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
   ],
   [
@@ -24,22 +22,19 @@ const TESTIMONIAL_COLUMNS = [
       key: 'agency',
       tone: 'secondary',
       size: 'md',
-       image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
     {
       key: 'leadgen',
       tone: 'secondary',
       size: 'md',
-    image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
     {
       key: 'events',
       tone: 'secondary',
       size: 'md',
-      image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
   ],
   [
@@ -47,15 +42,13 @@ const TESTIMONIAL_COLUMNS = [
       key: 'reporting',
       tone: 'primary',
       size: 'sm',
-      image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
     {
       key: 'partner',
       tone: 'card',
       size: 'lg',
-     image:
-        '/home/cta/avatar-1.jpg',
+      image: '/home/cta/avatar-1.jpg',
     },
   ],
 ];
@@ -87,9 +80,7 @@ export async function MediaTestimonials({ columns = TESTIMONIAL_COLUMNS, classNa
                   name: t(`items.${item.key}.name`),
                   role: t(`items.${item.key}.role`),
                 };
-                return (
-                  <TestimonialCard key={item.key} item={translatedItem} index={index++} />
-                );
+                return <TestimonialCard key={item.key} item={translatedItem} index={index++} />;
               })}
             </div>
           ))}

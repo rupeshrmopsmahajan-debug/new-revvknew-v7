@@ -1,11 +1,15 @@
 @import 'tailwindcss';
 @import './button.css';
 @import './header.css';
+@import './hero.css';
+@import './impact.css';
+@import './Propertyrow.css';
+
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
   --spacing: 0.27rem;
---animate-move-up-right: moveUpRight 6s ease-in-out infinite;
+  --animate-move-up-right: moveUpRight 6s ease-in-out infinite;
   --animate-move-down-left: moveDownLeft 5s ease-in-out infinite;
   --animate-move-right: moveRight 4s ease-in-out infinite;
   --animate-move-up-left: moveUpLeft 7s ease-in-out infinite;
@@ -140,13 +144,20 @@
   }
 
   @keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(1rem);
+    from {
+      opacity: 0;
+      transform: translateY(1rem);
+    }
   }
- 
- 
-}
+
+  @keyframes marquee-vertical {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(-100%);
+    }
+  }
 }
 
 :root {
@@ -296,11 +307,16 @@
     }
   }
   @media (prefers-reduced-motion: reduce) {
-  .rise {
-    animation: none;
+    .rise {
+      animation: none;
+    }
   }
 }
 
+@layer utilities {
+  .animate-marquee-vertical {
+    animation: marquee-vertical var(--duration, 30s) linear infinite;
+  }
 }
 
 @layer components {
@@ -343,7 +359,7 @@
     animation-delay: var(--d, 0ms);
   }
   .bubble-btn::before {
-    content: "";
+    content: '';
     @apply pointer-events-none absolute top-[2px] left-[2px] z-12 h-[calc(100%-4px)] w-[calc(100%-4px)] scale-95 rounded-[inherit] bg-secondary opacity-0 transition-all duration-500 ease-in-out;
   }
 
@@ -351,7 +367,3 @@
     @apply scale-100 opacity-100;
   }
 }
-
-
-
- 

@@ -9,7 +9,11 @@ export default function Field({ id, label, required, className = '', children })
         className="text-xs font-medium tracking-wider text-muted-foreground uppercase"
       >
         {label}
-        {required && <span aria-hidden="true" className="ml-1 text-primary">*</span>}
+        {required && (
+          <span aria-hidden="true" className="ml-1 text-primary">
+            *
+          </span>
+        )}
       </label>
       {children}
     </div>

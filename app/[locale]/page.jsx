@@ -1,11 +1,48 @@
-import { useTranslations } from 'next-intl';
+import { Hero } from '@/components/home/Hero';
+import { Expertise } from '@/components/home/Expertise';
+import { Approach } from '@/components/home/Approach';
+import { Impact } from '@/components/home/Impact';
+import { Solutions } from '@/components/home/Solutions';
+import { MediaNetwork } from '@/components/home/MediaNetwork';
+import { Markets } from '@/components/home/Markets';
+import { Insights } from '@/components/home/Insights';
+import { MediaProperties } from '@/components/home/MediaProperties';
+import { Perspectives } from '@/components/home/Perspectives';
+import { Philosophy } from '@/components/home/Philosophy';
+import { Faq } from '@/components/home/Faq';
+import { CtaBanner } from '@/components/home/CtaBanner';
 
 export default function Home() {
-  const t = useTranslations('Home');
   return (
-    <section className="content-container flex min-h-[60vh] flex-col items-center justify-center">
-      <h1 className="text-3xl font-bold tracking-tight text-primary sm:text-4xl">{t('title')}</h1>
-      <p className="mt-4 max-w-md text-muted-foreground">{t('description')}</p>
-    </section>
+    <>
+      <Hero />
+      <Expertise />
+      <Solutions />
+      <Approach />
+      <Impact />
+      <Markets />
+      <MediaNetwork />
+      <MediaProperties />
+      <Insights />
+      <Perspectives />
+      <Philosophy />
+      <Faq />
+      <CtaBanner />
+    </>
   );
 }
+
+// #	Section	Question it answers
+// 1	Hero	What is this?
+// 2	Expertise	What do you do, and for which industries?
+// 3	Solutions	Is this for someone like me?
+// 4	Approach	How does it work?
+// 5	Impact	Can I trust the results? (numbers)
+// 6	Markets	How far does your reach go?
+// 7	MediaNetwork	What platforms do you own?
+// 8	MediaProperties	(same topic, so keep it right next to #7)
+// 9	Insights	Do you know your field? (articles)
+// 10	Perspectives	(same topic, so keep it next to #9)
+// 11	Philosophy	What do you believe? (a visual break)
+// 12	Faq	What are my remaining doubts?
+// 13	CtaBanner	Ready to talk?
