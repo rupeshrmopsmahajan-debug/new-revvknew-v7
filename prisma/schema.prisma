@@ -195,15 +195,19 @@ enum ResourceType {
 }
 
 model ResourcePage {
-  id   String       @id @default(cuid())
-  type ResourceType
-  slug String
+  id     String       @id @default(cuid())
+  type   ResourceType
+  slug   String
+  locale String       @default("en")
 
   title    String
   excerpt  String?
   imageUrl String?
   fileUrl  String?
-  locale   String  @default("en")
+
+  gated       Boolean @default(false)
+  readingTime Int     @default(1)
+
   content  Json
   author   Json?
   tags     Json?
@@ -215,7 +219,8 @@ model ResourcePage {
   updatedAt   DateTime  @updatedAt
 
   @@unique([type, slug])
-  @@index([type, publishedAt])
+  @@index([type, publishedAt(sort: Desc)])
+  @@index([publishedAt(sort: Desc)])
 }
 
 model NewsLetter {
