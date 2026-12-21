@@ -1,35 +1,23 @@
 {
   "type": "expertise",
   "locale": "en",
-  "title": "B2B Demand Generation",
-  "slug": "b2b-demand-generation",
+  "title": "",
   "published": true,
   "seo": {
-    "title": "B2B Demand Generation Services | Revknew Media",
-    "description": "Drive qualified pipeline and accelerate revenue with targeted B2B demand generation strategies tailored to your ICP.",
-    "image": "/images/og/b2b-demand-gen.jpg",
-    "keywords": ["B2B demand generation", "lead generation", "pipeline growth"],
+    "title": "",
+    "description": "",
+    "image": "",
+    "keywords": ["", "", ""],
     "noIndex": false
   },
   "blocks": [
     {
       "key": "block_1",
-      "data": {
-        "heading": "Predictable B2B Demand Generation",
-        "subheading": "We connect your brand with high-intent decision makers.",
-        "ctaText": "Book a Strategy Call",
-        "ctaHref": "/contact"
-      }
+      "data": {}
     },
     {
       "key": "block_2",
-      "data": {
-        "title": "Why Partner With Us",
-        "items": [
-          { "label": "Pipeline Generated", "value": "$45M+" },
-          { "label": "Avg. MQL to SQL Rate", "value": "34%" }
-        ]
-      }
+      "data": {}
     }
   ]
 }

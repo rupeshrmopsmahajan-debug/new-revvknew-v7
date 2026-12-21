@@ -15,6 +15,7 @@ function PromoCard({ title, description, image, imageAlt, href }) {
           fill
           sizes="(min-width: 64rem) 340px, (min-width: 36rem) 50vw, 100vw"
           className="panel-card-img"
+          unoptimized
         />
       </div>
       <CardCaption title={title} description={description} />

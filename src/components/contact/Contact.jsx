@@ -5,6 +5,7 @@ import HeroBackdrop from '@/components/ui/HeroBackdrop';
 import ContactHero from './ContactHero';
 import ContactInfo from './ContactInfo';
 import FlipForm from './FlipForm';
+import { Suspense } from 'react';
 
 export async function Contact() {
   // only the strings the client form needs
@@ -20,8 +21,14 @@ export async function Contact() {
         <ContactHero />
 
         <div className="min-w-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:pt-20">
-          <NextIntlClientProvider messages={{ Contact: { flip, book, form } }}>
+          {/* <NextIntlClientProvider messages={{ Contact: { flip, book, form } }}>
             <FlipForm />
+          </NextIntlClientProvider> */}
+
+          <NextIntlClientProvider messages={{ Contact: { flip, book, form } }}>
+            <Suspense fallback={null}>
+              <FlipForm />
+            </Suspense>
           </NextIntlClientProvider>
         </div>
 

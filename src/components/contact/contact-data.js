@@ -1,6 +1,10 @@
 import { IconFileAnalytics, IconKey, IconScan, IconShieldCheck } from '@tabler/icons-react';
 
-export const AVATARS = [1, 2, 3].map((n) => `/home/cta/avatar-${n}.jpg`);
+export const AVATARS = [
+  '/contact/omar-ai-rashid.avif',
+  '/contact/sarah-chen.avif',
+  '/contact/viktor-novák.avif',
+];
 
 export const AUDIENCE_VALUE = '5.3K';
 

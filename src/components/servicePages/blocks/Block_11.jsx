@@ -5,107 +5,108 @@ import {
   IconTrendingUp,
   IconUsers,
 } from '@tabler/icons-react';
-import Image from 'next/image';
 
-const STATS = [
-  {
-    icon: IconPlayerTrackNext,
-    value: '70%',
-    label: 'Faster UI development',
-  },
-  {
-    icon: IconDevices,
-    value: '5x',
-    label: 'Increase in productivity',
-  },
-  {
-    icon: IconTrendingUp,
-    value: '300%',
-    label: 'Growth in last 6 months',
-  },
-  {
-    icon: IconUsers,
-    value: '120K+',
-    label: 'Daily active users',
-  },
-];
+import { RevealImage } from '@/components/ui/RevealImage';
 
-export function Block_11() {
+// Icons can't travel through JSON, so data uses string keys
+const ICONS = {
+  next: IconPlayerTrackNext,
+  devices: IconDevices,
+  trending: IconTrendingUp,
+  users: IconUsers,
+  handshake: IconHeartHandshake,
+};
+
+const VALUE_CLASS =
+  'block text-[clamp(2.5rem,4vw,3.5rem)] leading-none font-medium tracking-tight tabular-nums';
+
+function StatCard({ stat, index }) {
+  const Icon = ICONS[stat.icon] ?? IconTrendingUp;
   return (
-    <section className="section-padding bg-background text-foreground">
+    <div
+      className="rise flex flex-col justify-between rounded-xl bg-muted p-6 sm:p-8"
+      style={{ '--d': `${index * 80}ms` }}
+    >
+      <Icon className="mb-8 size-9 text-primary" stroke={1.75} aria-hidden="true" />
+      <div>
+        <span className={`${VALUE_CLASS} text-foreground`}>{stat.value}</span>
+        <p className="card-text mt-3">{stat.label}</p>
+      </div>
+    </div>
+  );
+}
+
+export function Block_11({ data = {} }) {
+  const { id, eyebrow, heading, lead, stats = [], highlight } = data;
+
+  // First two stats sit above/beside the tall card, the rest below
+  const top = stats.slice(0, 2);
+  const bottom = stats.slice(2);
+  const HighlightIcon = ICONS[highlight?.icon] ?? IconHeartHandshake;
+
+  return (
+    <section id={id} className="section-padding overflow-hidden bg-background text-foreground">
       <div className="content-container">
-        {/* Section Header */}
-        <div className="section-head mx-auto flex flex-col items-center text-center">
-          <span className="section-eyebrow">Impact</span>
-          <h2 className="section-title">Numbers that matter</h2>
-          <p className="section-lead">
-            A quick look at the impact and adoption of our UI components
-          </p>
-        </div>
-
-        {/* Bento Stats Grid */}
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
-          {/* Top-left two cards */}
-          {STATS.slice(0, 2).map((stat) => {
-            const Icon = stat.icon;
-            return (
-              <div
-                key={stat.label}
-                className="flex flex-col justify-between rounded-(--radius) bg-muted p-6 sm:p-8"
-              >
-                <Icon className="mb-8 h-9 w-9 text-primary" stroke={1.75} />
-                <div>
-                  <span className="block text-[clamp(2.5rem,4vw,3.5rem)] leading-none font-medium tracking-tight text-foreground tabular-nums">
-                    {stat.value}
-                  </span>
-                  <p className="card-text mt-3">{stat.label}</p>
-                </div>
-              </div>
-            );
-          })}
-
-          {/* Tall Highlight Card */}
-          <div className="flex flex-col justify-between overflow-hidden rounded-(--radius) bg-accent p-6 pb-0 sm:col-span-2 sm:p-8 sm:pb-0 lg:col-span-1 lg:row-span-2">
-            <div>
-              <IconHeartHandshake className="mb-8 h-9 w-9 text-accent-foreground" stroke={1.75} />
-              <span className="block text-[clamp(2.5rem,4vw,3.5rem)] leading-none font-medium tracking-tight text-accent-foreground tabular-nums">
-                98%
-              </span>
-              <p className="mt-3 text-base leading-relaxed text-accent-foreground/80">
-                Customer satisfaction
+        {(eyebrow || heading || lead) && (
+          <div className="section-head mx-auto text-center">
+            {eyebrow && <p className="section-eyebrow rise">{eyebrow}</p>}
+            {heading && (
+              <h2 className="section-title rise" style={{ '--d': '100ms' }}>
+                {heading}
+              </h2>
+            )}
+            {lead && (
+              <p className="section-lead rise" style={{ '--d': '200ms' }}>
+                {lead}
               </p>
-            </div>
-
-            <div className="mt-8 flex justify-center">
-              <Image
-                src="/verticals/business.png"
-                alt="Customer satisfaction testimonial illustration"
-                width={350}
-                height={150}
-                className="h-auto w-full max-w-100 object-contain"
-                unoptimized
-              />
-            </div>
+            )}
           </div>
+        )}
 
-          {/* Bottom-left two cards */}
-          {STATS.slice(2).map((stat) => {
-            const Icon = stat.icon;
-            return (
-              <div
-                key={stat.label}
-                className="flex flex-col justify-between rounded-(--radius) bg-muted p-6 sm:p-8"
-              >
-                <Icon className="mb-8 h-9 w-9 text-primary" stroke={1.75} />
-                <div>
-                  <span className="block text-[clamp(2.5rem,4vw,3.5rem)] leading-none font-medium tracking-tight text-foreground tabular-nums">
-                    {stat.value}
-                  </span>
-                  <p className="card-text mt-3">{stat.label}</p>
-                </div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+          {top.map((stat, i) => (
+            <StatCard key={stat.label} stat={stat} index={i} />
+          ))}
+
+          {/* Tall highlight card */}
+          {highlight?.value && (
+            <div
+              className="rise flex flex-col justify-between overflow-hidden rounded-xl bg-accent p-6 pb-0 sm:col-span-2 sm:p-8 sm:pb-0 lg:col-span-1 lg:row-span-2"
+              style={{ '--d': '160ms' }}
+            >
+              <div>
+                <HighlightIcon
+                  className="mb-8 size-9 text-accent-foreground"
+                  stroke={1.75}
+                  aria-hidden="true"
+                />
+                <span className={`${VALUE_CLASS} text-accent-foreground`}>{highlight.value}</span>
+                {highlight.label && (
+                  <p className="mt-3 text-base leading-relaxed text-accent-foreground/80">
+                    {highlight.label}
+                  </p>
+                )}
               </div>
-            );
-          })}
+
+              {highlight.image?.src && (
+                <div className="mt-8 flex justify-center">
+                  <RevealImage
+                    effect="rise"
+                    src={highlight.image.src}
+                    alt={highlight.image.alt ?? ''}
+                    width={highlight.image.width ?? 350}
+                    height={highlight.image.height ?? 150}
+                    sizes="(min-width: 1024px) 33vw, 100vw"
+                    className="h-auto w-full max-w-sm object-contain"
+                  />
+                </div>
+              )}
+            </div>
+          )}
+
+          {bottom.map((stat, i) => (
+            <StatCard key={stat.label} stat={stat} index={i + 2} />
+          ))}
         </div>
       </div>
     </section>

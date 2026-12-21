@@ -205,14 +205,14 @@
           "title": "Enterprise Financial",
           "description": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows.",
           "href": "/casestudies/north-american-financial-services-provider-increases-engagement-by-51-through-automated-engagement-workflows",
-          "image": "/header/impact-banner-2.webp",
+          "image": "/header/impact-banner-4.png",
           "imageAlt": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows."
         },
         {
           "title": "Asia-Pacific Healthcare",
           "description": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy.",
           "href": "/casestudies/asia-pacific-healthcare-organization-improves-lead-conversion-by-34-through-funnel-aligned-video-strategy",
-          "image": "/header/impact-banner-3.webp",
+          "image": "/header/impact-banner-3.png",
           "imageAlt": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy."
         }
       ]
@@ -1458,7 +1458,6 @@
       ]
     }
   },
-
   "Home": {
     "Hero": {
       "videoSrc": "/home/hero/hero.mp4",
@@ -1513,7 +1512,6 @@
         }
       }
     },
-
     "Approach": {
       "eyebrow": "Our approach",
       "title": "Every strategy starts with understanding",
@@ -1523,15 +1521,15 @@
       "ctaHref": "/contact-us",
       "images": {
         "main": {
-          "src": "/home/section_3/pawel-czerwinski-6lqdfgob1iw-unsplash.webp",
+          "src": "/home/section_3/hero-long-banner.jpg",
           "alt": "Our team discussing B2B marketing strategy"
         },
         "dashboard": {
-          "src": "/home/section_3/stripped-compressed-pink-themed-corporate-training-seminar.webp",
+          "src": "/home/section_3/user-banner-3.png",
           "alt": "Marketing intelligence and campaign performance dashboard"
         },
         "planning": {
-          "src": "/home/section_3/stripped_compressed_Vibrant Pink Collaborative Tech Office.png",
+          "src": "/home/section_3/user-banner-4.png",
           "alt": "A marketing team planning content and campaign messaging"
         },
         "banner": {
@@ -1692,7 +1690,7 @@
       "featured": {
         "company": "CXO Tech Hub",
         "logo": "cxotechhub.svg",
-        "image": "/home/section_6/anthony-rosset-5r5554u-mho-unsplash.webp",
+        "image": "/home/section_6/images.png",
         "link": "https://example.com",
         "tags": "Technology / Business Leadership",
         "title": "Technology insights for modern leaders.",
@@ -1743,7 +1741,7 @@
       ],
       "cards": {
         "buyerIntent": {
-          "image": "/home/section_8/stripped-compressed-pink-themed-corporate-training-seminar.webp",
+          "image": "/home/section_8/banner-card-1.jpg",
           "imageAlt": "Marketing professionals exploring B2B buyer intelligence",
           "link": "#",
           "tag": "B2B Marketing",
@@ -1751,7 +1749,7 @@
           "subtitle": "Explore how buyer behaviour, account activity, and multiple intent signals help marketing teams understand where prospects are in their decision-making journey."
         },
         "aiMarketing": {
-          "image": "/home/section_8/stripped-compressed-vibrant-pink-collaborative-tech-office.webp",
+          "image": "/home/section_8/banner-card-2.jpeg",
           "imageAlt": "Marketing professional exploring AI-powered marketing",
           "link": "#",
           "tag": "AI & Marketing",

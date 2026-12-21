@@ -9,6 +9,7 @@
 
 @theme {
   --spacing: 0.27rem;
+
   --animate-move-up-right: moveUpRight 6s ease-in-out infinite;
   --animate-move-down-left: moveDownLeft 5s ease-in-out infinite;
   --animate-move-right: moveRight 4s ease-in-out infinite;
@@ -16,9 +17,11 @@
   --animate-move-down-right: moveDownRight 3s ease-in-out infinite;
   --animate-move-left: moveLeft 8s ease-in-out infinite;
   --animate-move-up: moveUp 6s ease-in-out infinite;
+  --animate-marquee-vertical: marquee-vertical var(--duration, 30s) linear infinite;
 
   @keyframes moveUpRight {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -30,13 +33,10 @@
     75% {
       transform: translate(50%, -50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes moveDownLeft {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -48,13 +48,10 @@
     75% {
       transform: translate(-50%, 50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes moveRight {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -66,13 +63,10 @@
     75% {
       transform: translate(50%, -50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes moveUpLeft {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -84,13 +78,10 @@
     75% {
       transform: translate(-50%, -50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes moveDownRight {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -102,13 +93,10 @@
     75% {
       transform: translate(50%, 50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes moveLeft {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -120,13 +108,10 @@
     75% {
       transform: translate(-50%, 50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes moveUp {
-    0% {
+    0%,
+    100% {
       transform: translate(0, 0);
     }
     25% {
@@ -138,18 +123,17 @@
     75% {
       transform: translate(-50%, -50%);
     }
-    100% {
-      transform: translate(0, 0);
-    }
   }
-
   @keyframes rise {
     from {
       opacity: 0;
       transform: translateY(1rem);
     }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
-
   @keyframes marquee-vertical {
     from {
       transform: translateY(0);
@@ -190,12 +174,6 @@
   --sidebar-ring: #000000;
   --font-sans: var(--font-supreme), ui-sans-serif, system-ui, sans-serif;
   --radius: 1.4rem;
-  --shadow-x: 0;
-  --shadow-y: 1px;
-  --shadow-blur: 3px;
-  --shadow-spread: 0px;
-  --shadow-opacity: 0.1;
-  --shadow-color: #000000;
   --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
   --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
   --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
@@ -204,8 +182,6 @@
   --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
   --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
   --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
-  --tracking-normal: 0em;
-  --spacing: 0.27rem;
 }
 
 .dark {
@@ -236,22 +212,6 @@
   --sidebar-accent-foreground: #ff5ce1;
   --sidebar-border: #33353a;
   --sidebar-ring: #ff5ce1;
-  --font-sans: var(--font-supreme), ui-sans-serif, system-ui, sans-serif;
-  --radius: 1.4rem;
-  --shadow-x: 0;
-  --shadow-y: 1px;
-  --shadow-blur: 3px;
-  --shadow-spread: 0px;
-  --shadow-opacity: 0.1;
-  --shadow-color: #000000;
-  --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
-  --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
-  --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
-  --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
-  --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
-  --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
-  --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
-  --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
 }
 
 @theme inline {
@@ -301,21 +261,19 @@
   html {
     scroll-behavior: smooth;
   }
+
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .rise {
-      animation: none;
-    }
-  }
-}
 
-@layer utilities {
-  .animate-marquee-vertical {
-    animation: marquee-vertical var(--duration, 30s) linear infinite;
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
@@ -347,6 +305,7 @@
   .card-title {
     @apply text-lg leading-snug font-medium tracking-tight text-foreground sm:text-xl;
   }
+
   .card-text {
     @apply text-sm leading-relaxed text-pretty text-muted-foreground sm:text-base;
   }
@@ -354,10 +313,12 @@
   .tag {
     @apply inline-flex items-center rounded-full border border-border bg-muted px-3 py-1 text-xs font-medium text-muted-foreground;
   }
+
   .rise {
     animation: rise 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
     animation-delay: var(--d, 0ms);
   }
+
   .bubble-btn::before {
     content: '';
     @apply pointer-events-none absolute top-[2px] left-[2px] z-12 h-[calc(100%-4px)] w-[calc(100%-4px)] scale-95 rounded-[inherit] bg-secondary opacity-0 transition-all duration-500 ease-in-out;

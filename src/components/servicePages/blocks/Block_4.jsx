@@ -1,82 +1,79 @@
-import { Button } from '../../ui/Button';
-import { Reveal } from '../../ui/Reveal';
 import {
-  IconFileInvoice,
+  IconArrowRight,
   IconBellRinging,
   IconChartLine,
-  IconShieldCheck,
+  IconFileInvoice,
   IconRefresh,
+  IconShieldCheck,
   IconUsers,
-  IconArrowRight,
 } from '@tabler/icons-react';
 
-const featureData = [
-  {
-    icon: IconFileInvoice,
-    heading: 'Smart invoicing',
-    paragraph: 'Create and send branded invoices in seconds with reusable templates.',
-  },
-  {
-    icon: IconBellRinging,
-    heading: 'Auto reminders',
-    paragraph: 'Polite follow-ups go out automatically before and after the due date.',
-  },
-  {
-    icon: IconChartLine,
-    heading: 'Cash flow insights',
-    paragraph: 'See what is paid, pending, and overdue on one clear dashboard.',
-  },
-  {
-    icon: IconShieldCheck,
-    heading: 'Secure payments',
-    paragraph: 'Bank-grade encryption and fraud checks on every transaction.',
-  },
-  {
-    icon: IconRefresh,
-    heading: 'Recurring billing',
-    paragraph: 'Set it once and let retainers and subscriptions bill themselves.',
-  },
-  {
-    icon: IconUsers,
-    heading: 'Team access',
-    paragraph: 'Invite teammates and control who can view, edit, or approve.',
-  },
-];
+import { Button } from '@/components/ui/Button';
 
-export function Block_4() {
+// Icons can't travel through JSON, so data uses string keys
+const ICONS = {
+  invoice: IconFileInvoice,
+  reminder: IconBellRinging,
+  chart: IconChartLine,
+  shield: IconShieldCheck,
+  refresh: IconRefresh,
+  users: IconUsers,
+};
+
+export function Block_4({ data = {} }) {
+  const { id, eyebrow, heading, lead, features = [] } = data;
+
   return (
-    <section id="features" className="section-padding bg-muted/50">
+    <section id={id} className="section-padding overflow-hidden bg-muted/50">
       <div className="content-container">
-        <div className="section-head mx-auto text-center">
-          <p className="section-eyebrow">Features</p>
-          <h2 className="section-title">Amazing features, built for getting paid.</h2>
-          <p className="section-lead">
-            Everything you need to invoice, collect, and understand your cash flow in one place.
-          </p>
-        </div>
+        {(eyebrow || heading || lead) && (
+          <div className="section-head mx-auto text-center">
+            {eyebrow && <p className="section-eyebrow rise">{eyebrow}</p>}
+            {heading && (
+              <h2 className="section-title rise" style={{ '--d': '100ms' }}>
+                {heading}
+              </h2>
+            )}
+            {lead && (
+              <p className="section-lead rise" style={{ '--d': '200ms' }}>
+                {lead}
+              </p>
+            )}
+          </div>
+        )}
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {featureData.map(({ icon: Icon, heading, paragraph }) => (
-            <Reveal key={heading} className="flex flex-col rounded-xl bg-card p-6">
-              <span className="mb-5 inline-flex size-12 items-center justify-center rounded-full bg-accent text-accent-foreground">
-                <Icon stroke={1.75} className="size-6" aria-hidden="true" />
-              </span>
-              <h3 className="card-title">{heading}</h3>
-              <p className="card-text mt-2 flex-1">{paragraph}</p>
-              <Button
-                as="a"
-                href="/"
-                variant="link"
-                size="sm"
-                className="mt-5 self-start"
-                rightIcon={<IconArrowRight stroke={2} />}
-                iconMotion="arrow"
-              >
-                Learn more
-              </Button>
-            </Reveal>
-          ))}
-        </div>
+        {features.length > 0 && (
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+            {features.map(({ icon, heading: title, paragraph, cta }, i) => {
+              const Icon = ICONS[icon] ?? IconFileInvoice;
+              return (
+                <li
+                  key={title}
+                  className="rise flex flex-col items-start rounded-xl bg-card p-5 sm:p-6"
+                  style={{ '--d': `${Math.min(i, 5) * 80}ms` }}
+                >
+                  <span className="mb-5 inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-accent-foreground">
+                    <Icon stroke={1.75} className="size-6" aria-hidden="true" />
+                  </span>
+                  <h3 className="card-title">{title}</h3>
+                  <p className="card-text mt-2 flex-1">{paragraph}</p>
+                  {cta?.label && (
+                    <Button
+                      href={cta.href}
+                      variant="link"
+                      size="sm"
+                      className="mt-5 self-start"
+                      rightIcon={<IconArrowRight stroke={2} />}
+                      iconMotion="arrow"
+                    >
+                      {cta.label}
+                    </Button>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        )}
       </div>
     </section>
   );

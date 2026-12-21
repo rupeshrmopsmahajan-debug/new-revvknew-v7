@@ -1,7 +1,7 @@
 {
   "Meta": {
     "title": "Revvknew",
-    "description": "Your site description"
+    "description": "Cross-industry marketing solutions for enterprise brands seeking measurable growth."
   },
   "NotFound": {
     "code": "404",
@@ -205,14 +205,14 @@
           "title": "Enterprise Financial",
           "description": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows.",
           "href": "/casestudies/north-american-financial-services-provider-increases-engagement-by-51-through-automated-engagement-workflows",
-          "image": "/header/impact-banner-2.webp",
+          "image": "/header/impact-banner-2.png",
           "imageAlt": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows."
         },
         {
           "title": "Asia-Pacific Healthcare",
           "description": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy.",
           "href": "/casestudies/asia-pacific-healthcare-organization-improves-lead-conversion-by-34-through-funnel-aligned-video-strategy",
-          "image": "/header/impact-banner-3.webp",
+          "image": "/header/impact-banner-3.png",
           "imageAlt": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy."
         }
       ]
@@ -225,28 +225,28 @@
             {
               "key": "videoIntentSequencing",
               "label": "Video Intent Sequencing",
-              "description": "Turn viewers into verified leads with multi-step YouTube engagement workflows.",
+              "description": "Turn viewers into verified leads via YouTube.",
               "icon": "helpCircle",
               "href": "/methodologies/video-intent-sequencing"
             },
             {
               "key": "paidSocialOptimization",
               "label": "Paid Social Optimization",
-              "description": "Reduce cost-per-lead on LinkedIn, Meta, and TikTok with intent-based audience targeting.",
+              "description": "Lower cost-per-lead with intent-based targeting.",
               "icon": "gripVertical",
               "href": "/methodologies/paid-social-optimization"
             },
             {
               "key": "whiteLabelReporting",
               "label": "White-Label Reporting",
-              "description": "Deliver client-ready campaign dashboards with your branding and no external logos.",
+              "description": "Client-ready reports under your brand.",
               "icon": "chartBar",
               "href": "/methodologies/white-label-reporting"
             },
             {
               "key": "webinarAcceleration",
               "label": "Webinar Acceleration",
-              "description": "Recognize real-time buying signals across every stage of the customer journey.",
+              "description": "Spot buying signals at every journey stage.",
               "icon": "share",
               "href": "/methodologies/webinar-acceleration"
             }
@@ -258,28 +258,28 @@
             {
               "key": "inMarketMQLConversion",
               "label": "In-Market MQL Conversion",
-              "description": "Spot in-market buyers early and convert them into MQLs.",
+              "description": "Find in-market buyers early and convert to MQLs.",
               "icon": "stack2",
               "href": "/methodologies/in-market-mql-conversion"
             },
             {
               "key": "banttoSQLTransition",
               "label": "BANT-to-SQL Transition",
-              "description": "Convert verified buyers into sales-accepted leads via scoring.",
+              "description": "Turn verified buyers into sales-accepted leads.",
               "icon": "code",
               "href": "/methodologies/bant-to-sql-transition"
             },
             {
               "key": "abmAccountExpansion",
               "label": "ABM Account Expansion",
-              "description": "Expand enterprise accounts using intent and multichannel outreach.",
+              "description": "Grow enterprise accounts with intent and outreach.",
               "icon": "trendingUp",
               "href": "/methodologies/abm-account-expansion"
             },
             {
               "key": "predictiveDataEnrichment",
               "label": "Predictive Data Enrichment",
-              "description": "Predict buyer intent using 87+ signals and real-time alerts.",
+              "description": "Predict buyer intent using 87+ signals.",
               "icon": "components",
               "href": "/methodologies/predictive-data-enrichment"
             },
@@ -385,14 +385,14 @@
         {
           "title": "Enterprise Financial",
           "description": "North American Financial Institution Optimization",
-          "image": "/header/vertical-banner-1.webp",
+          "image": "/header/vertical-banner-1.png",
           "imageAlt": "North American Financial Institution Optimization",
           "href": "/casestudies/north-american-financial-institution-optimization"
         },
         {
           "title": "Enterprise IT",
           "description": "RegTech Company Increases SQL Growth by +210% Through ABM.",
-          "image": "/header/vertical-banner-2.webp",
+          "image": "/header/vertical-banner-2.png",
           "imageAlt": "RegTech Company Increases SQL Growth by +210% Through ABM.",
           "href": "/casestudies/regtech-company-increases-sql-growth-by-210-through-abm"
         }
@@ -401,7 +401,7 @@
   },
   "Footer": {
     "homeAriaLabel": "Go to homepage",
-    "description": "B2B marketing, data intelligence and media solutions for brands building meaningful growth.",
+    "description": "Cross-industry marketing solutions, data intelligence and media support for enterprise brands building measurable growth.",
     "email": "njagani@revvknew.com",
     "headings": {
       "social": "Follow us",
@@ -417,49 +417,57 @@
         "title": "Expertise",
         "links": {
           "bantLeadGen": {
-            "label": "B2B Lead Generation",
-            "href": "#bant-lead-gen"
+            "label": "BANT Lead Generation",
+            "href": "/expertise/bant-lead-gen"
           },
-          "executiveAppointments": {
+          "abmStrategy": {
             "label": "Account-Based Marketing",
-            "href": "#executive-appointments"
+            "href": "/expertise/abm-strategy"
           },
           "sqlGeneration": {
-            "label": "Lead Qualification",
-            "href": "#sql-generation"
+            "label": "SQL Generation",
+            "href": "/expertise/sql-generation"
           },
           "contentSyndication": {
             "label": "Content Syndication",
-            "href": "#content-syndication"
+            "href": "/expertise/content-syndication"
           },
           "emailMarketing": {
             "label": "Email Marketing",
-            "href": "#email-marketing"
+            "href": "/expertise/email-marketing"
+          },
+          "intentDataSyndication": {
+            "label": "Intent Data Syndication",
+            "href": "/expertise/intent-data-syndication"
           }
         }
       },
       "methodologies": {
         "title": "Methodologies",
         "links": {
-          "paidSocialOptimization": {
-            "label": "Marketing Intelligence",
-            "href": "#paid-social-optimization"
-          },
-          "whiteLabelReporting": {
-            "label": "Marketing Analytics",
-            "href": "#white-label-reporting"
-          },
-          "webinarAcceleration": {
-            "label": "Webinar Marketing",
-            "href": "#webinar-acceleration"
-          },
           "inMarketMqlConversion": {
-            "label": "Buyer Intent Strategy",
-            "href": "#in-market-mql-conversion"
+            "label": "In-Market MQL Conversion",
+            "href": "/methodologies/in-market-mql-conversion"
+          },
+          "bantToSqlTransition": {
+            "label": "BANT-to-SQL Transition",
+            "href": "/methodologies/bant-to-sql-transition"
           },
           "abmAccountExpansion": {
             "label": "ABM Account Expansion",
-            "href": "#abm-account-expansion"
+            "href": "/methodologies/abm-account-expansion"
+          },
+          "paidSocialOptimization": {
+            "label": "Paid Social Optimization",
+            "href": "/methodologies/paid-social-optimization"
+          },
+          "webinarAcceleration": {
+            "label": "Webinar Acceleration",
+            "href": "/methodologies/webinar-acceleration"
+          },
+          "predictiveDataEnrichment": {
+            "label": "Predictive Data Enrichment",
+            "href": "/methodologies/predictive-data-enrichment"
           }
         }
       },
@@ -467,24 +475,28 @@
         "title": "Industries",
         "links": {
           "technologySaas": {
-            "label": "Technology & SaaS",
-            "href": "#tech-saas"
+            "label": "Technology & Emerging SaaS",
+            "href": "/verticals/technology-and-emerging-saas"
           },
           "fintechFinancialServices": {
             "label": "FinTech & Financial Services",
-            "href": "#fintech"
+            "href": "/verticals/finTech-and-financial-services"
           },
           "lifeSciencesHealthcare": {
             "label": "Life Sciences & Healthcare",
-            "href": "#life-sciences"
+            "href": "/verticals/life-sciences-and-healthcare"
           },
           "retailConsumerGoods": {
             "label": "Retail & Consumer Goods",
-            "href": "#retail"
+            "href": "/verticals/retail-and-consumer-goods"
           },
           "manufacturingIndustrials": {
             "label": "Manufacturing & Industrials",
-            "href": "#manufacturing"
+            "href": "/verticals/manufacturing-and-industrials"
+          },
+          "publicandPhianthropic": {
+            "label": "Public & Philanthropic",
+            "href": "/verticals/public-philanthropic"
           }
         }
       },
@@ -493,23 +505,27 @@
         "links": {
           "ourStudio": {
             "label": "About Revknew",
-            "href": "#our-studio"
-          },
-          "growthScience": {
-            "label": "B2B Growth Insights",
-            "href": "#growth-science"
+            "href": "/our-studio"
           },
           "clientSuccessStories": {
-            "label": "Our Media Network",
-            "href": "#client-success-stories"
+            "label": "Client Success Stories",
+            "href": "/casestudies/north-american-financial-institution-optimization"
+          },
+          "industryBlogs": {
+            "label": "Industry Blogs",
+            "href": "/blogs"
+          },
+          "researchReports": {
+            "label": "Research Reports",
+            "href": "/research"
           },
           "roiValueTools": {
-            "label": "Marketing Resources",
-            "href": "#roi-value-tools"
+            "label": "ROI & Value Tools",
+            "href": "/tools"
           },
-          "complianceOutcomes": {
+          "contactEnquiries": {
             "label": "Contact & Enquiries",
-            "href": "#compliance-outcomes"
+            "href": "/contact-us"
           }
         }
       }
@@ -517,26 +533,26 @@
     "socialLinks": {
       "linkedin": {
         "label": "LinkedIn",
-        "href": "https://linkedin.com"
+        "href": "https://www.linkedin.com/company/revvknewmedia"
       },
       "instagram": {
         "label": "Instagram",
-        "href": "https://instagram.com"
+        "href": "https://www.instagram.com/revvknew/"
       },
       "x": {
         "label": "X",
-        "href": "https://x.com"
+        "href": "https://x.com/revvknew"
       },
       "facebook": {
         "label": "Facebook",
-        "href": "https://facebook.com"
+        "href": "https://www.facebook.com/revvknewmedia/"
       },
       "youtube": {
         "label": "YouTube",
-        "href": "https://youtube.com"
+        "href": "https://www.youtube.com/channel/UCMYjh2xzeu_6SFpp3ntqAqQ"
       }
     },
-    "askAiPrompt": "Tell me about Revvknew Media and their B2B demand generation and media solutions.",
+    "askAiPrompt": "Tell me about Revvknew Media and their cross-industry marketing solutions, demand generation and media capabilities.",
     "askAiLinks": {
       "claude": {
         "label": "Claude",
@@ -605,13 +621,14 @@
         "href": "/privacy-policy"
       }
     },
-    "copyright": "© {year} Revknew Media. All rights reserved."
+    "copyright": "© {year} Revvknew Media. All rights reserved."
   },
   "cookie-consent": {
     "title": "We use cookies",
     "description": "Necessary cookies keep the site working. With your permission we also use a few for analytics and to measure campaigns.",
     "privacy": "Privacy policy",
     "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
     "save": "Save choices",
     "manage": "Manage",
     "alwaysOn": "Always on",
@@ -697,7 +714,9 @@
       {
         "id": "how-we-use-information",
         "title": "How we use your information",
-        "paragraphs": ["We use the information we collect to:"],
+        "paragraphs": [
+          "We use the information we collect to:"
+        ],
         "items": [
           {
             "title": "Provide our services:",
@@ -772,7 +791,9 @@
       {
         "id": "your-rights",
         "title": "Your rights and choices",
-        "paragraphs": ["Depending on where you live, you may have the right to:"],
+        "paragraphs": [
+          "Depending on where you live, you may have the right to:"
+        ],
         "items": [
           {
             "title": "Access:",
@@ -821,9 +842,9 @@
     "contact": {
       "title": "Contact us",
       "text": "If you have questions about this policy or want to use any of your rights, get in touch and we will reply as soon as we can.",
-      "email": "privacy@revvknew.com",
-      "phone": "+91 00000 00000",
-      "phoneRaw": "+910000000000",
+      "email": "njagani@revvknew.com",
+      "phone": "+91 972 796 8708",
+      "phoneRaw": "+919727968708",
       "address": "Revvknew, Pune, Maharashtra, India"
     },
     "help": {
@@ -871,7 +892,9 @@
       {
         "id": "why-we-use-cookies",
         "title": "Why we use cookies",
-        "paragraphs": ["We use cookies to:"],
+        "paragraphs": [
+          "We use cookies to:"
+        ],
         "items": [
           {
             "title": "Keep the website working:",
@@ -989,49 +1012,49 @@
   },
   "Contact": {
     "hero": {
-      "title": "Seeing is believing.",
-      "description": "We’d love to show you a demo in action. Get specific use cases, personalized pricing, and answers to all your questions.",
-      "eyebrow": "Built for creativity, loved for efficiency",
-      "audienceLabel": "B2B audience connections"
+      "title": "Let's start a conversation.",
+      "description": "Tell us about your goals, your audience and your timeline. Our team will help you understand what a marketing program could look like for your business.",
+      "eyebrow": "One conversation. Unlimited possibilities.",
+      "audienceLabel": "Database contacts"
     },
     "stats": {
-      "manualTasks": "Manual tasks eliminated",
-      "consistency": "Design consistency",
-      "assets": "Assets created"
+      "manualTasks": "Inquiry response time",
+      "consistency": "Campaign quality score",
+      "assets": "Global offices"
     },
     "security": {
-      "heading": "Security",
+      "heading": "Compliance and trust",
       "items": {
         "soc2": {
-          "title": "SOC 2 Type II",
-          "description": "Certified security controls."
+          "title": "GDPR compliance",
+          "description": "Operations aligned with European Union data protection standards."
         },
         "oauth": {
-          "title": "Scoped OAuth",
-          "description": "Least-privilege access, per tool and per user."
+          "title": "CCPA compliance",
+          "description": "Respecting privacy rights for California residents."
         },
         "audit": {
-          "title": "Every action logged",
-          "description": "User, team, project, action, and outcome."
+          "title": "CASL and ACMA compliance",
+          "description": "Following Canadian and Australian marketing regulations."
         },
         "sso": {
-          "title": "SSO & SCIM",
-          "description": "Single sign-on with directory-synced access."
+          "title": "Strict opt-in methods",
+          "description": "Regular security audits and robust data hygiene protocols."
         }
       }
     },
     "links": {
       "existing": "Existing customer or support question? <support>Support</support>",
-      "exploring": "Just exploring? <docs>Docs</docs>"
+      "exploring": "Just exploring?"
     },
     "flip": {
-      "title": "Let’s talk",
-      "eyebrow": "Your Needs",
+      "title": "Let's talk",
+      "eyebrow": "Your needs",
       "bookCall": "Book a call"
     },
     "book": {
       "title": "Book a call",
-      "eyebrow": "Choose a time for your invite",
+      "eyebrow": "Choose a time for your conversation",
       "back": "Back to form",
       "iframeTitle": "Book a call with our team"
     },
@@ -1071,28 +1094,28 @@
         }
       },
       "consent": "By submitting this form, you agree to our <privacy>Privacy Policy</privacy>.",
-      "success": "Thanks, we’ll be in touch shortly.",
+      "success": "Thank you. Our team will be in touch within one business day.",
       "submit": "Send Message",
       "genericError": "Could not send your message. Please try again."
     }
   },
   "MediaKit": {
     "hero": {
-      "title": "Everything you need to feature our work",
-      "lead": "Logos, brand guidelines, audience data and project highlights for press, partners and event teams.",
+      "title": "Resources for media partners and enterprise teams",
+      "lead": "Brand assets, audience information and program details for press, partners and event teams who work with Revvknew.",
       "cta": "Download media kit"
     },
     "form": {
-      "intro": "Choose a media kit and tell us where to send updates. Your download starts right after.",
+      "intro": "Select the media kit that fits your needs and tell us where to send updates. Your download starts right after.",
       "type": "Media kit type",
-      "email": "Email",
+      "email": "Work email",
       "emailPlaceholder": "name@company.com",
       "jobTitle": "Job title",
       "jobTitlePlaceholder": "Head of Partnerships",
       "cancel": "Cancel",
       "submit": "Download media kit",
-      "submitting": "Preparing download",
-      "emailRequired": "Please enter your email.",
+      "submitting": "Preparing your download",
+      "emailRequired": "Please enter your email address.",
       "error": "Something went wrong. Please try again.",
       "successTitle": "Your media kit is downloading.",
       "successHint": "Nothing happened?",
@@ -1106,7 +1129,7 @@
     },
     "stats": {
       "ariaLabel": "Media kit statistics",
-      "headline": "The numbers behind the work",
+      "headline": "The numbers behind our work",
       "tabsLabel": "Media kit categories",
       "cta": "Get the full media kit",
       "categories": {
@@ -1118,56 +1141,56 @@
             "decisionMakers": "Decision makers"
           },
           "highlights": {
-            "subscribers": "48K subscribers",
-            "operations": "Operations leads",
-            "openRate": "41% open rate",
-            "energy": "Energy managers",
-            "countries": "18 countries"
+            "subscribers": "237M+ database contacts",
+            "operations": "Enterprise decision makers",
+            "openRate": "12+ industries served",
+            "energy": "Global audience reach",
+            "countries": "5 global offices"
           }
         },
         "reach": {
           "label": "Reach",
           "stats": {
-            "visits": "Yearly site visits",
-            "press": "Press features",
-            "countries": "Countries"
+            "visits": "Annual tele-connects",
+            "press": "Emails delivered yearly",
+            "countries": "Campaigns delivered"
           },
           "highlights": {
-            "articles": "120+ articles",
-            "visits": "2.4M visits",
-            "time": "3.1 min on site",
-            "inboxes": "48K inboxes",
-            "followers": "310K followers"
+            "articles": "98K+ campaigns delivered",
+            "visits": "4M+ tele-connects annually",
+            "time": "20M+ emails per year",
+            "inboxes": "96K+ leads per month",
+            "followers": "500+ enterprise clients"
           }
         },
         "impact": {
           "label": "Impact",
           "stats": {
-            "capacity": "Clean capacity",
-            "co2": "CO₂ avoided",
-            "projects": "Projects delivered"
+            "capacity": "Qualified leads",
+            "co2": "Cost per lead improvement",
+            "projects": "Programs delivered"
           },
           "highlights": {
-            "installed": "340 MW installed",
-            "co2": "1.2M t CO₂ avoided",
-            "projects": "210+ projects",
-            "countries": "18 countries",
-            "communities": "Communities served"
+            "installed": "15K+ qualified leads for SaaS platforms",
+            "co2": "40% lower cost per lead through ABM",
+            "projects": "50K+ decision makers reached in healthcare",
+            "countries": "500+ BANT-qualified appointments",
+            "communities": "300% e-commerce conversion increase"
           }
         },
         "partners": {
           "label": "Partners",
           "stats": {
-            "partners": "Active partners",
-            "awards": "Industry awards",
-            "repeat": "Repeat clients"
+            "partners": "Media and agency partners",
+            "awards": "Compliance certifications",
+            "repeat": "Client retention"
           },
           "highlights": {
-            "partners": "85+ partners",
-            "awards": "12 awards",
-            "repeat": "94% repeat",
-            "reports": "Co-authored reports",
-            "events": "Joint events"
+            "partners": "150+ media partners",
+            "awards": "GDPR, CCPA, CASL, ACMA compliant",
+            "repeat": "98% client satisfaction",
+            "reports": "White-label program support",
+            "events": "Dedicated account management"
           }
         }
       }
@@ -1177,37 +1200,37 @@
       "lead": "Hear how partners, press and sponsors feel about working with us.",
       "items": {
         "enterprise": {
-          "quote": "The media kit gave our procurement team everything they needed in one download. with no back and forth.",
+          "quote": "The media kit gave our procurement team everything they needed in one download, with no back and forth.",
           "name": "Aisha Raman",
           "role": "Head of Marketing, Northwind"
         },
         "publisher": {
-          "quote": "Clear rate cards and placements made the partnership easy to approve.",
+          "quote": "Clear program details and flexible terms made the partnership easy to approve.",
           "name": "Daniel Okoye",
           "role": "Partnerships Lead, Bright Press"
         },
         "agency": {
-          "quote": "Our clients get consistent assets and a clear process every time.",
+          "quote": "Our clients receive consistent assets and a clear process every time we work together.",
           "name": "Mei Tanaka",
           "role": "Director, Kintsugi Agency"
         },
         "leadgen": {
-          "quote": "The sponsorship kit showed up front, so we could plan with confidence.",
+          "quote": "The sponsorship details were clear from the start, so we could plan with confidence.",
           "name": "Lucas Meyer",
           "role": "Demand Gen Manager, Labsbo"
         },
         "events": {
-          "quote": "Fast replies, accurate numbers and a team that follows through.",
+          "quote": "Fast replies, accurate numbers and a team that follows through on every commitment.",
           "name": "Priya Nair",
           "role": "Event Marketing, OdeaoLabs"
         },
         "reporting": {
-          "quote": "Reporting is transparent and easy to share with leadership.",
+          "quote": "Reporting is transparent and easy to share with leadership across our organization.",
           "name": "Tom Becker",
           "role": "VP Growth, Boxefi"
         },
         "partner": {
-          "quote": "Working with this team has been one of our strongest partnerships. The audience quality, the communication for the year.",
+          "quote": "Working with this team has been one of our strongest partnerships. The audience quality and communication stand out year after year.",
           "name": "Sofia Alvarez",
           "role": "CMO, Spectrum"
         }
@@ -1216,58 +1239,66 @@
   },
   "About": {
     "intro": {
-      "eyebrow": "About Lumen Studio",
-      "title": "We design digital products people actually enjoy using",
-      "description": "Lumen is an independent studio of designers, motion artists and engineers. We help ambitious teams turn fuzzy ideas into products that look sharp, feel alive and ship on time.",
-      "primary_label": "See our results",
-      "primary_href": "#results",
+      "eyebrow": "About Revvknew",
+      "title": "Where Strategy Meets Execution, Revenue Follows",
+      "description": "For the past five years, Revvknew Media has helped businesses connect more effectively with their audiences. We are a marketing partner focused on data, strategy, and execution; all working toward one goal: delivering measurable growth across industries, channels, and markets.",
+      "primary_label": "Get in Touch",
+      "primary_href": "/contact-us",
       "secondary_label": "How we work",
       "secondary_href": "#workflow",
-      "pillars": ["Brand", "Product", "Motion", "Engineering"],
-      "image": "/media-kit/media-kit-hero.png",
+      "pillars": [
+        "Brand",
+        "Product",
+        "Motion",
+        "Engineering"
+      ],
+      "image": "/about/hero-banner.webp",
       "image_alt": "The Lumen team collaborating around laptops in a bright studio"
     },
     "numbers": {
       "eyebrow": "Our impact",
-      "title_1": "We partner with founders",
-      "title_2": "and product teams",
-      "title_3": "to ship work that moves the needle.",
-      "pill_images": ["/home/cta/avatar-1.jpg", "/home/cta/avatar-2.jpg"],
-      "description": "Fourteen years, one idea: great craft compounds. Here is what that looks like in numbers.",
+      "title_1": "",
+      "title_2": "Our Studio: The Engine of Modern Marketing.",
+      "title_3": "",
+      "pill_images": [
+        "/about/fernanda-rojas.avif",
+        "/about/hassan-mirza.avif"
+      ],
+      "description": "Global Footprint, Local Intelligence. With 5 strategically located offices and 160+ marketing professionals worldwide.",
       "stats": [
         {
-          "value": "120+",
-          "label": "Projects shipped"
+          "value": "237 M+",
+          "label": "Verified B2B Contacts"
         },
         {
-          "value": "14",
-          "label": "Years in business"
+          "value": "98 K+",
+          "label": "Campaigns Delivered"
         },
         {
-          "value": "98%",
-          "label": "Client retention"
+          "value": "4 M+",
+          "label": "Sales Conversations or Call Connections Annually"
         },
         {
-          "value": "$48M",
-          "label": "Revenue influenced"
+          "value": "20 M+",
+          "label": "Emails Delivered Yearly"
         }
       ],
       "testimonials": [
         {
-          "quote": "Lumen felt like an extension of our own team. They challenged our assumptions and still hit every deadline.",
-          "name": "Priya Nair",
-          "role": "Head of Product, Finlo"
+          "quote": "BANT qualification was a black hole. Leads sat untouched. Now we get sales‑ready conversations, and our reps actually look forward to the handoff.",
+          "name": "David Okafor",
+          "role": "Director of Sales Operations"
         },
         {
-          "quote": "The motion system they built is the reason our product finally feels premium. Support tickets about confusion dropped overnight.",
-          "name": "Marcus Heller",
-          "role": "CEO, Orbitly"
+          "quote": "We struggled to turn intent into pipeline. Their data sources changed that. Now we know which accounts to engage, and conversion improved noticeably.",
+          "name": "Michael Hartley",
+          "role": "Head of Demand Generation"
         }
       ]
     },
     "services": {
       "label": "(Services)",
-      "intro": "From core brand foundations to cross-functional moments.",
+      "intro": "From 1-person startups to Fortune 500 enterprises, we are the engine behind meaningful connections that drive real business outcomes.",
       "cta_label": "Let's work together",
       "cta_href": "#contact",
       "items": [
@@ -1278,7 +1309,7 @@
           "headline": "Creating motion identities that are compelling and distinct.",
           "description": "We craft motion identities that embody the core and character of brands. Each identity is created with intention: distinct, differentiated and scalable into broader systems.",
           "image": {
-            "src": "/verticals/banner.webp",
+            "src": "/about/step-1.svg",
             "alt": "Designer sketching a brand identity at a desk"
           }
         },
@@ -1289,7 +1320,7 @@
           "headline": "Building motion systems that scale your identity.",
           "description": "We build motion systems that scale across formats, teams and touchpoints, keeping everything consistent through detailed guidelines and toolkits.",
           "image": {
-            "src": "/verticals/banner.webp",
+            "src": "/about/step-2.svg",
             "alt": "Team reviewing a design system on laptops"
           }
         },
@@ -1300,7 +1331,7 @@
           "headline": "Developing motion guidelines that ensure consistency and excellence.",
           "description": "We write best practices and documentation that empower internal and external teams to keep the identity consistent and the output at the highest standard.",
           "image": {
-            "src": "/verticals/banner.webp",
+            "src": "/about/step-3.svg",
             "alt": "Laptop showing documentation and code"
           }
         },
@@ -1311,166 +1342,165 @@
           "headline": "Delivering production-ready motion toolkits for product teams.",
           "description": "We translate motion principles into reusable code tokens, easing curves and component libraries, bridging design and engineering without friction.",
           "image": {
-            "src": "/verticals/banner.webp",
+            "src": "/about/step-4.svg",
             "alt": "Developers working on a component library"
           }
         }
       ]
     },
     "principles": {
-      "eyebrow": "How we think",
-      "title": "Six principles behind every project",
-      "description": "Tools change every year. These habits do not, and they are why clients keep coming back.",
+      "eyebrow": "How we work",
+      "title": "What guides our work",
+      "description": "Our approach is built on a simple idea: marketing should be accountable to the business. We focus on the practices that make programs reliable, measurable, and respectful of your audience.",
       "items": [
         {
-          "icon": "IconTopologyStar3",
-          "title": "Start from the system",
-          "description": "We map the whole product before designing a single screen, so every decision fits a bigger picture."
+          "icon": "IconChartDots3",
+          "title": "Clarity Before Campaigns",
+          "description": "We start by defining goals, audiences, and success metrics together. A clear plan up front keeps every later decision grounded in your objectives."
         },
         {
-          "icon": "IconFileCode2",
-          "title": "Design and code stay in sync",
-          "description": "Designers and engineers share one source of truth, so what ships matches what was approved."
+          "icon": "IconArrowsShuffle",
+          "title": "Multi-Channel by Design",
+          "description": "Email, content, and tele-engagement work better together. We coordinate channels so buyers receive consistent, relevant messages wherever they are."
         },
         {
-          "icon": "IconActivity",
-          "title": "Progress you can see",
-          "description": "Weekly demos on a live build mean no surprises, and feedback always lands on something real."
+          "icon": "IconShieldCheck",
+          "title": "Privacy as a Practice",
+          "description": "Data protection is built into how we operate, not added afterward. We follow strict opt-in standards and audit our processes regularly."
         },
         {
-          "icon": "IconKey",
-          "title": "Ownership is yours",
-          "description": "Every file, token and line of code is handed over cleanly. You never depend on us to keep shipping."
+          "icon": "IconWorld",
+          "title": "One Team Across Time Zones",
+          "description": "Our five offices and 160+ professionals operate as a single team. You get local market understanding with global delivery standards."
         },
         {
-          "icon": "IconBolt",
-          "title": "Small teams, fast loops",
-          "description": "A senior crew of four to six people moves faster than a bench of twenty, with less overhead."
+          "icon": "IconRefresh",
+          "title": "Improve Every Cycle",
+          "description": "Each campaign is reviewed for what worked and what can be better. Those lessons feed directly into the next round of activity."
         },
         {
-          "icon": "IconTerminal2",
-          "title": "Measured outcomes",
-          "description": "We agree on success metrics up front and report against them after launch, not just at kickoff."
+          "icon": "IconHandshake",
+          "title": "Accountable to Outcomes",
+          "description": "We commit to the results we can control, like lead quality and delivery. If a lead does not meet the agreed criteria, we replace it."
         }
       ]
     },
     "results": {
-      "eyebrow": "Case studies",
-      "title": "Real results for real teams",
-      "description": "A few of the outcomes our clients are proudest of, in their own words.",
+      "eyebrow": "Client outcomes",
+      "title": "Results across industries",
+      "description": "Examples of how our programs performed for clients in different sectors.",
       "items": [
         {
           "id": 1,
-          "headline": "Unified design system workflow",
-          "quote": "Lumen gave our design and engineering teams one shared language. Components are reusable and consistent, and we now ship features noticeably faster.",
-          "name": "Aarav Mehta",
-          "role": "Frontend Lead, Finlo",
-          "image": "/media-kit/media-kit-hero.png",
-          "icon": "IconDeviceDesktop",
+          "headline": "SaaS demand program",
+          "quote": "The program brought us in front of buyers we had not reached before. Our team now has a steady flow of conversations with the right accounts.",
+          "name": "Meera Krishnan",
+          "role": "VP Marketing",
+          "image": "/about/european-enterprise-it-consultancy-improves-pipeline-opportunity-growth-by-plus36-three.webp",
+          "icon": "IconCloudComputing",
           "metrics": [
             {
-              "value": "40%",
-              "label": "Faster delivery",
-              "sub": "Feature shipping speed"
+              "value": "15K+",
+              "label": "Qualified leads",
+              "sub": "For a global SaaS platform"
             },
             {
-              "value": "95%",
-              "label": "Developer satisfaction",
-              "sub": "Based on internal survey"
+              "value": "40%",
+              "label": "Lower cost per lead",
+              "sub": "After ABM optimization"
             }
           ]
         },
         {
           "id": 2,
-          "headline": "Intuitive dashboard experience",
-          "quote": "The new dashboard removed the constant context switching. Our ops team has far better clarity across every project we run.",
-          "name": "Sophia Patel",
-          "role": "Operations Manager, Orbitly",
-          "image": "/media-kit/media-kit-hero.png",
-          "icon": "IconLayoutDashboard",
+          "headline": "Healthcare engagement campaign",
+          "quote": "Our content finally reached the people who make decisions. The team's understanding of healthcare audiences made a real difference.",
+          "name": "Daniel Okafor",
+          "role": "Director of Marketing",
+          "image": "/about/european-enterprise-software-group-improves-mql-qualification-speed-by-29-three.webp",
+          "icon": "IconHeartbeat",
           "metrics": [
             {
-              "value": "3.5x",
-              "label": "Efficiency gain",
-              "sub": "Across workflows"
+              "value": "50K+",
+              "label": "Decision-makers reached",
+              "sub": "Via multi-channel campaigns"
             },
             {
-              "value": "70%",
-              "label": "Fewer errors",
-              "sub": "In daily reporting"
+              "value": "85%",
+              "label": "Content engagement",
+              "sub": "On targeted materials"
             }
           ]
         },
         {
           "id": 3,
-          "headline": "Seamless team collaboration",
-          "quote": "The collaboration tooling changed how we communicate. Everything is more transparent and new hires are productive in days, not weeks.",
-          "name": "David Liu",
-          "role": "Team Lead, Northbeam",
-          "image": "/media-kit/media-kit-hero.png",
-          "icon": "IconUsers",
+          "headline": "Financial services pipeline",
+          "quote": "We asked for qualified conversations and that is what we got. The appointments were relevant, and our advisors could act on them immediately.",
+          "name": "Laura Bennett",
+          "role": "Head of Growth",
+          "image": "/about/european-technology-leader-increases-sales-acceptance-rate-from-8-to-68-through-banttosql-scoring-one.jpg.webp",
+          "icon": "IconBuildingBank",
           "metrics": [
             {
-              "value": "2x",
-              "label": "Faster onboarding",
-              "sub": "For new hires"
+              "value": "100K+",
+              "label": "Verified prospects",
+              "sub": "In a targeted database"
             },
             {
-              "value": "88%",
-              "label": "Collaboration boost",
-              "sub": "Teamwide adoption"
+              "value": "500+",
+              "label": "Qualified appointments",
+              "sub": "Delivered to the sales team"
             }
           ]
         }
       ]
     },
     "network": {
-      "eyebrow": "Our media network",
-      "title": "Ideas and insights across industries",
-      "description": "Focused platforms covering technology, leadership and business trends.",
-      "cta": "Explore platform",
+      "eyebrow": "Media properties",
+      "title": "Our publishing network",
+      "description": "A group of specialist publications sharing practical perspectives on technology, infrastructure, and business leadership.",
+      "cta": "Visit publication",
       "platforms": [
         {
           "company": "CXO Tech Hub",
           "logo": "cxotechhub.svg",
-          "image": "/about/shader-banner.jpg",
+          "image": "/about/Gemini_Generated_Image_bd554800008a279c.png",
           "link": "https://example.com",
-          "tags": "Technology / Business leadership",
-          "title": "Technology insights for modern leaders",
-          "subtitle": "Innovation, leadership and enterprise technology."
+          "tags": "Technology / Leadership",
+          "title": "Perspectives for technology leaders",
+          "subtitle": "Covering enterprise technology, digital transformation, and leadership."
         },
         {
           "company": "Data Center Allianz",
           "logo": "datacenterallianz.svg",
           "link": "https://example.com",
-          "tags": "Data centers / Digital infrastructure",
-          "title": "Inside the future of digital infrastructure",
-          "subtitle": "Data centers, cloud and infrastructure trends."
+          "tags": "Data Centers / Infrastructure",
+          "title": "Following the digital infrastructure story",
+          "subtitle": "Developments in data centers, cloud, and enterprise infrastructure."
         },
         {
           "company": "Digital Technologi",
           "logo": "digitaltechnologi.svg",
           "link": "https://example.com",
-          "tags": "Digital innovation / Emerging technology",
-          "title": "Ideas shaping digital business",
-          "subtitle": "New technology and what it means for companies."
+          "tags": "Digital Innovation / Technology",
+          "title": "Understanding the digital landscape",
+          "subtitle": "Emerging technology and what it means for modern businesses."
         }
       ]
     }
   },
-
   "Home": {
     "Hero": {
       "videoSrc": "/home/hero/hero.mp4",
       "posterSrc": "/home/hero/hero-banner.png",
       "headline": "Real buyer signals. Enterprise demand that follows.",
       "copy": "Enterprise buyers signal intent long before they reply. We help your team read those signals and respond with content and programs that educate, engage, and build pipeline.",
-      "primaryCta": "Let's talk",
+      "primaryCta": "Let's Talk",
       "primaryCtaHref": "/contact-us",
-      "secondaryCta": "Explore media kit",
+      "secondaryCta": "Explore Media Kit",
       "secondaryCtaHref": "/media-kit",
-      "playVideoLabel": "Play video",
-      "pauseVideoLabel": "Pause video",
+      "playVideoLabel": "Play Video",
+      "pauseVideoLabel": "Pause Video",
       "stats": {
         "bookedMeetings": {
           "value": "237M+",
@@ -1488,38 +1518,46 @@
     },
     "Expertise": {
       "title": "Our Expertise. Built for Enterprise Growth.",
-      "lead": "Every program is designed around your market, your buyers, and your business objectives, transforming insight into focused action.",
+      "lead": "Every program is designed around your market, your buyers, and your business objectives, turning insight into focused action.",
       "programs": {
         "enterpriseTech": {
           "image": "/home/section_2/cabri-caldwell-iv-n0ovjgcs-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Enterprise Tech Demand",
           "description": "A multi-channel program that helps enterprise technology brands reach qualified decision-makers and build a consistent pipeline.",
-          "tags": ["Tech Marketing", "Demand Generation"]
+          "tags": [
+            "Tech Marketing",
+            "Demand Generation"
+          ]
         },
         "financialServices": {
           "image": "/home/section_2/austin-distel-mpn7xjkq-ns-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Financial Services Targeting",
           "description": "A focused account-based program that helps financial services teams identify and engage key decision-makers with precision.",
-          "tags": ["Account Intelligence", "ABM"]
+          "tags": [
+            "Account Intelligence",
+            "ABM"
+          ]
         },
         "healthcare": {
           "image": "/home/section_2/carlos-gil-nujx4f9s-mo-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Healthcare Buyer Education",
           "description": "A content-led program that connects healthcare brands with relevant audiences through educational and informative resources.",
-          "tags": ["Content Syndication", "Email Marketing"]
+          "tags": [
+            "Content Syndication",
+            "Email Marketing"
+          ]
         }
       }
     },
-
     "Approach": {
-      "eyebrow": "Our approach",
-      "title": "Every strategy starts with understanding",
+      "eyebrow": "Our Approach",
+      "title": "Every Strategy Starts With Understanding",
       "lead": "Meaningful growth begins with knowing your audience. We combine market research, account intelligence, and relevant messaging to build campaigns around real buyer needs. From planning to reporting, every step has a clear purpose.",
       "outputPrefix": "The outcome: ",
-      "cta": "Discuss your goals",
+      "cta": "Discuss Your Goals",
       "ctaHref": "/contact-us",
       "images": {
         "main": {
@@ -1583,8 +1621,8 @@
       },
       "quote": {
         "text": "Strong marketing begins with a clear understanding of the audience. When data, content, and campaign execution work together, every interaction becomes more relevant and meaningful.",
-        "name": "Our perspective",
-        "role": "Revknew Media"
+        "name": "Our Perspective",
+        "role": "Revvknew Media"
       }
     },
     "Impact": {
@@ -1628,12 +1666,12 @@
       "rows": {
         "marketingTeams": {
           "ctaHref": "#expertise",
-          "eyebrow": "For marketing teams",
-          "title": "Build campaigns around the right audience",
+          "eyebrow": "For Marketing Teams",
+          "title": "Build Campaigns Around the Right Audience",
           "body": "From audience research to lead qualification, every campaign is shaped to connect your brand with relevant business buyers.",
-          "ctaLabel": "Explore demand generation",
+          "ctaLabel": "Explore Demand Generation",
           "visual": {
-            "title": "Campaign readiness checklist",
+            "title": "Campaign Readiness Checklist",
             "rows": {
               "audience": {
                 "label": "Audience alignment",
@@ -1661,12 +1699,12 @@
         },
         "growthLeaders": {
           "ctaHref": "#approach",
-          "eyebrow": "For growth leaders",
-          "title": "Turn marketing insight into action",
+          "eyebrow": "For Growth Leaders",
+          "title": "Turn Marketing Insight Into Action",
           "body": "We bring research, strategy, and campaign execution into one connected process, giving every stakeholder a clear view of the next step.",
-          "ctaLabel": "Explore our approach",
+          "ctaLabel": "Explore Our Approach",
           "visual": {
-            "title": "Your path to engagement",
+            "title": "Your Path to Engagement",
             "weeksUnit": "{count} weeks",
             "stages": {
               "strategy": {
@@ -1685,10 +1723,10 @@
       }
     },
     "MediaNetwork": {
-      "eyebrow": "Our media network",
-      "title": "Ideas and insights across industries",
+      "eyebrow": "Our Media Network",
+      "title": "Ideas and Insights Across Industries",
       "description": "A network of focused media platforms sharing perspectives on technology, leadership, and emerging business trends.",
-      "cta": "Explore platform",
+      "cta": "Explore Platform",
       "featured": {
         "company": "CXO Tech Hub",
         "logo": "cxotechhub.svg",
@@ -1718,8 +1756,8 @@
       }
     },
     "Markets": {
-      "eyebrow": "Global perspective",
-      "title": "Connecting brands across 5 markets",
+      "eyebrow": "Global Perspective",
+      "title": "Connecting Brands Across 5 Markets",
       "lead": "Our work and media perspectives connect with business audiences across India, North America, Europe, the Middle East, and Asia-Pacific.",
       "mapAriaLabel": "Connections between {countries}",
       "locations": {
@@ -1731,11 +1769,11 @@
       }
     },
     "Insights": {
-      "eyebrow": "Knowledge & insights",
-      "title": "Explore ideas shaping modern marketing",
+      "eyebrow": "Knowledge & Insights",
+      "title": "Explore Ideas Shaping Modern Marketing",
       "description": "Practical perspectives on B2B growth, buyer intelligence, and the changing world of marketing.",
       "socialProof": "Explore ideas for the next era of B2B marketing",
-      "cta": "Explore insights",
+      "cta": "Explore Insights",
       "avatars": [
         "/home/section_8/avatar-1.jpg",
         "/home/section_8/avatar-2.jpg",
@@ -1761,9 +1799,9 @@
       }
     },
     "MediaProperties": {
-      "eyebrow": "Our media network",
-      "title": "Explore our media properties",
-      "cta": "Explore property",
+      "eyebrow": "Our Media Network",
+      "title": "Explore Our Media Properties",
+      "cta": "Explore Property",
       "properties": {
         "cxoTechHub": {
           "href": "/media-properties/cxo-tech-hub",
@@ -1852,9 +1890,9 @@
       }
     },
     "Perspectives": {
-      "eyebrow": "Our perspective",
-      "heading": "Ideas that move B2B marketing forward.",
-      "company": "Revknew Media",
+      "eyebrow": "Our Perspective",
+      "heading": "Ideas That Move B2B Marketing Forward.",
+      "company": "Revvknew Media",
       "labels": {
         "previous": "Previous insight",
         "next": "Next insight",
@@ -1928,18 +1966,18 @@
       }
     },
     "Philosophy": {
-      "eyebrow": "Our philosophy",
+      "eyebrow": "Our Philosophy",
       "text": "Better insights, relevant content, and connected campaigns. That is how B2B brands build meaningful growth."
     },
     "Faq": {
       "eyebrow": "FAQ",
-      "title": "Questions about how we work",
+      "title": "Questions About How We Work",
       "lead": "A few answers about our approach to B2B marketing, data intelligence, and campaign strategy.",
       "stillHaveQuestion": "Still have a question? Talk to <link>our team</link>.",
       "items": [
         {
-          "question": "What does Revknew Media do?",
-          "answer": "Revknew Media works across B2B marketing, demand generation, account intelligence, and media. We bring together audience insights, content strategy, and campaign execution to help brands reach relevant business audiences and build stronger market visibility.",
+          "question": "What does Revvknew Media do?",
+          "answer": "Revvknew Media works across B2B marketing, demand generation, account intelligence, and media. We bring together audience insights, content strategy, and campaign execution to help brands reach relevant business audiences and build stronger market visibility.",
           "img": "/home/section_10/image-1.jpg"
         },
         {
@@ -1967,9 +2005,9 @@
     "CtaBanner": {
       "desktopImage": "/home/cta/cta-banner-desktop-3.png",
       "mobileImage": "/home/cta/cta-banner-mobile-3.png",
-      "title": "Ready to create a stronger B2B growth strategy?",
-      "text": "Tell us about your marketing goals and we’ll explore how data, content and campaigns can move your brand forward.",
-      "ctaLabel": "Let's connect",
+      "title": "Ready to Build a Marketing Program That Works for Your Enterprise?",
+      "text": "Share your objectives and we will show you how data, content and multi-channel campaigns can support your growth.",
+      "ctaLabel": "Start a Conversation",
       "ctaHref": "#contact",
       "avatarsAriaLabel": "Team avatars",
       "avatars": [
@@ -1987,8 +2025,8 @@
         }
       ],
       "stat": {
-        "value": "5.3K",
-        "label": "B2B audience connections"
+        "value": "237M+",
+        "label": "Database contacts"
       }
     }
   }

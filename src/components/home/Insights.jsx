@@ -113,7 +113,7 @@ export async function Insights() {
                     alt=""
                     width={36}
                     height={36}
-                    className="size-9 rounded-full object-cover ring-2 ring-background"
+                    className="size-9 rounded-full object-cover"
                   />
                 ))}
               </div>
