@@ -1,34 +1,13 @@
-// Shared SEO helpers for every page.
-//   - buildMetadata(): use it for `export const metadata` or inside `generateMetadata`
-//   - articleJsonLd() / breadcrumbJsonLd(): structured data, render with <JsonLd data={...} />
-//
-// Next.js metadata can't be a React component, so this is a helper that returns the metadata
-// object; <JsonLd> (components/seo/JsonLd.jsx) is the component part.
-
 export const SITE_NAME = 'Revknew Media';
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(
   /\/$/,
   '',
 );
 
-// Optional fallback social image (put a 1200x630 file in /public and set the path here).
 const DEFAULT_IMAGE = null;
 
 export const absoluteUrl = (path = '/') => new URL(path, SITE_URL).toString();
 
-/**
- * @param {object}   options
- * @param {string}   options.title
- * @param {string}   [options.description]
- * @param {string}   [options.path]         canonical path, e.g. '/resources/blog' (no query string)
- * @param {string}   [options.image]        absolute URL or /path
- * @param {'website'|'article'} [options.type]
- * @param {string}   [options.publishedTime]  ISO date (articles)
- * @param {string}   [options.modifiedTime]   ISO date (articles)
- * @param {string[]} [options.authors]
- * @param {string[]} [options.tags]
- * @param {boolean}  [options.noIndex]
- */
 export function buildMetadata({
   title,
   description,
@@ -47,7 +26,6 @@ export function buildMetadata({
   return {
     title,
     description,
-    // The canonical never carries ?q= or ?page=, so search/pagination variants don't compete in Google.
     alternates: { canonical: url },
     openGraph: {
       title,
