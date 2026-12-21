@@ -5,17 +5,19 @@ import { AboutPrinciples } from '@/components/about/AboutPrinciples';
 import { AboutResults } from '@/components/about/AboutResults';
 import { NetworkSection } from '@/components/about/NetworkSection';
 import { CtaBanner } from '@/components/home/CtaBanner';
+import { Suspense } from 'react';
+import { Loader } from '@/components/ui/Loader';
 
 export default async function AboutPage() {
   return (
-    <>
-      <AboutIntro />
-      <AboutNumbers />
-      <AboutServices />
-      <AboutPrinciples />
-      <AboutResults />
-      <NetworkSection />
-      <CtaBanner />
-    </>
+      <Suspense fallback={<Loader />}>
+        <AboutIntro />
+        <AboutNumbers />
+        <AboutServices />
+        <AboutPrinciples />
+        <AboutResults />
+        <NetworkSection />
+        <CtaBanner />
+      </Suspense>
   );
 }

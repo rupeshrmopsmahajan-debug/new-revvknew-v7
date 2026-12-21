@@ -334,14 +334,7 @@
           "label": "FinTech & Financial Services",
           "description": "Connect with buyers across financial services",
           "icon": "calendarCheck",
-          "href": "/verticals/finTech-and-financial-services"
-        },
-        {
-          "key": "revenueRecognition",
-          "label": "Healthcare & Life Sciences",
-          "description": "Build meaningful connections across complex industries",
-          "icon": "chartBar",
-          "href": "/verticals/finTech-and-financial-services"
+          "href": "/verticals/fintech-and-financial-services"
         },
         {
           "key": "reporting",
@@ -362,7 +355,7 @@
         {
           "label": "Real Estate & Infrastructure",
           "description": "Markets move fast. Your data should too.",
-          "href": "/verticals/real-astate-and-infrastructure"
+          "href": "/verticals/real-estate-and-infrastructure"
         },
         {
           "label": "Manufacturing & Industrials",
@@ -372,7 +365,7 @@
         {
           "label": "Public & Philanthropic",
           "description": "Long decision cycles require precision and timing.",
-          "href": "/verticals/public-philanthropic"
+          "href": "/verticals/public-and-philanthropic"
         }
       ],
       "guide": {
