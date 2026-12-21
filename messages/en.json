@@ -707,9 +707,7 @@
       {
         "id": "how-we-use-information",
         "title": "How we use your information",
-        "paragraphs": [
-          "We use the information we collect to:"
-        ],
+        "paragraphs": ["We use the information we collect to:"],
         "items": [
           {
             "title": "Provide our services:",
@@ -784,9 +782,7 @@
       {
         "id": "your-rights",
         "title": "Your rights and choices",
-        "paragraphs": [
-          "Depending on where you live, you may have the right to:"
-        ],
+        "paragraphs": ["Depending on where you live, you may have the right to:"],
         "items": [
           {
             "title": "Access:",
@@ -885,9 +881,7 @@
       {
         "id": "why-we-use-cookies",
         "title": "Why we use cookies",
-        "paragraphs": [
-          "We use cookies to:"
-        ],
+        "paragraphs": ["We use cookies to:"],
         "items": [
           {
             "title": "Keep the website working:",
@@ -1239,12 +1233,7 @@
       "primary_href": "/contact-us",
       "secondary_label": "How we work",
       "secondary_href": "#workflow",
-      "pillars": [
-        "Brand",
-        "Product",
-        "Motion",
-        "Engineering"
-      ],
+      "pillars": ["Brand", "Product", "Motion", "Engineering"],
       "image": "/about/hero-banner.webp",
       "image_alt": "The Lumen team collaborating around laptops in a bright studio"
     },
@@ -1253,10 +1242,7 @@
       "title_1": "",
       "title_2": "Our Studio: The Engine of Modern Marketing.",
       "title_3": "",
-      "pill_images": [
-        "/about/fernanda-rojas.avif",
-        "/about/hassan-mirza.avif"
-      ],
+      "pill_images": ["/about/fernanda-rojas.avif", "/about/hassan-mirza.avif"],
       "description": "Global Footprint, Local Intelligence. With 5 strategically located offices and 160+ marketing professionals worldwide.",
       "stats": [
         {
@@ -1518,30 +1504,21 @@
           "href": "#client-success-stories",
           "title": "Enterprise Tech Demand",
           "description": "A multi-channel program that helps enterprise technology brands reach qualified decision-makers and build a consistent pipeline.",
-          "tags": [
-            "Tech Marketing",
-            "Demand Generation"
-          ]
+          "tags": ["Tech Marketing", "Demand Generation"]
         },
         "financialServices": {
           "image": "/home/section_2/austin-distel-mpn7xjkq-ns-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Financial Services Targeting",
           "description": "A focused account-based program that helps financial services teams identify and engage key decision-makers with precision.",
-          "tags": [
-            "Account Intelligence",
-            "ABM"
-          ]
+          "tags": ["Account Intelligence", "ABM"]
         },
         "healthcare": {
           "image": "/home/section_2/carlos-gil-nujx4f9s-mo-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Healthcare Buyer Education",
           "description": "A content-led program that connects healthcare brands with relevant audiences through educational and informative resources.",
-          "tags": [
-            "Content Syndication",
-            "Email Marketing"
-          ]
+          "tags": ["Content Syndication", "Email Marketing"]
         }
       }
     },

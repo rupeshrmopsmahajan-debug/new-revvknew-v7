@@ -10,14 +10,14 @@ import { Loader } from '@/components/ui/Loader';
 
 export default async function AboutPage() {
   return (
-      <Suspense fallback={<Loader />}>
-        <AboutIntro />
-        <AboutNumbers />
-        <AboutServices />
-        <AboutPrinciples />
-        <AboutResults />
-        <NetworkSection />
-        <CtaBanner />
-      </Suspense>
+    <Suspense fallback={<Loader />}>
+      <AboutIntro />
+      <AboutNumbers />
+      <AboutServices />
+      <AboutPrinciples />
+      <AboutResults />
+      <NetworkSection />
+      <CtaBanner />
+    </Suspense>
   );
 }

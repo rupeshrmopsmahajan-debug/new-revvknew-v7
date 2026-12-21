@@ -85,9 +85,7 @@ export function createServicePage(type) {
   async function generateStaticParams() {
     const slugs = await getSlugs(type);
     const effectiveSlugs = slugs.length > 0 ? slugs : [PLACEHOLDER_SLUG];
-    return locales.flatMap((locale) =>
-      effectiveSlugs.map((slug) => ({ locale, slug })),
-    );
+    return locales.flatMap((locale) => effectiveSlugs.map((slug) => ({ locale, slug })));
   }
 
   async function generateMetadata({ params }) {

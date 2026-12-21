@@ -7,11 +7,11 @@ import { Loader } from '@/components/ui/Loader';
 
 export default function MediaKitPage() {
   return (
-      <Suspense fallback={<Loader />}>
-        <HeroSection />
-        <MediaKitStats />
-        <MediaTestimonials />
-        <CtaBanner />
-      </Suspense>
+    <Suspense fallback={<Loader />}>
+      <HeroSection />
+      <MediaKitStats />
+      <MediaTestimonials />
+      <CtaBanner />
+    </Suspense>
   );
 }
