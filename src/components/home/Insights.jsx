@@ -106,7 +106,7 @@ export async function Insights() {
             <p className="section-lead">{t('description')}</p>
 
             <div className="flex flex-wrap items-center gap-4">
-              <div aria-hidden="true" className="flex shrink-0 -space-x-2.5">
+              {/* <div aria-hidden="true" className="flex shrink-0 -space-x-2.5"> */}
                 {/* {avatars.map((src) => (
                   <Image
                     key={src}
@@ -117,19 +117,19 @@ export async function Insights() {
                     className="size-9 rounded-full object-cover"
                   />
                 ))} */}
-                {avatars.length > 0 && (
-                  <div className="flex -space-x-2.5" role="img" aria-label="avatars">
-                    <AvatarSection
-                      avatarImg={avatars}
-                      label={
-                        <strong className="text-sm font-medium text-foreground">
-                          {t('socialProof')}.
-                        </strong>
-                      }
-                    />
-                  </div>
-                )}
-              </div>
+            {/* {avatars.length > 0 && (
+  <div className="flex max-w-full">
+    <AvatarSection
+      avatarImg={avatars}
+      label={
+        <strong className="text-xs font-medium text-foreground sm:text-sm">
+          {t('socialProof')}.
+        </strong>
+      }
+    />
+  </div>
+)} */}
+              {/* </div> */}
               {/* <p className="text-sm font-medium text-foreground">{t('socialProof')}</p> */}
             </div>
           </div>

@@ -1,8 +1,5 @@
 {
-  "Meta": {
-    "title": "Revvknew",
-    "description": "Cross-industry marketing solutions for enterprise brands seeking measurable growth."
-  },
+  
   "NotFound": {
     "code": "404",
     "title": "Page Not Found",
@@ -1471,7 +1468,7 @@
     "Hero": {
       "videoSrc": "/images/home/hero/hero.mp4",
       "posterSrc": "/images/home/hero/hero-banner-2.webp",
-      "headline": "Real buyer signals. Enterprise demand that follows.",
+      "headline": "Real <signal>buyer signals</signal>. <demand>Enterprise demand</demand> that follows.",
       "copy": "Enterprise buyers signal intent long before they reply. We help your team read those signals and respond with content and programs that educate, engage, and build pipeline.",
       "primaryCta": "Let's Talk",
       "primaryCtaHref": "/contact-us",
@@ -1479,6 +1476,7 @@
       "secondaryCtaHref": "/media-kit",
       "playVideoLabel": "Play Video",
       "pauseVideoLabel": "Pause Video",
+   
       "stats": {
         "bookedMeetings": {
           "value": "237M+",
@@ -1699,7 +1697,7 @@
       "featured": {
         "company": "CXO Tech Hub",
         "logo": "cxotechhub.svg",
-        "image": "/images/home/medianetwork/technology-insights-for-modern-leaders.webp",
+        "image": "/images/home/medianetwork/technology-insights-for-modern-leaders.png",
         "link": "https://www.cxotechhub.com",
         "tags": "Technology / Business Leadership",
         "title": "Technology insights for modern leaders.",

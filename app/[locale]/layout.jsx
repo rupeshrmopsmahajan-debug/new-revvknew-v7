@@ -34,7 +34,7 @@ export function generateStaticParams() {
 //   };
 // }
 export const metadata = {
-  title: 'Revvknew',
+  title: 'Revvknew Media',
   description:
     'Cross-industry marketing solutions for enterprise brands seeking measurable growth.',
 };
