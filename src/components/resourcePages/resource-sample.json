@@ -1,54 +1,56 @@
 {
   "type": "BLOG",
-  "title": "How Buyer Intent Signals Turn Cold Accounts Into Real Conversations",
-  "slug": "buyer-intent-signals-real-conversations",
+  "title": "",
   "locale": "en",
-  "excerpt": "Enterprise buyers research long before they reply. Here is how to read the signals they leave behind and respond with content that moves them forward.",
-  "imageUrl": "/home/section_3/pawel-czerwinski-6lqdfgob1iw-unsplash.webp",
-  "fileUrl": "/downloads/buyer-intent-playbook.pdf",
+  "excerpt": "",
+  "imageUrl": "",
+  "fileUrl": "",
   "gated": false,
   "author": {
-    "name": "Aarav Mehta",
-    "role": "Head of Audience Intelligence",
-    "avatarUrl": "/home/cta/avatar-1.jpg"
+    "name": "",
+    "role": "",
+    "avatarUrl": ""
   },
-  "tags": ["Buyer Intent", "ABM", "Demand Generation"],
+  "tags": ["", "", ""],
   "seo": {
-    "title": "Buyer Intent Signals: From Cold Accounts to Real Conversations",
-    "description": "Learn how to read buyer intent signals and turn account research into relevant, timely B2B conversations."
+    "title": "",
+    "description": ""
   },
   "metadata": {
-    "category": "Audience Intelligence",
-    "series": "B2B Growth Playbook"
+    "category": "",
+    "series": ""
   },
-  "publishedAt": "2026-12-15T09:00:00.000Z",
+  "publishedAt": "",
   "content": [
     {
       "id": "intro",
       "type": "paragraph",
       "data": {
-        "text": "Most enterprise buyers are well into their decision before they ever talk to a vendor. They read, compare and ask peers long before a form is filled in. The marketing teams that win are the ones who can recognise that research while it is happening."
+        "text": ""
       }
     },
     {
       "id": "h-what",
       "type": "heading",
-      "data": { "level": 2, "text": "What buyer intent really tells you" }
+      "data": {
+        "level": 2,
+        "text": ""
+      }
     },
     {
       "id": "p-what",
       "type": "paragraph",
       "data": {
-        "text": "Intent is not a single click. It is a pattern: repeated visits to the same topic, several people from one account reading related content, and a steady move from broad education towards specific comparisons."
+        "text": ""
       }
     },
     {
       "id": "img-dashboard",
       "type": "image",
       "data": {
-        "url": "/home/section_8/stripped-compressed-pink-themed-corporate-training-seminar.webp",
-        "alt": "Marketing team reviewing an audience intelligence dashboard",
-        "caption": "Account-level activity is more useful than any single lead score.",
+        "url": "",
+        "alt": "",
+        "caption": "",
         "width": 1600,
         "height": 900
       }
@@ -56,79 +58,76 @@
     {
       "id": "h-signals",
       "type": "heading",
-      "data": { "level": 2, "text": "The signals worth tracking" }
+      "data": {
+        "level": 2,
+        "text": ""
+      }
     },
     {
       "id": "l-signals",
       "type": "list",
       "data": {
         "style": "unordered",
-        "items": [
-          "Repeat visits to solution and pricing pages",
-          "Multiple stakeholders from the same account engaging",
-          "Content consumption that moves from education to comparison",
-          "Engagement with event, webinar and email follow-ups"
-        ]
+        "items": [""]
       }
     },
     {
       "id": "h-play",
       "type": "heading",
-      "data": { "level": 2, "text": "A simple four-step response" }
+      "data": {
+        "level": 2,
+        "text": ""
+      }
     },
     {
       "id": "h-play-3",
       "type": "heading",
-      "data": { "level": 3, "text": "Start with the account, not the lead" }
+      "data": {
+        "level": 3,
+        "text": ""
+      }
     },
     {
       "id": "l-steps",
       "type": "list",
       "data": {
         "style": "ordered",
-        "items": [
-          "Group activity by account and buying group.",
-          "Match each signal to the stage it suggests.",
-          "Send content that answers the next question, not the last one.",
-          "Hand over to sales with the full activity timeline."
-        ]
+        "items": [""]
       }
     },
     {
       "id": "q-1",
       "type": "quote",
       "data": {
-        "text": "Intent becomes useful when teams consider multiple signals instead of relying on one interaction.",
-        "cite": "Revknew Media research team"
+        "text": "",
+        "cite": ""
       }
     },
     {
       "id": "c-1",
       "type": "callout",
       "data": {
-        "title": "Quick tip",
-        "text": "Review your top ten accounts weekly. A short, regular review beats a quarterly deep dive."
+        "title": "",
+        "text": ""
       }
     },
     {
       "id": "h-track",
       "type": "heading",
-      "data": { "level": 2, "text": "Keep campaign tracking consistent" }
-    },
-    {
-      "id": "code-1",
-      "type": "code",
       "data": {
-        "language": "text",
-        "code": "utm_source=newsletter\nutm_medium=email\nutm_campaign=buyer-intent-playbook\nutm_content=cta-primary"
+        "level": 2,
+        "text": ""
       }
     },
-    { "id": "div-1", "type": "divider" },
+    {
+      "id": "div-1",
+      "type": "divider"
+    },
     {
       "id": "outro",
       "type": "paragraph",
       "data": {
-        "text": "Start small: pick one segment, track three signals and review the results every week. Clarity beats volume every time."
+        "text": ""
       }
     }
   ]

@@ -11,7 +11,7 @@ export function ToolCard({ tool }) {
     <article className="flex h-full flex-col gap-4 rounded-lg bg-muted p-4">
       <Link href={href} className="block overflow-hidden rounded-md">
         <Image
-          src={image}
+          src={`/images/${image}`}
           alt={`${name} formula`}
           width={1920}
           height={600}

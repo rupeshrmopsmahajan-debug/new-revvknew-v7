@@ -33,7 +33,7 @@ export async function Approach() {
     >
       <div className="grid gap-10 md:grid-cols-2 md:gap-12 lg:gap-16">
         {/* Sticky main image: stays below the header while the right column scrolls */}
-        <div className="relative isolate aspect-4/3 overflow-hidden rounded-xl md:sticky md:top-(--sticky-top) md:aspect-auto md:h-[calc(100svh-var(--sticky-top)-1.5rem)] md:self-start md:[--sticky-top:calc(var(--header-h-lg,4.75rem)+1.5rem)]">
+        {/* <div className="relative isolate aspect-4/3 overflow-hidden rounded-xl md:sticky md:top-(--sticky-top) md:aspect-auto md:h-[calc(100svh-var(--sticky-top)-1.5rem)] md:self-start md:[--sticky-top:calc(var(--header-h-lg,4.75rem)+1.5rem)]">
           <RevealImage
             src={t('images.main.src')}
             alt={t('images.main.alt')}
@@ -41,6 +41,18 @@ export async function Approach() {
             sizes="(min-width: 768px) 50vw, 100vw"
             className="object-cover"
           />
+        </div> */}
+        <div className="md:sticky md:top-(--sticky-top) md:self-start md:[--sticky-top:calc(var(--header-h-lg,4.75rem)+1.5rem)]">
+          {/* Inner wrapper stays position: relative for Next.js <Image fill /> */}
+          <div className="relative isolate aspect-4/3 overflow-hidden rounded-xl md:aspect-auto md:h-[calc(100svh-var(--sticky-top)-1.5rem)]">
+            <RevealImage
+              src={t('images.main.src')}
+              alt={t('images.main.alt')}
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
         </div>
 
         <div className="grid content-start gap-12 md:gap-14">

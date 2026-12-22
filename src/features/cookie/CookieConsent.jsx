@@ -123,7 +123,7 @@ export function CookieConsent({ labels, categories }) {
       <div className="flex flex-col gap-2">
         <h2 id="cookie-consent-title" className="card-title flex items-center gap-2">
           <Image
-            src="/home/cookie/cookieImage.svg"
+            src="/logo/cookie/cookieImage.svg"
             alt=""
             width={28}
             height={28}
@@ -136,7 +136,7 @@ export function CookieConsent({ labels, categories }) {
         <p id="cookie-consent-description" className="card-text">
           {labels.description}{' '}
           <Link
-            href="/privacy-policy"
+            href="/privacy-policy#third-party-cookies"
             className="font-medium text-foreground underline underline-offset-4 transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
           >
             {labels.privacy}

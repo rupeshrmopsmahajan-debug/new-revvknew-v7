@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 
 import { AUDIENCE_VALUE, AVATARS } from './contact-data';
+import AvatarSection from '../ui/AvatarStack';
 
 export default async function ContactHero() {
   const t = await getTranslations('Contact.hero');
@@ -19,7 +20,7 @@ export default async function ContactHero() {
 
       <div className="mt-4 flex items-center gap-3">
         <div className="flex -space-x-2.5">
-          {AVATARS.map((src) => (
+          {/* {AVATARS.map((src) => (
             <Image
               key={src}
               src={src}
@@ -28,12 +29,21 @@ export default async function ContactHero() {
               height={40}
               className="size-10 rounded-full border object-cover"
             />
-          ))}
+          ))} */}
+          <AvatarSection
+            avatarImg={AVATARS}
+            label={
+              <>
+                <strong className="text-lg font-medium text-foreground">{AUDIENCE_VALUE}</strong>{' '}
+                {t('audienceLabel')}.
+              </>
+            }
+          />
         </div>
-        <p className="text-sm leading-tight">
+        {/* <p className="text-sm leading-tight">
           <span className="block text-lg font-semibold tabular-nums">{AUDIENCE_VALUE}</span>
           {t('audienceLabel')}
-        </p>
+        </p> */}
       </div>
     </header>
   );

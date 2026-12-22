@@ -1,28 +1,27 @@
 import { IconArrowUpRight } from '@tabler/icons-react';
 import { getTranslations } from 'next-intl/server';
-import Image, { getImageProps } from 'next/image';
+import { getImageProps } from 'next/image';
 import { Button } from '../ui/Button';
+import AvatarSection from '../ui/AvatarStack';
 
 export async function CtaBanner() {
   const t = await getTranslations('Home.CtaBanner');
 
-  const avatars = t.raw('avatars').filter((avatar) => avatar?.src);
+  const avatars = (t.raw('avatars') ?? []).filter((avatar) => avatar?.src);
   const stat = t.raw('stat');
 
-  // Art direction: the browser downloads only ONE background image (mobile or desktop).
   const { props: desktop } = getImageProps({
     alt: '',
     fill: true,
     src: t('desktopImage'),
-    sizes: '(min-width: 1280px) 1216px, 100vw',
+    unoptimized: true,
   });
-  const {
-    props: { srcSet: mobileSrcSet, ...fallbackImg },
-  } = getImageProps({
+
+  const { props: mobile } = getImageProps({
     alt: '',
     fill: true,
     src: t('mobileImage'),
-    sizes: '100vw',
+    unoptimized: true,
   });
 
   return (
@@ -30,11 +29,11 @@ export async function CtaBanner() {
       <div className="content-container">
         <div className="relative flex min-h-136 flex-col justify-start overflow-hidden rounded-xl bg-primary px-5 pt-7 pb-64 text-primary-foreground shadow-md sm:min-h-152 sm:px-8 sm:pt-10 sm:pb-72 md:min-h-96 md:justify-center md:py-10 md:pr-8 md:pl-10 lg:min-h-104 lg:p-12">
           <picture>
-            <source media="(min-width: 768px)" srcSet={desktop.srcSet} sizes={desktop.sizes} />
-            <source srcSet={mobileSrcSet} sizes={fallbackImg.sizes} />
+            <source media="(min-width: 768px)" srcSet={desktop.src} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              {...fallbackImg}
+              {...mobile}
+              aria-hidden="true"
               className="object-cover object-bottom contrast-[1.06] saturate-[1.12] md:object-right"
             />
           </picture>
@@ -66,26 +65,20 @@ export async function CtaBanner() {
               <div className="hidden items-center gap-3 sm:flex">
                 {avatars.length > 0 && (
                   <div className="flex -space-x-2.5" role="img" aria-label={t('avatarsAriaLabel')}>
-                    {avatars.map(({ src, alt }) => (
-                      <Image
-                        key={src}
-                        src={src}
-                        alt={alt ?? ''}
-                        width={40}
-                        height={40}
-                        className="size-10 rounded-full object-cover"
-                      />
-                    ))}
+                    <AvatarSection
+                      avatarImg={avatars}
+                      label={
+                        stat ? (
+                          <>
+                            <strong className="text-lg font-medium text-foreground">
+                              {stat.value}
+                            </strong>{' '}
+                            {stat.label}.
+                          </>
+                        ) : null
+                      }
+                    />
                   </div>
-                )}
-
-                {stat && (
-                  <p className="text-xs leading-tight text-primary-foreground/85 sm:text-sm">
-                    <span className="block text-base font-semibold text-primary-foreground tabular-nums sm:text-lg">
-                      {stat.value}
-                    </span>
-                    {stat.label}
-                  </p>
                 )}
               </div>
             </div>

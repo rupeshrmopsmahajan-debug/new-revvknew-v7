@@ -2,7 +2,7 @@ import '../styles/globals.css';
 import localFont from 'next/font/local';
 import * as rootParams from 'next/root-params';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations } from 'next-intl/server';
+import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 
 import { routing } from '@/features/i18n/routing';
@@ -14,10 +14,10 @@ import { Intercom } from '@/features/intercom/Intercom';
 import SitePopup from '@/features/popup/SitePopup';
 import LenisScroll from '@/components/ui/LenisScroll';
 
-const supreme = localFont({
-  src: '../../public/fonts/supreme/Supreme-Regular.woff2',
+const switzer = localFont({
+  src: '../../public/fonts/switzer/Switzer-Regular.woff2',
   weight: '400',
-  variable: '--font-supreme',
+  variable: '--font-switzer',
   display: 'swap',
 });
 
@@ -25,14 +25,19 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export async function generateMetadata() {
-  const locale = await rootParams.locale();
-  const t = await getTranslations({ locale, namespace: 'Meta' });
-  return {
-    title: { default: t('title'), template: '%s | Revvknew' },
-    description: t('description'),
-  };
-}
+// export async function generateMetadata() {
+//   const locale = await rootParams.locale();
+//   const t = await getTranslations({ locale, namespace: 'Meta' });
+//   return {
+//     title: { default: t('title'), template: '%s | Revvknew' },
+//     description: t('description'),
+//   };
+// }
+export const metadata = {
+  title: 'Revvknew',
+  description:
+    'Cross-industry marketing solutions for enterprise brands seeking measurable growth.',
+};
 
 export const viewport = {
   themeColor: [
@@ -45,12 +50,12 @@ export default async function RootLayout({ children }) {
   const locale = await rootParams.locale();
   if (!hasLocale(routing.locales, locale)) notFound();
 
-  const messages = await getMessages();
+  const messages = await getMessages({ locale });
 
   return (
     <html
       lang={locale}
-      className={`${supreme.variable} h-full antialiased`}
+      className={`${switzer.variable} h-full antialiased`}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
     >

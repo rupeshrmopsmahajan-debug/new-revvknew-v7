@@ -296,7 +296,7 @@ export function Intercom({
           <IconChevronDown size={30} />
         ) : (
           <Image
-            src="/logo/intercom/chat-white.png"
+            src="/logo/intercom/chat-white.svg"
             alt="Intercom"
             width={30}
             height={10}

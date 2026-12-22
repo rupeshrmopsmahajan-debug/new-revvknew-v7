@@ -1,9 +1,9 @@
 import { IconFileAnalytics, IconKey, IconScan, IconShieldCheck } from '@tabler/icons-react';
 
 export const AVATARS = [
-  '/contact/omar-ai-rashid.avif',
-  '/contact/sarah-chen.avif',
-  '/contact/viktor-novák.avif',
+  { name: 'Olivia Sparks', src: `/images/contact/omar-ai-rashid.avif` },
+  { name: 'Hallie Richards', src: `/images/contact/sarah-chen.avif` },
+  { name: 'Howard Lloyd', src: `/images/contact/viktor-novák.avif` },
 ];
 
 export const AUDIENCE_VALUE = '5.3K';

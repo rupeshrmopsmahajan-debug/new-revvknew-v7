@@ -40,7 +40,7 @@ export default function ImpactPanel() {
         <p className="panel-card-title mt-5">{resourceCenter.title}</p>
         <p className="panel-card-desc">{resourceCenter.description}</p>
 
-        <ExternalLink href="/casestudies" className="mt-4">
+        <ExternalLink href="/resources/casestudies" className="mt-4">
           {resourceCenter.button}
         </ExternalLink>
       </div>

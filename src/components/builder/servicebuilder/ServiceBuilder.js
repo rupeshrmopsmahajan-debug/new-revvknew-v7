@@ -27,7 +27,7 @@ const PAGE_TYPES = [
 const LOCALES = [{ value: 'en', label: 'English' }];
 
 const INITIAL_FORM = {
-  type: 'vertical',
+  type: 'expertise',
   locale: 'en',
   title: '',
   seoTitle: '',

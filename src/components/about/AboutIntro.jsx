@@ -65,6 +65,7 @@ export function AboutIntro() {
             priority
             sizes="(min-width: 768px) 50vw, 100vw"
             className="object-cover object-center"
+            unoptimized
           />
         </div>
       </div>

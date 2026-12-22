@@ -35,7 +35,7 @@ export default function HomeTab({
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2 text-xl font-bold tracking-tight">
             <Image
-              src="/favicon/android-chrome-512x512.png"
+              src="/favicon.ico"
               alt=""
               width="40"
               height={10}

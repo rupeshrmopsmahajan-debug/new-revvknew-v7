@@ -17,12 +17,11 @@ function ProgramCard({ title, description, image, tags, href }) {
             src={image}
             alt=""
             fill
-            sizes="(min-width: 1280px) 384px, (min-width: 768px) 33vw, 100vw"
+            sizes="(min-width: 1280px) 400px, (min-width: 768px) 33vw, 100vw"
             className="object-cover transition-[filter,transform] duration-500 group-has-[a:focus-visible]:grayscale-0 motion-reduce:transition-none motion-reduce:group-hover:scale-100 [@media(any-hover:hover)]:grayscale"
           />
         </div>
 
-        {/* Cut-out in the image corner that holds the arrow button */}
         <div
           aria-hidden="true"
           className="absolute right-0 bottom-0 size-(--notch) rounded-tl-[3rem] bg-background"
@@ -32,7 +31,7 @@ function ProgramCard({ title, description, image, tags, href }) {
 
         <span
           aria-hidden="true"
-          className="absolute right-0 bottom-0 flex size-(--btn) items-center justify-center rounded-full border bg-card text-foreground shadow-sm transition-[background-color,border-color,color,scale] duration-300 group-hover:scale-105 group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+          className="absolute right-0 bottom-0 flex size-(--btn) items-center justify-center rounded-full border text-foreground shadow-sm transition-[background-color,border-color,color,scale] duration-300 group-hover:scale-105 group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground motion-reduce:transition-none motion-reduce:group-hover:scale-100"
         >
           <IconArrowUpRight
             className="size-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none motion-reduce:transition-none"
@@ -42,7 +41,6 @@ function ProgramCard({ title, description, image, tags, href }) {
       </div>
 
       <h3 className="card-title mt-5">
-        {/* after:absolute after:inset-0 stretches the link over the whole card */}
         <Link href={href} className="outline-none after:absolute after:inset-0">
           {title}
         </Link>

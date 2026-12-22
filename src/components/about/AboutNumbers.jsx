@@ -1,38 +1,21 @@
 import { useTranslations } from 'next-intl';
 import CountUpValue from '@/components/ui/CountUpValue';
-import { RevealImage } from '../ui/RevealImage';
 
-function PhotoPill({ src }) {
-  if (!src) return null;
-
-  return (
-    <span
-      aria-hidden="true"
-      className="relative mx-1.5 inline-block size-10 overflow-hidden rounded-full border border-border bg-accent align-middle sm:mx-2 sm:size-14"
-    >
-      <RevealImage src={src} alt="" fill sizes="56px" className="object-cover" />
-    </span>
-  );
-}
-
-function TextWithPill({ text, src }) {
+function TextWithPill({ text }) {
   const words = text.trim().split(/\s+/);
   const last = words.pop();
 
   return (
     <>
       {words.length > 0 && `${words.join(' ')} `}
-      <span className="whitespace-nowrap">
-        {last}
-        <PhotoPill src={src} />
-      </span>{' '}
+      <span className="whitespace-nowrap">{last}</span>{' '}
     </>
   );
 }
 
 export function AboutNumbers() {
   const t = useTranslations('About.numbers');
-  const pillImages = t.raw('pill_images') ?? [];
+
   const stats = t.raw('stats') ?? [];
   const testimonials = t.raw('testimonials') ?? [];
 
@@ -48,8 +31,8 @@ export function AboutNumbers() {
           id="about-numbers-title"
           className="mx-auto max-w-5xl text-2xl leading-snug font-medium tracking-tight text-balance sm:text-4xl lg:text-5xl lg:leading-tight"
         >
-          <TextWithPill text={t('title_1')} src={pillImages[0]} />
-          <TextWithPill text={t('title_2')} src={pillImages[1]} />
+          <TextWithPill text={t('title_1')} />
+          <TextWithPill text={t('title_2')} />
           {t('title_3')}
         </h2>
 

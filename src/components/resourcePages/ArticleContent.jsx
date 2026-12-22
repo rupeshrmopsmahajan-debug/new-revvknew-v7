@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { IconInfoCircle } from '@tabler/icons-react';
 import { getHeadings } from './utils';
+import { useMemo } from 'react';
 
 const BODY = 'text-base leading-8 text-foreground/85 sm:text-[1.0625rem]';
 const SCROLL_OFFSET = 'scroll-mt-[calc(var(--header-h-lg,4.75rem)+1.5rem)]';
@@ -65,8 +66,8 @@ function Block({ block, headingId }) {
         </figure>
       );
 
-    case 'list':
-      return <List data={data} />;
+    // case 'list':
+    //   return <List data={data} />;
 
     case 'code':
       return (
@@ -117,14 +118,33 @@ function Block({ block, headingId }) {
   }
 }
 
+// export function ArticleContent({ content }) {
+//   const ids = new Map(getHeadings(content).map((h) => [h.blockId, h.id]));
+
+//   return (
+//     <div className="[&>*:first-child]:mt-0">
+//       {content.map((block) => {
+// const ranid = block.id ?? crypto.randomUUID();
+
+// return (
+
+//         <Block key={ranid} block={block} headingId={ids.get(block.id)} />
+//         )
+//       }
+//     </div>
+//   );
+// }
+
 export function ArticleContent({ content }) {
   const ids = new Map(getHeadings(content).map((h) => [h.blockId, h.id]));
 
   return (
     <div className="[&>*:first-child]:mt-0">
-      {content.map((block) => (
-        <Block key={block.id} block={block} headingId={ids.get(block.id)} />
-      ))}
+      {content.map((block, index) => {
+        const key = block.id ?? `${block.type ?? 'block'}-${index}`;
+
+        return <Block key={key} block={block} headingId={ids.get(block.id)} />;
+      })}
     </div>
   );
 }

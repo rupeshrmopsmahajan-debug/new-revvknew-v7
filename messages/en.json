@@ -27,7 +27,7 @@
       "expertise": "Expertise",
       "methodologies": "Methodologies",
       "verticals": "Verticals",
-      "impact": "impact",
+      "impact": "Impact",
       "studio": "Our studio"
     },
     "buttons": {
@@ -106,7 +106,7 @@
             },
             {
               "label": "Paid Social",
-              "href": "/expertise/paid-social"
+              "href": "/expertise/paid-social-optimization"
             },
             {
               "label": "Programmatic Display",
@@ -118,7 +118,7 @@
             },
             {
               "label": "Multilingual Campaigns",
-              "href": "/expertise/multilingual-campaign"
+              "href": "/expertise/multilingual-campaigns"
             }
           ]
         },
@@ -158,14 +158,14 @@
         "tryItOut": "Get in touch"
       },
       "media": {
-        "image": "/header/expertise-banner-1.webp",
+        "image": "/header/cutting-internal-lead-processing-expenditure-workflows-by-52.webp",
         "imageAlt": "Revvknew Media",
         "title": "Building Smarter B2B Growth Through Data, Content and AI"
       }
     },
     "Impact": {
       "resourceCenter": {
-        "image": "/header/impact-banner-1.webp",
+        "image": "/header/client-success-stories.webp",
         "imageAlt": "",
         "title": "Client Success Stories",
         "description": "Real enterprise results. Real revenue impact.",
@@ -176,17 +176,17 @@
         {
           "label": "Industry Blogs",
           "description": "Expert insights. Trends. Practical growth ideas.",
-          "href": "/blogs"
+          "href": "/resources/blog"
         },
         {
           "label": "Research Reports",
           "description": "Market intelligence. Data-backed business insights.",
-          "href": "/research"
+          "href": "/resources/research"
         },
         {
           "label": "Strategic Whitepapers",
           "description": "In-depth analysis. Actionable business guidance.",
-          "href": "/whitepapers"
+          "href": "/resources/whitepapers"
         },
         {
           "label": "ROI & Value Tools",
@@ -205,14 +205,14 @@
           "title": "Enterprise Financial",
           "description": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows.",
           "href": "/casestudies/north-american-financial-services-provider-increases-engagement-by-51-through-automated-engagement-workflows",
-          "image": "/header/impact-banner-4.png",
+          "image": "/header/enterprise-financial.webp",
           "imageAlt": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows."
         },
         {
           "title": "Asia-Pacific Healthcare",
           "description": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy.",
           "href": "/casestudies/asia-pacific-healthcare-organization-improves-lead-conversion-by-34-through-funnel-aligned-video-strategy",
-          "image": "/header/impact-banner-3.png",
+          "image": "/header/asia-pacific-healthcare.webp",
           "imageAlt": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy."
         }
       ]
@@ -313,7 +313,7 @@
         }
       ],
       "media": {
-        "image": "/header/methodologies-banner-1.webp",
+        "image": "/header/building-smarter-b2b-growth-through-data-content-and-ai.webp",
         "imageAlt": "banner",
         "title": "Cutting internal lead processing expenditure workflows by 52%.",
         "href": "/casestudies/north-american-financial-institution-optimization"
@@ -378,14 +378,14 @@
         {
           "title": "Enterprise Financial",
           "description": "North American Financial Institution Optimization",
-          "image": "/header/vertical-banner-1.png",
+          "image": "/header/enterprise-financial-2.webp",
           "imageAlt": "North American Financial Institution Optimization",
           "href": "/casestudies/north-american-financial-institution-optimization"
         },
         {
           "title": "Enterprise IT",
           "description": "RegTech Company Increases SQL Growth by +210% Through ABM.",
-          "image": "/header/vertical-banner-2.png",
+          "image": "/header/enterprise-it.webp",
           "imageAlt": "RegTech Company Increases SQL Growth by +210% Through ABM.",
           "href": "/casestudies/regtech-company-increases-sql-growth-by-210-through-abm"
         }
@@ -562,7 +562,7 @@
       "gemini": {
         "label": "Gemini",
         "href": "https://gemini.google.com/app?q=",
-        "icon": "/logo/ai-icons/google-gemini-icon.svg",
+        "icon": "/logo/ai-icons/google-gemini-icon.webp",
         "invertInDark": false
       }
     },
@@ -1234,7 +1234,7 @@
       "secondary_label": "How we work",
       "secondary_href": "#workflow",
       "pillars": ["Brand", "Product", "Motion", "Engineering"],
-      "image": "/about/hero-banner.webp",
+      "image": "/images/studio/where-strategy-meets-execution-revenue-follows.webp",
       "image_alt": "The Lumen team collaborating around laptops in a bright studio"
     },
     "numbers": {
@@ -1242,7 +1242,6 @@
       "title_1": "",
       "title_2": "Our Studio: The Engine of Modern Marketing.",
       "title_3": "",
-      "pill_images": ["/about/fernanda-rojas.avif", "/about/hassan-mirza.avif"],
       "description": "Global Footprint, Local Intelligence. With 5 strategically located offices and 160+ marketing professionals worldwide.",
       "stats": [
         {
@@ -1288,7 +1287,7 @@
           "headline": "Creating motion identities that are compelling and distinct.",
           "description": "We craft motion identities that embody the core and character of brands. Each identity is created with intention: distinct, differentiated and scalable into broader systems.",
           "image": {
-            "src": "/about/step-1.svg",
+            "src": "/images/studio/step-1.svg",
             "alt": "Designer sketching a brand identity at a desk"
           }
         },
@@ -1299,7 +1298,7 @@
           "headline": "Building motion systems that scale your identity.",
           "description": "We build motion systems that scale across formats, teams and touchpoints, keeping everything consistent through detailed guidelines and toolkits.",
           "image": {
-            "src": "/about/step-2.svg",
+            "src": "/images/studio/step-2.svg",
             "alt": "Team reviewing a design system on laptops"
           }
         },
@@ -1310,7 +1309,7 @@
           "headline": "Developing motion guidelines that ensure consistency and excellence.",
           "description": "We write best practices and documentation that empower internal and external teams to keep the identity consistent and the output at the highest standard.",
           "image": {
-            "src": "/about/step-3.svg",
+            "src": "/images/studio/step-3.svg",
             "alt": "Laptop showing documentation and code"
           }
         },
@@ -1321,7 +1320,7 @@
           "headline": "Delivering production-ready motion toolkits for product teams.",
           "description": "We translate motion principles into reusable code tokens, easing curves and component libraries, bridging design and engineering without friction.",
           "image": {
-            "src": "/about/step-4.svg",
+            "src": "/images/studio/step-4.svg",
             "alt": "Developers working on a component library"
           }
         }
@@ -1375,7 +1374,7 @@
           "quote": "The program brought us in front of buyers we had not reached before. Our team now has a steady flow of conversations with the right accounts.",
           "name": "Meera Krishnan",
           "role": "VP Marketing",
-          "image": "/about/european-enterprise-it-consultancy-improves-pipeline-opportunity-growth-by-plus36-three.webp",
+          "image": "/images/studio/european-enterprise-it-consultancy-improves-pipeline-opportunity-growth-by-plus36-three.webp",
           "icon": "IconCloudComputing",
           "metrics": [
             {
@@ -1396,7 +1395,7 @@
           "quote": "Our content finally reached the people who make decisions. The team's understanding of healthcare audiences made a real difference.",
           "name": "Daniel Okafor",
           "role": "Director of Marketing",
-          "image": "/about/european-enterprise-software-group-improves-mql-qualification-speed-by-29-three.webp",
+          "image": "/images/studio/european-enterprise-software-group-improves-mql-qualification-speed-by-29-three.webp",
           "icon": "IconHeartbeat",
           "metrics": [
             {
@@ -1417,7 +1416,7 @@
           "quote": "We asked for qualified conversations and that is what we got. The appointments were relevant, and our advisors could act on them immediately.",
           "name": "Laura Bennett",
           "role": "Head of Growth",
-          "image": "/about/european-technology-leader-increases-sales-acceptance-rate-from-8-to-68-through-banttosql-scoring-one.jpg.webp",
+          "image": "/images/studio/european-technology-leader-increases-sales-acceptance-rate-from-8-to-68-through-banttosql-scoring-onejpg.webp",
           "icon": "IconBuildingBank",
           "metrics": [
             {
@@ -1443,8 +1442,8 @@
         {
           "company": "CXO Tech Hub",
           "logo": "cxotechhub.svg",
-          "image": "/about/Gemini_Generated_Image_bd554800008a279c.png",
-          "link": "https://example.com",
+          "image": "/images/studio/perspectives-for-technology-leaders.webp",
+          "link": "https://www.cxotechhub.com",
           "tags": "Technology / Leadership",
           "title": "Perspectives for technology leaders",
           "subtitle": "Covering enterprise technology, digital transformation, and leadership."
@@ -1452,7 +1451,7 @@
         {
           "company": "Data Center Allianz",
           "logo": "datacenterallianz.svg",
-          "link": "https://example.com",
+          "link": "https://datacenterallianz.com",
           "tags": "Data Centers / Infrastructure",
           "title": "Following the digital infrastructure story",
           "subtitle": "Developments in data centers, cloud, and enterprise infrastructure."
@@ -1460,7 +1459,7 @@
         {
           "company": "Digital Technologi",
           "logo": "digitaltechnologi.svg",
-          "link": "https://example.com",
+          "link": "https://digitaltechnologi.com",
           "tags": "Digital Innovation / Technology",
           "title": "Understanding the digital landscape",
           "subtitle": "Emerging technology and what it means for modern businesses."
@@ -1470,8 +1469,8 @@
   },
   "Home": {
     "Hero": {
-      "videoSrc": "/home/hero/hero.mp4",
-      "posterSrc": "/home/hero/hero-banner.png",
+      "videoSrc": "/images/home/hero/hero.mp4",
+      "posterSrc": "/images/home/hero/hero-banner-2.webp",
       "headline": "Real buyer signals. Enterprise demand that follows.",
       "copy": "Enterprise buyers signal intent long before they reply. We help your team read those signals and respond with content and programs that educate, engage, and build pipeline.",
       "primaryCta": "Let's Talk",
@@ -1500,21 +1499,21 @@
       "lead": "Every program is designed around your market, your buyers, and your business objectives, turning insight into focused action.",
       "programs": {
         "enterpriseTech": {
-          "image": "/home/section_2/cabri-caldwell-iv-n0ovjgcs-unsplash.webp",
+          "image": "/images/home/expertise/airfocus-dvqiwyafv7a-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Enterprise Tech Demand",
           "description": "A multi-channel program that helps enterprise technology brands reach qualified decision-makers and build a consistent pipeline.",
           "tags": ["Tech Marketing", "Demand Generation"]
         },
         "financialServices": {
-          "image": "/home/section_2/austin-distel-mpn7xjkq-ns-unsplash.webp",
+          "image": "/images/home/expertise/austin-distel-mpn7xjkq-ns-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Financial Services Targeting",
           "description": "A focused account-based program that helps financial services teams identify and engage key decision-makers with precision.",
           "tags": ["Account Intelligence", "ABM"]
         },
         "healthcare": {
-          "image": "/home/section_2/carlos-gil-nujx4f9s-mo-unsplash.webp",
+          "image": "/images/home/expertise/brooke-cagle-g1kr4ozfoac-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Healthcare Buyer Education",
           "description": "A content-led program that connects healthcare brands with relevant audiences through educational and informative resources.",
@@ -1531,19 +1530,19 @@
       "ctaHref": "/contact-us",
       "images": {
         "main": {
-          "src": "/home/section_3/pawel-czerwinski-6lqdfgob1iw-unsplash.webp",
+          "src": "/images/home/approach/our-team-discussing-b2b-marketing-strategy.webp",
           "alt": "Our team discussing B2B marketing strategy"
         },
         "dashboard": {
-          "src": "/home/section_3/stripped-compressed-pink-themed-corporate-training-seminar.webp",
+          "src": "/images/home/approach/user-banner-1.webp",
           "alt": "Marketing intelligence and campaign performance dashboard"
         },
         "planning": {
-          "src": "/home/section_3/stripped_compressed_Vibrant Pink Collaborative Tech Office.png",
+          "src": "/images/home/approach/user-banner-2.webp",
           "alt": "A marketing team planning content and campaign messaging"
         },
         "banner": {
-          "src": "/home/section_3/15-demand-generation-statistics.webp",
+          "src": "/images/home/approach/15-demand-generation-statistics.webp",
           "alt": "B2B demand generation insights and statistics",
           "width": 1200,
           "height": 630
@@ -1700,8 +1699,8 @@
       "featured": {
         "company": "CXO Tech Hub",
         "logo": "cxotechhub.svg",
-        "image": "/home/section_6/anthony-rosset-5r5554u-mho-unsplash.webp",
-        "link": "https://example.com",
+        "image": "/images/home/medianetwork/technology-insights-for-modern-leaders.webp",
+        "link": "https://www.cxotechhub.com",
         "tags": "Technology / Business Leadership",
         "title": "Technology insights for modern leaders.",
         "subtitle": "Exploring innovation, leadership, and enterprise technology."
@@ -1710,7 +1709,7 @@
         "dataCenterAllianz": {
           "company": "Data Center Allianz",
           "logo": "datacenterallianz.svg",
-          "link": "https://example.com",
+          "link": "https://datacenterallianz.com",
           "tags": "Data Centers / Digital Infrastructure",
           "title": "Inside the future of digital infrastructure.",
           "subtitle": "Exploring data centers, cloud, and infrastructure trends."
@@ -1718,7 +1717,7 @@
         "digitalTechnologi": {
           "company": "Digital Technologi",
           "logo": "digitaltechnologi.svg",
-          "link": "https://example.com",
+          "link": "https://www.digitaltechnologi.com",
           "tags": "Digital Innovation / Emerging Technology",
           "title": "Ideas shaping the digital business landscape.",
           "subtitle": "Understanding technology and its business impact."
@@ -1745,13 +1744,22 @@
       "socialProof": "Explore ideas for the next era of B2B marketing",
       "cta": "Explore Insights",
       "avatars": [
-        "/home/section_8/avatar-1.jpg",
-        "/home/section_8/avatar-2.jpg",
-        "/home/section_8/avatar-3.jpg"
+        {
+          "src": "/images/testimonials/sarah-chen.avif",
+          "name": "Kenji Tanaka"
+        },
+        {
+          "src": "/images/testimonials/viktor-novák.avif",
+          "name": "Liesbeth de wit"
+        },
+        {
+          "src": "/images/testimonials/james-whitaker.avif",
+          "name": "Viktor Novák"
+        }
       ],
       "cards": {
         "buyerIntent": {
-          "image": "/home/section_8/stripped-compressed-pink-themed-corporate-training-seminar.webp",
+          "image": "/images/home/insights/understanding-b2b-buyer-intent.webp",
           "imageAlt": "Marketing professionals exploring B2B buyer intelligence",
           "link": "#",
           "tag": "B2B Marketing",
@@ -1759,7 +1767,7 @@
           "subtitle": "Explore how buyer behaviour, account activity, and multiple intent signals help marketing teams understand where prospects are in their decision-making journey."
         },
         "aiMarketing": {
-          "image": "/home/section_8/stripped-compressed-vibrant-pink-collaborative-tech-office.webp",
+          "image": "/images/home/insights/ai-in-modern-b2b-marketing.webp",
           "imageAlt": "Marketing professional exploring AI-powered marketing",
           "link": "#",
           "tag": "AI & Marketing",
@@ -1774,8 +1782,8 @@
       "cta": "Explore Property",
       "properties": {
         "cxoTechHub": {
-          "href": "/media-properties/cxo-tech-hub",
-          "src": "/home/section_9/stripped-compressed-magenta-workshop-carpenter-at-work.webp",
+          "href": "https://cxotechhub.com",
+          "src": "/images/home/mediaproperties/stripped-compressed-magenta-workshop-carpenter-at-work.webp",
           "title": "CXO Tech Hub",
           "location": "Technology & Leadership",
           "description": "A platform exploring enterprise technology, business leadership, digital transformation, and the ideas shaping modern organizations.",
@@ -1795,8 +1803,8 @@
           ]
         },
         "dataCenterAllianz": {
-          "href": "/media-properties/data-center-allianz",
-          "src": "/home/section_9/stripped-compressed-pink-themed-corporate-conference-room.webp",
+          "href": "https://datacenterallianz.com",
+          "src": "/images/home/mediaproperties/stripped-compressed-modern-magenta-caf-interior.webp",
           "title": "Data Center Allianz",
           "location": "Digital Infrastructure",
           "description": "A focused destination for data center developments, cloud infrastructure, enterprise technology, and the evolving digital ecosystem.",
@@ -1816,8 +1824,8 @@
           ]
         },
         "digitalTechnologi": {
-          "href": "/media-properties/digital-technologi",
-          "src": "/home/section_9/stripped_compressed_Modern Magenta Café Interior.png",
+          "href": "https://digitaltechnologi.com",
+          "src": "/images/home/mediaproperties/stripped-compressed-pink-themed-corporate-conference-room.webp",
           "title": "Digital Technologi",
           "location": "Digital Innovation",
           "description": "A platform covering emerging technologies, digital transformation, business innovation, and developments across the technology landscape.",
@@ -1837,8 +1845,8 @@
           ]
         },
         "martechAvenue": {
-          "href": "/media-properties/martech-avenue",
-          "src": "/home/section_9/the-blu-group-advertising-marketing-billboards-big-city-1160x662.jpg",
+          "href": "https://martechavenue.com",
+          "src": "/images/home/mediaproperties/stripped-compressed-pink-themed-operations-command-center.webp",
           "title": "MarTech Avenue",
           "location": "Marketing Technology",
           "description": "A resource for marketing technology, automation, analytics, and the tools transforming modern marketing teams and customer experiences.",
@@ -1948,33 +1956,33 @@
         {
           "question": "What does Revvknew Media do?",
           "answer": "Revvknew Media works across B2B marketing, demand generation, account intelligence, and media. We bring together audience insights, content strategy, and campaign execution to help brands reach relevant business audiences and build stronger market visibility.",
-          "img": "/home/section_10/image-1.jpg"
+          "img": "/images/home/faq/image-1.webp"
         },
         {
           "question": "Which industries do you work with?",
           "answer": "Our focus includes technology, SaaS, FinTech, data centers, healthcare, and other B2B sectors. We shape our approach around each market, its audience, buying journey, and communication needs.",
-          "img": "/home/section_10/image-2.jpg"
+          "img": "/images/home/faq/image-2.webp"
         },
         {
           "question": "What is demand generation?",
           "answer": "Demand generation is the process of building awareness, interest, and engagement among potential buyers. It combines content, campaigns, audience research, and ongoing communication to support a stronger and more informed buying journey.",
-          "img": "/home/section_10/image-3.jpg"
+          "img": "/images/home/faq/image-3.webp"
         },
         {
           "question": "How do you approach account intelligence?",
           "answer": "Account intelligence brings together company information, audience profiles, and relevant engagement signals. It helps marketing and sales teams understand target accounts, recognize potential interest, and prioritize more relevant conversations.",
-          "img": "/home/section_10/image-4.jpg"
+          "img": "/images/home/faq/image-4.webp"
         },
         {
           "question": "How do you measure campaign performance?",
           "answer": "Campaign performance can be understood through audience reach, engagement, lead quality, conversions, and pipeline contribution. We focus on the indicators that align with campaign objectives and provide useful direction for future optimization.",
-          "img": "/home/section_10/image-5.jpg"
+          "img": "/images/home/faq/image-5.webp"
         }
       ]
     },
     "CtaBanner": {
-      "desktopImage": "/home/cta/cta-banner-desktop-3.png",
-      "mobileImage": "/home/cta/cta-banner-mobile-3.png",
+      "desktopImage": "/images/cta/cta-banner-desktop.webp",
+      "mobileImage": "/images/cta/cta-banner-mobile.webp",
       "title": "Ready to Build a Marketing Program That Works for Your Enterprise?",
       "text": "Share your objectives and we will show you how data, content and multi-channel campaigns can support your growth.",
       "ctaLabel": "Start a Conversation",
@@ -1982,16 +1990,16 @@
       "avatarsAriaLabel": "Team avatars",
       "avatars": [
         {
-          "src": "/home/cta/avatar-1.jpg",
-          "alt": "Team avatar 1"
+          "src": "/images/cta/kenji-tanaka.avif",
+          "name": "Kenji Tanaka"
         },
         {
-          "src": "/home/cta/avatar-2.jpg",
-          "alt": "Team avatar 2"
+          "src": "/images/cta/liesbeth-de-wit.avif",
+          "name": "Liesbeth de wit"
         },
         {
-          "src": "/home/cta/avatar-3.jpg",
-          "alt": "Team avatar 3"
+          "src": "/images/cta/viktor-novák.avif",
+          "name": "Viktor Novák"
         }
       ],
       "stat": {
