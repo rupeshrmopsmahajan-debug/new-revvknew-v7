@@ -1,9 +1,9 @@
-import { IconArrowRight } from '@tabler/icons-react';
+// import { IconArrowRight } from '@tabler/icons-react';
 import { Link } from '@/features/i18n/navigation';
-import { Button } from '../ui/Button';
+// import { Button } from '../ui/Button';
 import { AuthorAvatar } from './Author';
 import { ResourceImage } from './ResourceImage';
-import { TYPE_LABELS, formatDate } from './utils';
+import { formatDate } from './utils';
 
 // Stretches the title link over the whole card.
 const stretchedLink = 'outline-none after:absolute after:inset-0';
@@ -33,19 +33,19 @@ function Meta({ resource }) {
 }
 
 // Visual-only: the whole card is already a link through the title.
-function ReadMore() {
-  return (
-    <Button
-      as="span"
-      variant="link"
-      rightIcon={<IconArrowRight aria-hidden="true" />}
-      iconMotion="arrow"
-      className="pointer-events-none"
-    >
-      Read article
-    </Button>
-  );
-}
+// function ReadMore() {
+//   return (
+//     <Button
+//       as="span"
+//       variant="link"
+//       rightIcon={<IconArrowRight aria-hidden="true" />}
+//       iconMotion="arrow"
+//       className="pointer-events-none"
+//     >
+//       Read article
+//     </Button>
+//   );
+// }
 
 export function FeaturedResource({ resource }) {
   return (

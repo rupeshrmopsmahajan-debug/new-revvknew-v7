@@ -6,11 +6,30 @@ import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 
 import { Link } from '@/features/i18n/navigation';
 
+
+
+
+
+
+
+
+
+
+
 const NO_INDEX = null;
 const CLOSE_DELAY = 80;
 const DURATION = 0.35;
 const DISTANCE = 100;
 const EASE = 'power2.inOut';
+// const CLOSE_DELAY = 150;
+// const DURATION = 0.3;
+// const DISTANCE = 40;
+// const EASE = 'power3.out';
+
+
+
+
+
 const FADE_DELAY = 0.06;
 const FADE_DURATION = 0.18;
 const REDUCED_FADE = 0.16;
@@ -152,7 +171,7 @@ function DesktopMenu({ items, label, onOpenChange }) {
   const visualIndexRef = useRef(NO_INDEX);
   const directionRef = useRef(1);
   const pointerInsideRef = useRef(false);
-
+const isClosingRef = useRef(false);
   const clearCloseTimer = () => {
     clearTimeout(closeTimerRef.current);
     closeTimerRef.current = null;
@@ -176,52 +195,93 @@ function DesktopMenu({ items, label, onOpenChange }) {
     hasOpenedOnceRef.current = false;
     visualIndexRef.current = NO_INDEX;
     directionRef.current = 1;
+    isClosingRef.current = false;
   };
 
-  const restoreMenuPanel = () => {
-    const panel = menuPanelRef.current;
-    if (!panel) return;
-    gsap.killTweensOf(panel);
-    gsap.set(panel, { opacity: 1, height: 'auto' });
-  };
+  // const restoreMenuPanel = () => {
+  //   const panel = menuPanelRef.current;
+  //   if (!panel) return;
+  //   gsap.killTweensOf(panel);
+  //   gsap.set(panel, { opacity: 1, height: 'auto' });
+  // };
+const cancelClose = () => {
+  clearCloseTimer();                  // stage 1: cancel the pending close
+  if (!isClosingRef.current) return;  // not animating closed, so nothing else to do
+  isClosingRef.current = false;
 
-  const closeMenu = () => {
-    clearCloseTimer();
-    const panel = menuPanelRef.current;
+  const panel = menuPanelRef.current;
+  if (!panel) return;
+  gsap.killTweensOf(panel);           // stage 2: stop the closing animation
+  gsap.to(panel, { opacity: 1, height: 'auto', duration: DURATION, ease: EASE }); // reopen from where it is
+};
 
-    if (!panel) {
-      resetMenuState();
-      return;
-    }
+  // const closeMenu = () => {
+  //   clearCloseTimer();
+  //   const panel = menuPanelRef.current;
 
-    killTweens();
+  //   if (!panel) {
+  //     resetMenuState();
+  //     return;
+  //   }
 
-    if (prefersReducedMotion()) {
-      gsap.to(panel, {
-        opacity: 0,
-        duration: REDUCED_FADE,
-        ease: 'power2.out',
-        onComplete: resetMenuState,
-      });
-      return;
-    }
+  //   // killTweens();
+  //   gsap.killTweensOf(panel);
 
+  //   if (prefersReducedMotion()) {
+  //     gsap.to(panel, {
+  //       opacity: 0,
+  //       duration: REDUCED_FADE,
+  //       ease: 'power2.out',
+  //       onComplete: resetMenuState,
+  //     });
+  //     return;
+  //   }
+
+  //   gsap.to(panel, {
+  //     opacity: 0,
+  //     height: 0,
+  //     duration: DURATION,
+  //     ease: EASE,
+  //     onComplete: resetMenuState,
+  //   });
+  // };
+const closeMenu = () => {
+  clearCloseTimer();
+  const panel = menuPanelRef.current;
+
+  if (!panel) {
+    resetMenuState();
+    return;
+  }
+
+  gsap.killTweensOf(panel);
+  isClosingRef.current = true; // add this
+
+  if (prefersReducedMotion()) {
     gsap.to(panel, {
       opacity: 0,
-      height: 0,
-      duration: DURATION,
-      ease: EASE,
+      duration: REDUCED_FADE,
+      ease: 'power2.out',
       onComplete: resetMenuState,
     });
-  };
+    return;
+  }
 
+  gsap.to(panel, {
+    opacity: 0,
+    height: 0,
+    duration: DURATION,
+    ease: EASE,
+    onComplete: resetMenuState,
+  });
+};
   const scheduleClose = () => {
     clearCloseTimer();
     closeTimerRef.current = setTimeout(closeMenu, CLOSE_DELAY);
   };
 
   const openMenuAt = (index) => {
-    restoreMenuPanel();
+    // restoreMenuPanel();
     setIsOpen(true);
     setCurrentIndex(index);
     setNextIndex(NO_INDEX);
@@ -236,8 +296,9 @@ function DesktopMenu({ items, label, onOpenChange }) {
 
   // Only called for items that have dropdown content.
   const requestSwitch = (index) => {
-    clearCloseTimer();
-    restoreMenuPanel();
+    // clearCloseTimer();
+    // restoreMenuPanel();
+    cancelClose(); // was clearCloseTimer(); restoreMenuPanel();
     setHighlightedIndex(index);
 
     if (!isOpen || currentIndex === NO_INDEX) {
@@ -274,10 +335,14 @@ function DesktopMenu({ items, label, onOpenChange }) {
     if (isOpen) closeMenu();
   };
 
+  // const onWrapperMouseEnter = () => {
+  //   pointerInsideRef.current = true;
+  //   clearCloseTimer();
+  // };
   const onWrapperMouseEnter = () => {
-    pointerInsideRef.current = true;
-    clearCloseTimer();
-  };
+  pointerInsideRef.current = true;
+  cancelClose(); // was clearCloseTimer()
+};
 
   const onWrapperMouseLeave = () => {
     pointerInsideRef.current = false;
@@ -357,19 +422,39 @@ function DesktopMenu({ items, label, onOpenChange }) {
     const targetIndex = nextIndex;
     const direction = directionRef.current;
 
+    // const finish = () => {
+    //   setCurrentIndex(targetIndex);
+    //   setNextIndex(NO_INDEX);
+    //   isAnimatingRef.current = false;
+    //   visualIndexRef.current = targetIndex;
+
+    //   const queued = queuedIndexRef.current;
+    //   queuedIndexRef.current = NO_INDEX;
+
+    //   if (queued !== NO_INDEX && queued !== targetIndex && hasContent(items[queued])) {
+    //     requestSwitch(queued);
+    //   }
+    // };
     const finish = () => {
-      setCurrentIndex(targetIndex);
-      setNextIndex(NO_INDEX);
-      isAnimatingRef.current = false;
-      visualIndexRef.current = targetIndex;
+  setCurrentIndex(targetIndex);
+  setNextIndex(NO_INDEX);
+  isAnimatingRef.current = false;
+  visualIndexRef.current = targetIndex;
 
-      const queued = queuedIndexRef.current;
-      queuedIndexRef.current = NO_INDEX;
+  const queued = queuedIndexRef.current;
+  queuedIndexRef.current = NO_INDEX;
 
-      if (queued !== NO_INDEX && queued !== targetIndex && hasContent(items[queued])) {
-        requestSwitch(queued);
-      }
-    };
+  // replace the old if with this one
+  if (
+    !closeTimerRef.current &&
+    !isClosingRef.current &&
+    queued !== NO_INDEX &&
+    queued !== targetIndex &&
+    hasContent(items[queued])
+  ) {
+    requestSwitch(queued);
+  }
+};
 
     if (prefersReducedMotion()) {
       finish();
@@ -426,14 +511,15 @@ function DesktopMenu({ items, label, onOpenChange }) {
 
   return (
     <div
-      className="pointer-events-none absolute inset-0 z-50 hidden @lg:block"
+      className="pointer-events-none absolute inset-0 z-50 hidden @lg:block "
       onMouseEnter={onWrapperMouseEnter}
       onMouseLeave={onWrapperMouseLeave}
       onKeyDown={onWrapperKeyDown}
       onBlur={onWrapperBlur}
     >
       <nav aria-label={label} className="flex h-full items-center justify-center">
-        <ul className="pointer-events-auto flex items-center gap-1 @3xl:gap-2">
+        {/* <ul className="pointer-events-auto flex items-center gap-1 @3xl:gap-2"> */}
+        <ul className="pointer-events-auto flex h-full items-center gap-1 @3xl:gap-2">
           {items.map((item, index) => {
             const className = `${TRIGGER_CLASS} ${
               highlightedIndex === index
@@ -442,7 +528,8 @@ function DesktopMenu({ items, label, onOpenChange }) {
             }`;
 
             return (
-              <li key={item.label}>
+              // <li key={item.label}>
+                <li key={item.label} className="flex h-full items-center">
                 {hasContent(item) ? (
                   <button
                     ref={(el) => {
@@ -455,7 +542,7 @@ function DesktopMenu({ items, label, onOpenChange }) {
                     onClick={() => requestSwitch(index)}
                     className={className}
                   >
-                    {item.label}
+                    {item.label} 
                   </button>
                 ) : (
                   <Link
@@ -472,8 +559,8 @@ function DesktopMenu({ items, label, onOpenChange }) {
         </ul>
       </nav>
 
-      {isOpen && currentIndex !== NO_INDEX && (
-        <div className="absolute inset-x-3 top-[calc(100%+1.25rem)] overflow-hidden rounded-xl shadow-2xl @3xl:inset-x-0">
+      {/* {isOpen && currentIndex !== NO_INDEX && (
+        <div className="absolute inset-x-3 top-[calc(100%+1.25rem)] overflow-hidden rounded-xl shadow-2xl @3xl:inset-x-0 ">
           <div
             ref={menuPanelRef}
             id={panelId}
@@ -504,7 +591,34 @@ function DesktopMenu({ items, label, onOpenChange }) {
             </div>
           </div>
         </div>
-      )}
+      )} */}
+      {isOpen && currentIndex !== NO_INDEX && (
+  <div className="pointer-events-auto absolute inset-x-3 top-full pt-2 @3xl:inset-x-0">
+    <div className="overflow-hidden rounded-xl shadow-2xl">
+      <div
+        ref={menuPanelRef}
+        id={panelId}
+        role="region"
+        aria-label={items[currentIndex].label}
+        className="w-full overflow-hidden"
+      >
+        <div className="w-full transform-gpu overflow-hidden rounded-xl bg-popover p-5 text-popover-foreground ring-1 ring-border/60 backdrop-blur-md @3xl:p-8">
+          <div ref={viewportRef} className="relative">
+            <div key={`current-${currentIndex}`} ref={currentPaneRef} className="relative w-full">
+              {items[currentIndex].content}
+            </div>
+
+            {nextIndex !== NO_INDEX && (
+              <div key={`next-${nextIndex}`} ref={nextPaneRef} className="absolute top-0 left-0 w-full">
+                {items[nextIndex].content}
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+)}
     </div>
   );
 }
@@ -644,10 +758,10 @@ export function HeaderMenu({ items, logo, actions, labels }) {
 
   return (
     <div className="@container w-full">
-      <div aria-hidden="true" className="h-(--header-h) @3xl:h-(--header-h-lg)" />
+      <div aria-hidden="true" className="h-(--header-h) @3xl:h-(--header-h-lg) " />
       <div
         aria-hidden="true"
-        className={`pointer-events-none fixed inset-0 z-40 hidden bg-background/30 backdrop-blur-sm transition-opacity duration-300 ease-out motion-reduce:transition-none @lg:block ${
+        className={`pointer-events-none fixed inset-0 z-40 hidden bg-background/30 backdrop-blur-sm transition-opacity duration-300 ease-out motion-reduce:transition-none @lg:block  ${
           menuOpen ? 'opacity-100' : 'opacity-0'
         }`}
       />

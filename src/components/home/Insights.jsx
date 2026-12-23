@@ -1,10 +1,10 @@
-import Image from 'next/image';
+// import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
-import { IconArrowRight } from '@tabler/icons-react';
+// import { IconArrowRight } from '@tabler/icons-react';
 import { Link } from '@/features/i18n/navigation';
-import { Button } from '../ui/Button';
+// import { Button } from '../ui/Button';
 import { RevealImage } from '../ui/RevealImage';
-import AvatarSection from '../ui/AvatarStack';
+// import AvatarSection from '../ui/AvatarStack';
 
 const CARD_KEYS = ['buyerIntent', 'aiMarketing'];
 
@@ -20,7 +20,7 @@ const SCRIM =
 const CONTENT =
   'relative mt-auto flex flex-col items-start gap-4 p-6 sm:p-8 translate-y-3 opacity-0 transition-[opacity,transform] delay-850 duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-has-[img[data-shown]]:translate-y-0 group-has-[img[data-shown]]:opacity-100 motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none motion-reduce:delay-0';
 
-function InsightCard({ card, ctaLabel }) {
+function InsightCard({ card }) {
   const isExternal = /^https?:\/\//.test(card.link);
 
   return (
@@ -78,7 +78,7 @@ function InsightCard({ card, ctaLabel }) {
 export async function Insights() {
   const t = await getTranslations('Home.Insights');
 
-  const avatars = t.raw('avatars');
+  // const avatars = t.raw('avatars');
   const ctaLabel = t('cta');
 
   const cards = CARD_KEYS.map((key) => ({
@@ -107,7 +107,7 @@ export async function Insights() {
 
             <div className="flex flex-wrap items-center gap-4">
               {/* <div aria-hidden="true" className="flex shrink-0 -space-x-2.5"> */}
-                {/* {avatars.map((src) => (
+              {/* {avatars.map((src) => (
                   <Image
                     key={src}
                     src={src}
@@ -117,7 +117,7 @@ export async function Insights() {
                     className="size-9 rounded-full object-cover"
                   />
                 ))} */}
-            {/* {avatars.length > 0 && (
+              {/* {avatars.length > 0 && (
   <div className="flex max-w-full">
     <AvatarSection
       avatarImg={avatars}

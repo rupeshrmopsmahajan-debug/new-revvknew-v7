@@ -21,7 +21,9 @@ function Avatar({ src, name, fallback }) {
   const [failed, setFailed] = useState(false);
 
   return (
-    <span className={cn(circle, 'transition-transform [@media(hover:hover)]:hover:-translate-y-0.5')}>
+    <span
+      className={cn(circle, 'transition-transform [@media(hover:hover)]:hover:-translate-y-0.5')}
+    >
       {src && !failed ? (
         <Image
           src={src}
@@ -88,9 +90,7 @@ export default function AvatarSection({ avatarImg = [], label, max = 3, classNam
       <AvatarStack avatars={avatarImg} max={max} />
 
       {label && (
-        <p className="min-w-0 pr-2 text-left leading-snug text-muted-foreground sm:pr-3">
-          {label}
-        </p>
+        <p className="min-w-0 pr-2 text-left leading-snug text-muted-foreground sm:pr-3">{label}</p>
       )}
     </div>
   );

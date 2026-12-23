@@ -106,7 +106,7 @@ export default function PopupBanner({ popup, onClose }) {
           <div className="my-auto">
             <h2
               id="popup-title"
-              className="mb-6 text-3xl leading-[1.08] font-extrabold tracking-tight text-background sm:text-[2.2rem]"
+              className="mb-6 text-3xl leading-[1.08] font-extrabold text-background sm:text-[2.2rem]"
             >
               {title}
             </h2>

@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import Image from 'next/image';
+// import Image from 'next/image';
 
 import { AUDIENCE_VALUE, AVATARS } from './contact-data';
 import AvatarSection from '../ui/AvatarStack';

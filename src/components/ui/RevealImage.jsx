@@ -10,7 +10,7 @@ const MOTION_OFF =
 
 // Same effects as <Reveal>, keyed on data-shown
 const EFFECTS = {
-  aperture: `[clip-path:inset(28%_28%_28%_28%_round_0.75rem)] will-change-[clip-path] transition-[clip-path] duration-900 ease-[cubic-bezier(0.2,0.7,0.1,1)] data-shown:[clip-path:inset(0%_0%_0%_0%_round_0rem)] data-shown:will-change-auto ${MOTION_OFF}`,
+  aperture: `[clip-path:inset(28%_28%_28%_28%_round_0rem)] will-change-[clip-path] transition-[clip-path] duration-900 ease-[cubic-bezier(0.2,0.7,0.1,1)] data-shown:[clip-path:inset(0%_0%_0%_0%_round_0rem)] data-shown:will-change-auto ${MOTION_OFF}`,
   rise: `translate-y-6 opacity-0 will-change-[transform,opacity] transition-[opacity,transform] duration-700 ease-[cubic-bezier(0.2,0.7,0.1,1)] data-shown:translate-y-0 data-shown:opacity-100 data-shown:will-change-auto ${MOTION_OFF}`,
   fade: `opacity-0 transition-opacity duration-700 ease-out data-shown:opacity-100 ${MOTION_OFF}`,
 };

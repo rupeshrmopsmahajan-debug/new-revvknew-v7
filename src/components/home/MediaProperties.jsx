@@ -1,7 +1,14 @@
 import { getTranslations } from 'next-intl/server';
 import { PropertyRow } from './PropertyRow';
 
-const PROPERTY_KEYS = ['cxoTechHub', 'dataCenterAllianz', 'digitalTechnologi', 'martechAvenue'];
+const PROPERTY_KEYS = [
+  'cxoTechHub',
+  'dataCenterAllianz',
+  'digitalTechnologi',
+  'martechAvenue',
+  'fintechvire',
+  'artificialIntech'
+];
 
 export async function MediaProperties() {
   const t = await getTranslations('Home.MediaProperties');

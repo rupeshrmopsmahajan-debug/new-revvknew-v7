@@ -77,7 +77,7 @@ function FeaturedPlatform({ platform, ctaLabel }) {
       className={`${cardBase} grid gap-8 bg-card p-6 sm:p-8 lg:grid-cols-2 lg:items-center lg:gap-12 lg:p-12`}
     >
       <div className="flex flex-col justify-between gap-8 sm:gap-10">
-        <PlatformLogo file={platform.logo} company={platform.company} />
+        {/* <PlatformLogo file={platform.logo} company={platform.company} /> */}
 
         <div>
           <p className="tag mb-4">{platform.tags}</p>
@@ -108,7 +108,7 @@ function PlatformCard({ platform, ctaLabel }) {
       className={`${cardBase} flex h-full flex-col justify-between gap-8 bg-background p-6 sm:gap-10 sm:p-8 xl:gap-12`}
     >
       <div className="grid gap-6">
-        <PlatformLogo file={platform.logo} company={platform.company} />
+        {/* <PlatformLogo file={platform.logo} company={platform.company} /> */}
         {platform.image && (
           <div className="relative isolate aspect-16/10 overflow-hidden rounded-lg border border-border bg-card">
             {/* Zoom sits on a wrapper so it doesn't clash with RevealImage's clip-path transition */}
@@ -166,7 +166,7 @@ export async function MediaNetwork() {
         <p className="section-lead">{t('description')}</p>
       </header>
 
-      <div className="overflow-hidden rounded-xl border border-border bg-card">
+      <div className="overflow-hidden rounded-xl">
         <FeaturedPlatform platform={platform('featured')} ctaLabel={ctaLabel} />
 
         <div className="flex border-t border-border">

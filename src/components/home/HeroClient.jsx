@@ -311,7 +311,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import Image from 'next/image';
 import { IconArrowRight, IconCirclePlay, IconCircleStop } from '@tabler/icons-react';
 import { Button } from '../ui/Button';
-import { MarkerText } from './MarkerText';
+ 
 
 const HEADLINE_BASE = 'max-w-[26ch] leading-[1.02] font-medium tracking-tight text-balance';
 
@@ -541,9 +541,12 @@ function StaticHero({ enabled, autoplay, content }) {
 
   return (
     <section id="hero-section" className="hero-static content-container section-padding">
-      <MarkerText as="h1" className={`${HEADLINE_BASE} text-[clamp(30px,9vw,56px)]`}>
+      {/* <MarkerText as="h1" className={`${HEADLINE_BASE} text-[clamp(30px,9vw,56px)]`}>
         {content.headline}
-      </MarkerText>
+      </MarkerText> */}
+      <h1 data-draw="true" className={`${HEADLINE_BASE} text-[clamp(30px,9vw,56px)]`}>
+  {content.headline}
+</h1>
 
       <div className="relative mt-8 aspect-video overflow-hidden rounded-xl">
         <HeroMedia
@@ -587,9 +590,14 @@ function PinnedHero({ enabled, content }) {
         <div className="content-container h-full">
           <div className="relative h-full">
             <div className="hero-head absolute inset-x-0 top-[max(2rem,6svh)] z-20 flex items-end justify-between gap-10 will-change-[transform,opacity]">
-              <MarkerText as="h1" className={`${HEADLINE_BASE} text-[min(4vw,7svh,3.75rem)]`}>
+              {/* <MarkerText as="h1" className={`${HEADLINE_BASE} text-[min(4vw,7svh,3.75rem)]`}>
                 {content.headline}
-              </MarkerText>
+              </MarkerText> */}
+
+
+              <h1 data-draw="true" className={`${HEADLINE_BASE} text-[min(4vw,7svh,3.75rem)]`}>
+  {content.headline}
+</h1>
               <Stats stats={content.stats} className="hidden pb-2 lg:flex" />
             </div>
           </div>
@@ -611,13 +619,18 @@ function PinnedHero({ enabled, content }) {
 
           <div className="hero-content content-container absolute inset-x-0 bottom-0 grid gap-4 text-white will-change-[transform,opacity]">
             <div aria-hidden="true">
-              <MarkerText
+              {/* <MarkerText
                 as="p"
                 show={drawOverlay}
                 className={`${HEADLINE_BASE} text-[clamp(28px,4vw,60px)]`}
               >
                 {content.headline}
-              </MarkerText>
+              </MarkerText> */}
+
+<p data-draw={drawOverlay} className={`${HEADLINE_BASE} text-[clamp(28px,4vw,60px)]`}>
+  {content.headline}
+</p>
+
             </div>
             <HeroCopy content={content} onVideo />
           </div>

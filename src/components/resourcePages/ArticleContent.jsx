@@ -1,29 +1,29 @@
 import Image from 'next/image';
 import { IconInfoCircle } from '@tabler/icons-react';
 import { getHeadings } from './utils';
-import { useMemo } from 'react';
+// import { useMemo } from 'react';
 
 const BODY = 'text-base leading-8 text-foreground/85 sm:text-[1.0625rem]';
 const SCROLL_OFFSET = 'scroll-mt-[calc(var(--header-h-lg,4.75rem)+1.5rem)]';
 
-function List({ data }) {
-  const ordered = data.style === 'ordered';
-  const Tag = ordered ? 'ol' : 'ul';
+// function List({ data }) {
+//   const ordered = data.style === 'ordered';
+//   const Tag = ordered ? 'ol' : 'ul';
 
-  return (
-    <Tag
-      className={`mt-5 space-y-2 pl-6 ${BODY} marker:text-primary ${
-        ordered ? 'list-decimal marker:font-medium' : 'list-disc'
-      }`}
-    >
-      {data.items.map((item, i) => (
-        <li key={i} className="pl-1">
-          {item}
-        </li>
-      ))}
-    </Tag>
-  );
-}
+//   return (
+//     <Tag
+//       className={`mt-5 space-y-2 pl-6 ${BODY} marker:text-primary ${
+//         ordered ? 'list-decimal marker:font-medium' : 'list-disc'
+//       }`}
+//     >
+//       {data.items.map((item, i) => (
+//         <li key={i} className="pl-1">
+//           {item}
+//         </li>
+//       ))}
+//     </Tag>
+//   );
+// }
 
 function Block({ block, headingId }) {
   const { type, data = {} } = block;

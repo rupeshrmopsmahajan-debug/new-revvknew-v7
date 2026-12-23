@@ -29,22 +29,21 @@
 //   return <HeroClient content={content} />;
 // }
 import { getTranslations } from 'next-intl/server';
-import { Mark } from './MarkerText';
+import { Highlight, Underline } from './Marks';
 import { HeroClient } from './HeroClient';
 
 const STAT_KEYS = ['bookedMeetings', 'replyRate', 'firstMeeting'];
 
-// Server component: reads the messages on the server and hands them to the
-// client component, so nothing needs to be added to NextIntlClientProvider.
+ 
 export async function Hero() {
   const t = await getTranslations('Home.Hero');
 
   const content = {
-    // t.rich turns the <signal> and <demand> tags in the message into animated marks.
+   
     headline: t.rich('headline', {
-      signal: (chunks) => <Mark type="highlight">{chunks}</Mark>,
-      demand: (chunks) => <Mark type="underline">{chunks}</Mark>,
-    }),
+  signal: (chunks) => <Highlight>{chunks}</Highlight>,
+  demand: (chunks) => <Underline delay={800}>{chunks}</Underline>,
+}),
     copy: t('copy'),
     primaryCta: t('primaryCta'),
     primaryCtaHref: t('primaryCtaHref'),
