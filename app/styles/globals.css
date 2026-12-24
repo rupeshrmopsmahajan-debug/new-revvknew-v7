@@ -4,7 +4,6 @@
 @import './hero.css';
 @import './impact.css';
 @import './Propertyrow.css';
-@import './marks.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 

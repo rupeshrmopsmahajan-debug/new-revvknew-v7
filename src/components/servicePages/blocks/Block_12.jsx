@@ -38,7 +38,7 @@ export function Block_12({ data = {} }) {
             <div className="grid items-center gap-8 sm:gap-10 lg:grid-cols-2 lg:gap-14">
               {/* Image column */}
               {image?.src && (
-                <div className="overflow-hidden rounded-xl bg-background">
+                <div className="overflow-hidden rounded-xl">
                   <RevealImage
                     effect="aperture"
                     src={image.src}

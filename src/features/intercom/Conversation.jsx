@@ -8,15 +8,15 @@ import { Button } from '@/components/ui/Button';
 import Calendar from './Calendar';
 
 const bubble =
-  'max-w-[85%] rounded-xl px-4 py-3 text-sm leading-relaxed whitespace-pre-line wrap-break-word';
+  'max-w-[85%] rounded-xl px-3 py-2 text-xs leading-relaxed whitespace-pre-line wrap-break-word';
 
 function Bubble({ role, children }) {
   return (
     <li
       className={`${bubble} transition duration-200 starting:translate-y-2 starting:opacity-0 ${
         role === 'user'
-          ? 'self-end rounded-br-sm bg-primary text-primary-foreground'
-          : 'self-start rounded-bl-sm bg-muted'
+          ? 'self-end rounded-full bg-primary text-primary-foreground'
+          : 'self-start rounded-full bg-muted'
       }`}
     >
       {children}

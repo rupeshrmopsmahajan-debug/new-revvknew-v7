@@ -7,7 +7,7 @@ const PROPERTY_KEYS = [
   'digitalTechnologi',
   'martechAvenue',
   'fintechvire',
-  'artificialIntech'
+  'artificialIntech',
 ];
 
 export async function MediaProperties() {

@@ -1,9 +1,9 @@
-// import { IconArrowRight } from '@tabler/icons-react';
 import { Link } from '@/features/i18n/navigation';
-// import { Button } from '../ui/Button';
-import { AuthorAvatar } from './Author';
 import { ResourceImage } from './ResourceImage';
-import { formatDate } from './utils';
+// import { IconArrowRight } from '@tabler/icons-react';
+// import { Button } from '../ui/Button';
+// import { AuthorAvatar } from './Author';
+// import { formatDate } from './utils';
 
 // Stretches the title link over the whole card.
 const stretchedLink = 'outline-none after:absolute after:inset-0';
@@ -14,23 +14,23 @@ const cardBase =
 const imageHover =
   'transition-transform duration-700 ease-out motion-reduce:transition-none motion-reduce:group-hover:scale-100';
 
-function Meta({ resource }) {
-  const { author, publishedAt, readingTime } = resource;
+// function Meta({ resource }) {
+//   const { author, publishedAt, readingTime } = resource;
 
-  return (
-    <div className="flex items-center gap-3">
-      {author && <AuthorAvatar author={author} />}
-      <div className="min-w-0 text-sm leading-tight">
-        {author && <p className="truncate font-medium text-foreground">{author.name}</p>}
-        <p className="text-muted-foreground">
-          <time dateTime={publishedAt ?? undefined}>{formatDate(publishedAt)}</time>
-          {' · '}
-          {readingTime} min read
-        </p>
-      </div>
-    </div>
-  );
-}
+//   return (
+//     <div className="flex items-center gap-3">
+//       {author && <AuthorAvatar author={author} />}
+//       <div className="min-w-0 text-sm leading-tight">
+//         {author && <p className="truncate font-medium text-foreground">{author.name}</p>}
+//         <p className="text-muted-foreground">
+//           <time dateTime={publishedAt ?? undefined}>{formatDate(publishedAt)}</time>
+//           {' · '}
+//           {readingTime} min read
+//         </p>
+//       </div>
+//     </div>
+//   );
+// }
 
 // Visual-only: the whole card is already a link through the title.
 // function ReadMore() {
@@ -71,7 +71,7 @@ export function FeaturedResource({ resource }) {
           {/* <ReadMore /> */}
         </div>
 
-        <Meta resource={resource} />
+        {/* <Meta resource={resource} /> */}
       </div>
     </article>
   );
@@ -100,7 +100,7 @@ export function ResourceCard({ resource }) {
           {resource.excerpt && <p className="card-text line-clamp-2">{resource.excerpt}</p>}
         </div>
 
-        <Meta resource={resource} />
+        {/* <Meta resource={resource} /> */}
       </div>
     </article>
   );

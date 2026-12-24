@@ -1,10 +1,3 @@
-/*
-  `expanded:` variant for <PropertyRow> (class `property-row`).
-  The row counts as expanded when:
-    - mobile:  it was tapped open (data-open="true")
-    - desktop: it is hovered, or a link inside it has keyboard focus
-  Matches the row itself and everything inside it.
-*/
 @custom-variant expanded {
   @media (width < 48rem) {
     &:where(.property-row[data-open='true'], .property-row[data-open='true'] *) {

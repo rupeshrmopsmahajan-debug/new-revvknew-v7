@@ -14,7 +14,7 @@ import {
 } from '@tabler/icons-react';
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
-
+import LauncherTeaser, { useTeaser } from './LauncherTeaser';
 import { Button } from '@/components/ui/Button';
 import { Loader } from '../../components/ui/Loader';
 import { TALK } from './flow';
@@ -61,7 +61,7 @@ export function Intercom({
   const [view, setView] = useState('home'); // home | messages | chat
   const menuRef = useRef(null);
   const chat = useChat(user);
-
+  const teaser = useTeaser();
   useEffect(() => {
     if (!open) return;
     const onKey = (e) => {
@@ -83,7 +83,13 @@ export function Intercom({
   }, [menuOpen]);
 
   // the panel opens at once; content appears when it arrives
+  // const toggle = () => {
+  //   if (!open && !chat.home) chat.loadHome();
+  //   setOpen(!open);
+  //   setMenuOpen(false);
+  // };
   const toggle = () => {
+    teaser.dismiss();
     if (!open && !chat.home) chat.loadHome();
     setOpen(!open);
     setMenuOpen(false);
@@ -93,7 +99,10 @@ export function Intercom({
     setView('chat');
     chat.start(value);
   };
-
+  const chatFromTeaser = () => {
+    toggle();
+    startChat();
+  };
   const openChat = (id) => {
     setView('chat');
     chat.open(id);
@@ -284,7 +293,13 @@ export function Intercom({
           )}
         </section>
       )}
-
+      {!open && teaser.visible && (
+        <LauncherTeaser
+          calendlyUrl={calendlyUrl}
+          onChat={chatFromTeaser}
+          onClose={teaser.dismiss}
+        />
+      )}
       <button
         type="button"
         onClick={toggle}

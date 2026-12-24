@@ -1,13 +1,13 @@
 {
-  "name": "new-revvknew-v7",
+  "name": "revvkew",
   "version": "1.0.0",
   "private": true,
   "description": "Revvknew portfolio website.",
   "type": "module",
   "scripts": {
-    "dev": "rimraf .next && next dev --port 6848",
+    "dev": "rimraf .next && next dev --port 9875",
     "build": "next build",
-    "start": "next start --port 6848",
+    "start": "next start --port 9875",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write .",

@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { IconSpeakerphone, IconX } from '@tabler/icons-react';
 import PopupLeadForm from './PopupLeadForm';
 import { markSeen } from './popup-storage';
+import Link from 'next/link';
 
 const SIZES = {
   SMALL: 'max-w-lg',
@@ -92,9 +93,16 @@ export default function PopupBanner({ popup, onClose }) {
             </div>
           )}
 
-          <p className="mb-3 text-sm font-bold text-black">Monthly you&apos;ll receive</p>
+          <p className="mb-3 hidden text-sm font-bold text-foreground md:block">
+            Monthly you&apos;ll receive
+          </p>
 
-          <ul className="space-y-1.5 text-xs text-neutral-600">
+          {/* <ul className="space-y-1.5 text-xs text-neutral-600">
+            {items.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul> */}
+          <ul className="hidden space-y-1.5 text-xs text-neutral-600 md:block">
             {items.map((item) => (
               <li key={item}>{item}</li>
             ))}
@@ -129,13 +137,13 @@ export default function PopupBanner({ popup, onClose }) {
           {redirectUrl && (
             <p className="mt-8 text-right text-[11px] font-medium text-black/85">
               Looking for our Article RSS Feed?{' '}
-              <a
-                href={redirectUrl}
+              <Link
+                href="/"
                 onClick={handleClick}
                 className="underline underline-offset-2 hover:text-black"
               >
                 Subscribe here
-              </a>
+              </Link>
             </p>
           )}
         </div>

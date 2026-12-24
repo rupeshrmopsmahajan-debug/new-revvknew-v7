@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/Button';
 
 const STORAGE_KEY = 'cookie-consent';
 const VERSION = '1';
-const DELAY_MS = 2000;
+const DELAY_MS = 3000;
 const OPEN_EVENT = 'cookie-consent:open';
 
 function readStored() {
@@ -136,7 +136,7 @@ export function CookieConsent({ labels, categories }) {
         <p id="cookie-consent-description" className="card-text">
           {labels.description}{' '}
           <Link
-            href="/privacy-policy#third-party-cookies"
+            href="/privacy-policy"
             className="font-medium text-foreground underline underline-offset-4 transition-colors hover:text-primary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
           >
             {labels.privacy}

@@ -14,7 +14,7 @@ export function Block_13({ data = {} }) {
           {background?.src && (
             <RevealImage
               effect="fade"
-              src={background.src}
+              src="/images/serviceimages/cta/pink-free-vector-watercolor-texture.jpg"
               alt={background.alt ?? ''}
               fill
               sizes="(min-width: 1280px) 1200px, 100vw"
@@ -26,7 +26,7 @@ export function Block_13({ data = {} }) {
           {/* Scrim for text legibility */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 -z-10 bg-secondary/65"
+            className="pointer-events-none absolute inset-0 -z-10 bg-secondary/25"
           />
 
           <div className="flex max-w-2xl flex-col items-center">
@@ -58,8 +58,8 @@ export function Block_13({ data = {} }) {
             {cta?.label && (
               <div className="rise mt-8 w-full sm:w-auto" style={{ '--d': '240ms' }}>
                 <Button
-                  href={cta.href}
-                  variant="default"
+                  href="/contact-us?type=schedule"
+                  variant="secondary"
                   size="lg"
                   pill
                   fullWidth

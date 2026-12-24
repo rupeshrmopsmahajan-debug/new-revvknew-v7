@@ -1,0 +1,302 @@
+[
+  {
+    "key": "block_1",
+    "data": {
+      "eyebrow": "BANT Lead Gen",
+      "title": "Every lead your sales team receives is ready to close",
+      "description": "Revknew Media qualifies every prospect against Budget, Authority, Need, and Timeline, so your closers spend time on opportunities, not gatekeepers.",
+      "primaryCta": {
+        "label": "Get Your BANT Audit",
+        "href": "/properties"
+      },
+      "secondaryCta": {
+        "label": "Schedule a Call",
+        "href": "/contact-us?type=schedule"
+      },
+      "tags": ["Dedicated BANT Team", "Global BANT Coverage", "Lead Replacement Policy"],
+      "stats": [
+        {
+          "value": "237M+",
+          "label": "B2B contacts"
+        },
+        {
+          "value": "500+",
+          "label": "Enterprise clients"
+        },
+        {
+          "value": "98K+",
+          "label": "Campaigns delivered"
+        }
+      ],
+      "form": {
+        "endpoint": "/api/servicepagelead",
+        "title": "Get your BANT audit",
+        "description": "Find out how many of your current leads are genuinely sales-ready.",
+        "emailLabel": "Work email",
+        "emailPlaceholder": "you@company.com",
+        "jobTitleLabel": "Job title",
+        "jobTitlePlaceholder": "e.g. VP of Sales",
+        "submitLabel": "Request Audit",
+        "successTitle": "Thank you!",
+        "successMessage": "We received your request and will be in touch shortly.",
+        "privacy": "We respect your privacy and never share your details."
+      },
+      "image": {
+        "src": "/verticals/testimony.png",
+        "alt": "Sales team reviewing BANT-qualified leads"
+      }
+    }
+  },
+  {
+    "key": "block_17",
+    "data": {
+      "id": "selected-work",
+      "eyebrow": "Featured projects",
+      "heading": "Selected work",
+      "description": "A few recent projects where design and engineering worked as one team.",
+      "countLabel": "Selected work",
+      "outcomeLabel": "The difference",
+      "actionLabel": "Explore case study",
+      "showServices": true,
+      "showOutcome": true,
+      "showProjectCount": true,
+      "projects": [
+        {
+          "id": "paidin",
+          "name": "European Technology Leader",
+          "category": "Technology",
+          "year": "2026",
+          "summary": "A European tech firm's sales team accepted only 8% of MQLs. After our BANT qualification, acceptance rate jumped to 68%.",
+          "services": ["BANT Qualification", "Lead Scoring", "Sales Handoff"],
+          "outcome": "Sales acceptance rate jumped from 8% to 68%.",
+          "image": {
+            "src": "/verticals/calculator-growth-analytics-illustration.png",
+            "alt": "European technology BANT qualification program"
+          },
+          "href": "/work/paidin"
+        },
+        {
+          "id": "insights",
+          "name": "North American Financial Institution",
+          "category": "Financial Services",
+          "year": "2025",
+          "summary": "A US financial services firm cut cost per qualified lead by 52% versus in-house qualification.",
+          "services": ["BANT Verification", "Cost Optimization", "Lead Qualification"],
+          "outcome": "52% lower cost per qualified lead.",
+          "image": {
+            "src": "/verticals/magenta-cost-cutting-finance-collage.png",
+            "alt": "Financial institution BANT qualification program"
+          },
+          "href": "/work/insights"
+        },
+        {
+          "id": "northwind",
+          "name": "EMEA Healthcare Provider",
+          "category": "Healthcare",
+          "year": "2025",
+          "summary": "Sales cycles were dragging. BANT handoffs accelerated them by more than half.",
+          "services": ["BANT Qualification", "Sales Acceleration", "Clean Handoffs"],
+          "outcome": "53% faster sales cycle.",
+          "image": {
+            "src": "/verticals/healthcare-speed-53-faster.png",
+            "alt": "EMEA healthcare BANT qualification program"
+          },
+          "href": "/work/northwind"
+        }
+      ]
+    }
+  },
+  {
+    "key": "block_3",
+    "data": {
+      "id": "showcase",
+      "testimonials": [
+        {
+          "id": 0,
+          "name": "Sarah Chen",
+          "designation": "VP of Sales",
+          "parts": [
+            {
+              "text": "Revknew's",
+              "highlight": true
+            },
+            {
+              "text": " BANT calls saved our sales team hours every week. We only get meetings with prospects who have "
+            },
+            {
+              "text": "real budget, real authority, and a real timeline",
+              "highlight": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "name": "Alex Rodriguez",
+          "designation": "Head of Sales Operations",
+          "parts": [
+            {
+              "text": "The "
+            },
+            {
+              "text": "qualification",
+              "highlight": true
+            },
+            {
+              "text": " is clear and consistent. We can see exactly which leads are "
+            },
+            {
+              "text": "sales-ready",
+              "highlight": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "David Kim",
+          "designation": "Director of Revenue Operations",
+          "parts": [
+            {
+              "text": "After adopting "
+            },
+            {
+              "text": "Revknew's BANT",
+              "highlight": true
+            },
+            {
+              "text": ", our sales team productivity increased 280% and the "
+            },
+            {
+              "text": "handoff to sales",
+              "highlight": true
+            },
+            {
+              "text": " became much smoother."
+            }
+          ]
+        }
+      ],
+      "dashboard": {
+        "title": "Clear view of BANT qualification",
+        "brand": "Revknew",
+        "text": "Understand which leads meet Budget, Authority, Need, and Timeline criteria, and where each opportunity stands."
+      },
+      "ecosystem": {
+        "title": "A connected BANT qualification network",
+        "brand": "Revknew",
+        "text": "Our media properties, syndication network, and multi-channel programs work together to deliver sales-ready leads across markets.",
+        "integrations": [
+          {
+            "icon": "stripe",
+            "name": "Dedicated BANT Team",
+            "desc": "Senior qualification specialists, not junior reps"
+          },
+          {
+            "icon": "zapier",
+            "name": "Global BANT Coverage",
+            "desc": "Qualify leads in 40+ languages with local compliance"
+          },
+          {
+            "icon": "figma",
+            "name": "Lead Replacement Policy",
+            "desc": "We have a no questions asked lead replacement policy"
+          },
+          {
+            "icon": "vercel",
+            "name": "Global Compliant",
+            "desc": "Full international compliance with no extra steps for you"
+          }
+        ]
+      },
+      "stats": [
+        {
+          "value": "237M+",
+          "label": "Database contacts"
+        },
+        {
+          "value": "68%",
+          "label": "Sales acceptance rate"
+        },
+        {
+          "value": "52%",
+          "label": "Lower cost per qualified lead"
+        }
+      ],
+      "quote": {
+        "text": "Their BANT calls saved our sales team hours every week. We only get meetings with prospects who have real budget, real authority, and a real timeline.",
+        "author": "Henrik Larsen",
+        "company": "VP of Sales"
+      }
+    }
+  },
+  {
+    "key": "block_16",
+    "data": {
+      "id": "ecosystem",
+      "eyebrow": "",
+      "heading": "Results that speak louder than words.",
+      "paragraphs": [
+        "We do not just collect leads; we deliver sales-ready pipeline for B2B revenue teams.",
+        "Every lead is qualified against Budget, Authority, Need, and Timeline before it reaches your sales team."
+      ],
+      "features": [
+        {
+          "icon": "bolt",
+          "title": "From 8% to 68%",
+          "text": "A European tech firm's sales team accepted only 8% of MQLs. After our BANT qualification, acceptance rate jumped to 68%."
+        },
+        {
+          "icon": "cup",
+          "title": "52% Lower Cost Per Qualified Lead",
+          "text": "A US financial services firm cut cost per qualified lead by 52% versus in-house qualification."
+        }
+      ],
+      "image": {
+        "src": "/verticals/banner.webp",
+        "darkSrc": "",
+        "alt": "BANT lead generation ecosystem illustration",
+        "width": 1206,
+        "height": 612
+      }
+    }
+  },
+  {
+    "key": "block_15",
+    "data": {
+      "id": "faq",
+      "eyebrow": "FAQ",
+      "heading": "Questions about BANT lead generation",
+      "defaultOpenIndex": 0,
+      "contact": {
+        "text": "Still have questions? Let's talk.",
+        "cta": {
+          "label": "Schedule a Call",
+          "href": "/contact"
+        }
+      },
+      "faqs": [
+        {
+          "question": "How long does BANT verification typically take?",
+          "answer": "First contact is made shortly after lead receipt. Most leads are qualified soon thereafter. Urgent campaigns can be turned around more quickly."
+        },
+        {
+          "question": "How do you handle compliance during BANT qualification calls?",
+          "answer": "Our operations align with GDPR, CCPA, CASL, and ACMA standards, with strict opt-in methods, regular audits, and robust data hygiene protocols."
+        },
+        {
+          "question": "How many qualified leads can I expect from a BANT campaign?",
+          "answer": "Volume depends on your target market and criteria, but clients typically see sales acceptance rates rise significantly compared to unqualified leads."
+        },
+        {
+          "question": "How do you decide which leads are ready for sales?",
+          "answer": "We verify Budget, Authority, Need, and Timeline for every prospect, and only leads that meet all four criteria are passed to your sales team."
+        }
+      ]
+    }
+  }
+]

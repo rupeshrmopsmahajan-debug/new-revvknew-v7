@@ -1,6 +1,6 @@
-import { IconArrowRight, IconCheck } from '@tabler/icons-react';
+import { IconCheck } from '@tabler/icons-react';
 
-import { Button } from '@/components/ui/Button';
+// import { Button } from '@/components/ui/Button';
 import { RevealImage } from '@/components/ui/RevealImage';
 
 export function Block_2({ data = {} }) {
@@ -55,7 +55,7 @@ export function Block_2({ data = {} }) {
               </ul>
             )}
 
-            {cta?.label && (
+            {/* {cta?.label && (
               <div className="rise flex justify-center lg:justify-start" style={{ '--d': '500ms' }}>
                 <Button
                   href={cta.href}
@@ -66,7 +66,7 @@ export function Block_2({ data = {} }) {
                   {cta.label}
                 </Button>
               </div>
-            )}
+            )} */}
           </div>
 
           {/* Image column */}

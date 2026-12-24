@@ -1,9 +1,9 @@
 'use client';
 
 import { useId, useRef, useState } from 'react';
-import { IconArrowUpRight } from '@tabler/icons-react';
+// import { IconArrowUpRight } from '@tabler/icons-react';
 
-import { Button } from '@/components/ui/Button';
+// import { Button } from '@/components/ui/Button';
 import { RevealImage } from '@/components/ui/RevealImage';
 import { cn } from '@/lib/cn';
 
@@ -136,7 +136,7 @@ export function Block_17({ data = {} }) {
           className="mt-6 grid items-center gap-8 focus-visible:outline-none lg:mt-8 lg:grid-cols-[1.22fr_1fr] lg:gap-12"
         >
           {/* Visual */}
-          <div className="rise relative aspect-[1.25] overflow-hidden rounded-xl bg-muted sm:aspect-[1.12]">
+          <div className="rise rise relative aspect-[1.45] h-full w-full overflow-hidden p-8 sm:aspect-[1.25]">
             {project.image?.src ? (
               <RevealImage
                 effect="aperture"
@@ -152,6 +152,23 @@ export function Block_17({ data = {} }) {
               </div>
             )}
           </div>
+          {/* Visual */}
+          {/* <div className="rise relative h-full w-full overflow-hidden rounded-xl bg-muted p-[10px]">
+  {project.image?.src ? (
+    <RevealImage
+      effect="aperture"
+      src={project.image.src}
+      alt={project.image.alt ?? project.name}
+      fill
+      sizes="(min-width: 1024px) 55vw, 100vw"
+      className="object-contain"
+    />
+  ) : (
+    <div className="grid size-full place-items-center p-6 text-center text-3xl font-medium tracking-tight text-muted-foreground sm:text-4xl">
+      {project.name}
+    </div>
+  )}
+</div> */}
 
           {/* Info */}
           <div className="min-w-0">
@@ -193,7 +210,7 @@ export function Block_17({ data = {} }) {
                 <p className="card-text mt-2 text-foreground!">{project.outcome}</p>
               </div>
             )}
-
+            {/* 
             {project.href && (
               <div className="rise mt-6" style={{ '--d': '360ms' }}>
                 <Button
@@ -206,7 +223,7 @@ export function Block_17({ data = {} }) {
                   {actionLabel}
                 </Button>
               </div>
-            )}
+            )} */}
           </div>
         </div>
       </div>

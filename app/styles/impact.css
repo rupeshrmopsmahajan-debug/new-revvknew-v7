@@ -8,6 +8,7 @@
     transform: none;
   }
 }
+
 @keyframes s4-head-rise {
   from {
     opacity: 0;
@@ -28,6 +29,7 @@
   animation: s4-rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: calc(var(--i, 0) * 80ms);
 }
+
 .s4-head[data-in='true'] {
   animation: s4-head-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
@@ -41,13 +43,16 @@
   stroke-dasharray: 1;
   stroke-dashoffset: 1;
 }
+
 .sv-spark-area {
   opacity: 0;
 }
+
 .sv-spark-node,
 .sv-spark-dot {
   transform: scale(0);
 }
+
 .sv-spark-pulse {
   opacity: 0;
 }

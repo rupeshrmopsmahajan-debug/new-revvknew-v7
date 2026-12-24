@@ -1,9 +1,9 @@
 'use client';
 
 import { useId, useRef, useState } from 'react';
-import { IconArrowRight, IconBolt, IconLayout, IconPointer } from '@tabler/icons-react';
+import { IconBolt, IconLayout, IconPointer } from '@tabler/icons-react';
 
-import { Button } from '@/components/ui/Button';
+// import { Button } from '@/components/ui/Button';
 import { RevealImage } from '@/components/ui/RevealImage';
 
 // Icons can't travel through JSON, so data uses string keys
@@ -144,7 +144,7 @@ export function Block_7({ data = {} }) {
                 </p>
               )}
 
-              {content.cta?.label && (
+              {/* {content.cta?.label && (
                 <div className="rise w-full pt-2 sm:w-auto" style={{ '--d': '240ms' }}>
                   <Button
                     href={content.cta.href}
@@ -159,7 +159,7 @@ export function Block_7({ data = {} }) {
                     {content.cta.label}
                   </Button>
                 </div>
-              )}
+              )} */}
             </div>
 
             {/* Visual */}

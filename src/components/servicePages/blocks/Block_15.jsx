@@ -39,7 +39,7 @@ export function Block_15({ data = {} }) {
                 </p>
                 {contact.cta?.label && (
                   <Button
-                    href={contact.cta.href}
+                    href="/contact-us?type=schedule"
                     variant="default"
                     pill
                     fullWidth
@@ -76,7 +76,7 @@ export function Block_15({ data = {} }) {
                       onClick={() => setOpenIndex(isOpen ? -1 : index)}
                       className="flex w-full cursor-pointer items-center justify-between gap-4 text-start focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
                     >
-                      <span className="card-title">{faq.question}</span>
+                      <span className="text-lg">{faq.question}</span>
                       <span
                         className={`flex size-8 shrink-0 items-center justify-center rounded-full transition-colors duration-200 ${
                           isOpen

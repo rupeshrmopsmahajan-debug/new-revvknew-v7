@@ -189,6 +189,7 @@
     transform: rotate(360deg);
   }
 }
+
 @keyframes ui-btn-shine {
   to {
     transform: translateX(100%);

@@ -15,6 +15,9 @@ import {
   IconShare,
   IconStack2,
   IconTrendingUp,
+  IconBuildingFactory2,
+  IconBuildingSkyscraper,
+  IconHeartHandshake,
 } from '@tabler/icons-react';
 
 import { Link } from '@/features/i18n/navigation';
@@ -34,6 +37,9 @@ const ICONS = {
   calendarCheck: IconCalendarCheck,
   fileText: IconFileText,
   cashBanknote: IconCashBanknote,
+  building: IconBuildingSkyscraper,
+  factory: IconBuildingFactory2,
+  heartHandshake: IconHeartHandshake,
 };
 
 // Heading, or an invisible spacer (shown from `spacer`'s breakpoint) so columns stay aligned.

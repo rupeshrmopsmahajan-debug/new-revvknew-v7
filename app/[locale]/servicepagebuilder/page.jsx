@@ -4,10 +4,8 @@ import { Loader } from '@/components/ui/Loader';
 
 export default function ServiceBuilderPage() {
   return (
-    <main className="content-container section-padding">
-      <Suspense fallback={<Loader />}>
-        <ServiceBuilder />
-      </Suspense>
-    </main>
+    <Suspense fallback={<Loader />}>
+      <ServiceBuilder />
+    </Suspense>
   );
 }

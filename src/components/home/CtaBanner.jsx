@@ -121,12 +121,18 @@ export async function CtaBanner() {
           className="relative isolate flex min-h-136 flex-col justify-start overflow-hidden rounded-2xl px-5 pt-8 pb-72 text-primary-foreground shadow-xl sm:min-h-152 sm:px-8 sm:pt-10 sm:pb-80 md:min-h-104 md:justify-center md:py-10 md:pl-10 lg:min-h-120 lg:p-14"
         >
           {/* Soft rings behind the photo */}
-          <div aria-hidden="true" className="pointer-events-none absolute -right-24 -bottom-40 -z-10 size-112 rounded-full border border-white/15 md:-bottom-32 md:size-136">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-24 -bottom-40 -z-10 size-112 rounded-full border border-white/15 md:-bottom-32 md:size-136"
+          >
             <div className="absolute inset-12 rounded-full border border-white/20 bg-white/5" />
           </div>
 
           {/* Photo */}
-          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-68 sm:h-76 md:top-4 md:right-2 md:left-auto md:h-auto md:w-[47%] lg:right-8">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-68 sm:h-76 md:top-4 md:right-2 md:left-auto md:h-auto md:w-[47%] lg:right-8"
+          >
             <Image
               src="/images/cta/cta-woman.webp"
               alt=""
@@ -148,7 +154,7 @@ export async function CtaBanner() {
               {t('text')}
             </p>
 
-            <div className="mt-7 flex   items-stretch gap-2  sm:items-center sm:gap-6">
+            <div className="mt-7 flex items-stretch gap-2 sm:items-center sm:gap-6">
               <Button
                 href={t('ctaHref')}
                 variant="secondary"
@@ -167,8 +173,8 @@ export async function CtaBanner() {
                     label={
                       stat ? (
                         <span className="text-primary-soft">
-                          <strong className="text-lg font-medium">{stat.value}</strong>{' '}
-                          {stat.label}.
+                          <strong className="text-lg font-medium">{stat.value}</strong> {stat.label}
+                          .
                         </span>
                       ) : null
                     }

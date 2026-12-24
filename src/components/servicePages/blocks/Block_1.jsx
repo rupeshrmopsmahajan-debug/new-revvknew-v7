@@ -344,7 +344,7 @@ export function Block_1({ data = {} }) {
               className="rise flex flex-col gap-3 sm:flex-row sm:flex-wrap"
               style={{ '--d': '300ms' }}
             >
-              {primaryCta?.label && (
+              {/* {primaryCta?.label && (
                 <Button
                   href={primaryCta.href}
                   variant="default"
@@ -355,11 +355,11 @@ export function Block_1({ data = {} }) {
                 >
                   {primaryCta.label}
                 </Button>
-              )}
+              )} */}
               {secondaryCta?.label && (
                 <Button
                   href={secondaryCta.href}
-                  variant="outline"
+                  variant="secondary"
                   size="lg"
                   pill
                   fullWidth

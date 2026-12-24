@@ -29,7 +29,7 @@ export async function POST(request, { params }) {
     ]);
     return reply({ success: true }, 201);
   } catch (error) {
-    if (error.code === 'P2002') return reply({ success: true }); // already signed up
+    if (error.code === 'P2002') return reply({ success: true });
     console.error(error);
     return reply({ success: false, message: 'Something went wrong' }, 500);
   }

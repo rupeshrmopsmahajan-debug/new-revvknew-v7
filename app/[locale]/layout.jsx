@@ -12,7 +12,7 @@ import { Header } from '@/components/layout/header/Header';
 import { CookieConsentProvider } from '@/features/cookie/CookieConsentProvider';
 import { Intercom } from '@/features/intercom/Intercom';
 import SitePopup from '@/features/popup/SitePopup';
-import LenisScroll from '@/components/ui/LenisScroll';
+// import LenisScroll from '@/components/ui/LenisScroll';
 
 const switzer = localFont({
   src: '../../public/fonts/switzer/Switzer-Regular.woff2',
@@ -25,14 +25,6 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-// export async function generateMetadata() {
-//   const locale = await rootParams.locale();
-//   const t = await getTranslations({ locale, namespace: 'Meta' });
-//   return {
-//     title: { default: t('title'), template: '%s | Revvknew' },
-//     description: t('description'),
-//   };
-// }
 export const metadata = {
   title: 'Revvknew Media',
   description:
@@ -62,7 +54,7 @@ export default async function RootLayout({ children }) {
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider messages={{ Error: messages.Error }}>
           <Providers>
-            <LenisScroll />
+            {/* <LenisScroll /> */}
             <a
               href="#main-content"
               className="sr-only rounded-md bg-primary px-4 py-2 text-primary-foreground focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100"

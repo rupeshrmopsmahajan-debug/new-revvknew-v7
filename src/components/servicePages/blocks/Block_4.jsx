@@ -57,7 +57,7 @@ export function Block_4({ data = {} }) {
                   </span>
                   <h3 className="card-title">{title}</h3>
                   <p className="card-text mt-2 flex-1">{paragraph}</p>
-                  {cta?.label && (
+                  {/* {cta?.label && (
                     <Button
                       href={cta.href}
                       variant="link"
@@ -68,7 +68,7 @@ export function Block_4({ data = {} }) {
                     >
                       {cta.label}
                     </Button>
-                  )}
+                  )} */}
                 </li>
               );
             })}

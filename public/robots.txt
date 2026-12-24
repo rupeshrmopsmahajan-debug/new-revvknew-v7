@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+
+ 
+User-agent: GPTBot,ChatGPT-User,ClaudeBot,Google-Extended,PerplexityBot
+Allow: /
+
+ 
+Host: https://revvknewmediatech.com
+    

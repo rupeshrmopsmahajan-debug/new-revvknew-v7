@@ -6,7 +6,6 @@ const esc = (v) =>
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;');
 
-// Builds a simple text email + a minimal HTML version of the same text
 function build(subject, headline, fields = []) {
   const lines = fields.map(([label, value]) => `${label}: ${value ?? '—'}`);
   const text = [headline, '', ...lines].join('\n');

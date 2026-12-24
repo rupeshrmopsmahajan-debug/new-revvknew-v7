@@ -1,6 +1,6 @@
-import { IconArrowUpRight } from '@tabler/icons-react';
+// import { IconArrowUpRight } from '@tabler/icons-react';
 
-import { Button } from '@/components/ui/Button';
+// import { Button } from '@/components/ui/Button';
 import { RevealImage } from '@/components/ui/RevealImage';
 
 export function Block_14({ data = {} }) {
@@ -74,7 +74,7 @@ export function Block_14({ data = {} }) {
                     {text && <p className="card-text mt-2">{text}</p>}
                   </div>
 
-                  {cta?.label && (
+                  {/* {cta?.label && (
                     <div className="mt-6">
                       <Button
                         href={cta.href}
@@ -87,7 +87,7 @@ export function Block_14({ data = {} }) {
                         {cta.label}
                       </Button>
                     </div>
-                  )}
+                  )} */}
                 </div>
               )}
             </div>

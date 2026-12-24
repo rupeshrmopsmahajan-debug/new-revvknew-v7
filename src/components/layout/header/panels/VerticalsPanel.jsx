@@ -45,8 +45,13 @@ export default function VerticalsPanel() {
           <div>
             <Eyebrow spacer="@xl:block">{platformTitle}</Eyebrow>
             <ul className="space-y-0.5">
-              {platform.map((item) => (
+              {/* {platform.map((item) => (
                 <li key={item.href}>
+                  <PanelItem {...item} />
+                </li>
+              ))} */}
+              {platform.map(({ key, ...item }) => (
+                <li key={key}>
                   <PanelItem {...item} />
                 </li>
               ))}

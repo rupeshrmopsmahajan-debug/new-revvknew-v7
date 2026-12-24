@@ -35,7 +35,7 @@ export async function HeroSection() {
       <div className="grid grid-cols-1 md:min-h-screen md:grid-cols-12">
         <div className="relative h-88 w-full sm:h-96 md:col-span-6 md:h-auto">
           <RevealImage
-            src="/images/media-kit/media-kit-hero.webp"
+            src="/images/home/approach/our-team-discussing-b2b-marketing-strategy.webp"
             alt=""
             fill
             priority

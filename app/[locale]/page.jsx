@@ -31,18 +31,3 @@ export default function Home() {
     </>
   );
 }
-
-// #	Section	Question it answers
-// 1	Hero	What is this?
-// 2	Expertise	What do you do, and for which industries?
-// 3	Solutions	Is this for someone like me?
-// 4	Approach	How does it work?
-// 5	Impact	Can I trust the results? (numbers)
-// 6	Markets	How far does your reach go?
-// 7	MediaNetwork	What platforms do you own?
-// 8	MediaProperties	(same topic, so keep it right next to #7)
-// 9	Insights	Do you know your field? (articles)
-// 10	Perspectives	(same topic, so keep it next to #9)
-// 11	Philosophy	What do you believe? (a visual break)
-// 12	Faq	What are my remaining doubts?
-// 13	CtaBanner	Ready to talk?

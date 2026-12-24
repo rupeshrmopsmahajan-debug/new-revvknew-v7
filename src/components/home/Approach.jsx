@@ -16,6 +16,7 @@ function Photo({ src, alt, className = '' }) {
         fill
         sizes="(min-width: 1280px) 280px, (min-width: 768px) 22vw, 45vw"
         className="object-cover"
+        unoptimized={true}
       />
       {/* </Reveal> */}
     </div>
@@ -77,17 +78,17 @@ export async function Approach() {
             ))}
           </dl>
 
-          <div className="grid grid-cols-2 items-end gap-3 sm:gap-4">
+          <div className="grid grid-cols-1 items-end gap-3 sm:gap-4">
             <Photo
               src={t('images.dashboard.src')}
               alt={t('images.dashboard.alt')}
-              className="aspect-4/5"
+              className="aspect-video"
             />
-            <Photo
+            {/* <Photo
               src={t('images.planning.src')}
               alt={t('images.planning.alt')}
               className="aspect-square"
-            />
+            /> */}
           </div>
 
           <ol className="divide-y divide-border border-y border-border">

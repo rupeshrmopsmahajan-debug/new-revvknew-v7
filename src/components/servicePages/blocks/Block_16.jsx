@@ -57,7 +57,7 @@ export function Block_16({ data = {} }) {
 
           {/* Image (optional separate dark version) */}
           {image?.src && (
-            <div className="overflow-hidden rounded-xl bg-muted">
+            <div className="overflow-hidden rounded-xl">
               <RevealImage
                 effect="aperture"
                 src={image.src}

@@ -41,7 +41,7 @@ export default function ExpertisePanel() {
 
         <div className="panel-footer">
           <Button
-            href="/expertise"
+            href="/contact-us"
             variant="outline"
             rightIcon={<IconArrowRight />}
             iconMotion="arrow"
@@ -49,7 +49,7 @@ export default function ExpertisePanel() {
             {buttons.browseAllFeatures}
           </Button>
 
-          <ExternalLink href="/blogs">{buttons.buildingNext}</ExternalLink>
+          <ExternalLink href="/our-studio">{buttons.buildingNext}</ExternalLink>
         </div>
       </div>
 

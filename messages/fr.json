@@ -102,7 +102,7 @@
             },
             {
               "label": "Paid Social",
-              "href": "/expertise/paid-social-optimization"
+              "href": "/methodologies/paid-social-optimization"
             },
             {
               "label": "Programmatic Display",
@@ -149,8 +149,8 @@
         }
       ],
       "buttons": {
-        "browseAllFeatures": "Explore our expertise",
-        "buildingNext": "Where B2B growth is heading",
+        "browseAllFeatures": "Build What's Next",
+        "buildingNext": "The Revvknew Studio",
         "tryItOut": "Get in touch"
       },
       "media": {
@@ -182,7 +182,7 @@
         {
           "label": "Strategic Whitepapers",
           "description": "In-depth analysis. Actionable business guidance.",
-          "href": "/resources/whitepapers"
+          "href": "/resources/whitepaper"
         },
         {
           "label": "ROI & Value Tools",
@@ -200,14 +200,14 @@
         {
           "title": "Enterprise Financial",
           "description": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows.",
-          "href": "/casestudies/north-american-financial-services-provider-increases-engagement-by-51-through-automated-engagement-workflows",
-          "image": "/header/enterprise-financial.webp",
+          "href": "/resources/casestudies/north-american-financial-services-provider-increases-audience-engagement-by-51percent-through-automated-engagement-workflows",
+          "image": "/header/north-american-financial-services-provider-increases-audience-engagement-by-51-through-automated-engagement-workflows.webp",
           "imageAlt": "North American Financial Services Provider Increases Engagement by +51% Through Automated Engagement Workflows."
         },
         {
           "title": "Asia-Pacific Healthcare",
           "description": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy.",
-          "href": "/casestudies/asia-pacific-healthcare-organization-improves-lead-conversion-by-34-through-funnel-aligned-video-strategy",
+          "href": "/resources/casestudies/asia-pacific-healthcare-organization-improves-lead-conversion-by-34percent-through-a-funnel-aligned-video-strategy",
           "image": "/header/asia-pacific-healthcare.webp",
           "imageAlt": "Organization Improves Lead Conversion by +34% Through Funnel-Aligned Video Strategy."
         }
@@ -221,14 +221,14 @@
             {
               "key": "videoIntentSequencing",
               "label": "Video Intent Sequencing",
-              "description": "Turn viewers into verified leads via YouTube.",
+              "description": "Drive leads through YouTube.",
               "icon": "helpCircle",
               "href": "/methodologies/video-intent-sequencing"
             },
             {
               "key": "paidSocialOptimization",
               "label": "Paid Social Optimization",
-              "description": "Lower cost-per-lead with intent-based targeting.",
+              "description": "Optimize CPL with intent data.",
               "icon": "gripVertical",
               "href": "/methodologies/paid-social-optimization"
             },
@@ -254,21 +254,21 @@
             {
               "key": "inMarketMQLConversion",
               "label": "In-Market MQL Conversion",
-              "description": "Find in-market buyers early and convert to MQLs.",
+              "description": "Capture early-stage buyer intent.",
               "icon": "stack2",
               "href": "/methodologies/in-market-mql-conversion"
             },
             {
               "key": "banttoSQLTransition",
               "label": "BANT-to-SQL Transition",
-              "description": "Turn verified buyers into sales-accepted leads.",
+              "description": "Generate sales-ready opportunities.",
               "icon": "code",
               "href": "/methodologies/bant-to-sql-transition"
             },
             {
               "key": "abmAccountExpansion",
               "label": "ABM Account Expansion",
-              "description": "Grow enterprise accounts with intent and outreach.",
+              "description": "Convert intent into account growth.",
               "icon": "trendingUp",
               "href": "/methodologies/abm-account-expansion"
             },
@@ -282,7 +282,7 @@
             {
               "key": "globalMarketHarmonization",
               "label": "Global Market Harmonization",
-              "description": "Coordinate campaigns across regions and languages.",
+              "description": "Reach buyers across regions.",
               "icon": "components",
               "href": "/methodologies/global-market-harmonization"
             }
@@ -294,14 +294,14 @@
             {
               "key": "about",
               "label": "Behind the signal",
-              "description": "Meet the team building the future of buyer intelligence",
+              "description": "Building the future of buyer insights.",
               "icon": "list",
               "href": "/our-studio"
             },
             {
               "key": "contact",
               "label": "Drop us a line",
-              "description": "Questions, demos, or partnerships; we're here to help",
+              "description": "Let's connect and collaborate.",
               "icon": "chevronRight",
               "href": "/contact-us"
             }
@@ -311,8 +311,8 @@
       "media": {
         "image": "/header/building-smarter-b2b-growth-through-data-content-and-ai.webp",
         "imageAlt": "banner",
-        "title": "Cutting internal lead processing expenditure workflows by 52%.",
-        "href": "/casestudies/north-american-financial-institution-optimization"
+        "title": "",
+        "href": ""
       }
     },
     "Verticals": {
@@ -347,20 +347,27 @@
           "href": "/verticals/retail-and-consumer-goods"
         }
       ],
+
       "platform": [
         {
+          "key": "realestate",
           "label": "Real Estate & Infrastructure",
           "description": "Markets move fast. Your data should too.",
+          "icon": "building",
           "href": "/verticals/real-estate-and-infrastructure"
         },
         {
+          "key": "manufacturing",
           "label": "Manufacturing & Industrials",
           "description": "Multi-market complexity handled at scale.",
+          "icon": "factory",
           "href": "/verticals/manufacturing-and-industrials"
         },
         {
+          "key": "publicphil",
           "label": "Public & Philanthropic",
           "description": "Long decision cycles require precision and timing.",
+          "icon": "heartHandshake",
           "href": "/verticals/public-and-philanthropic"
         }
       ],
@@ -376,14 +383,14 @@
           "description": "North American Financial Institution Optimization",
           "image": "/header/enterprise-financial-2.webp",
           "imageAlt": "North American Financial Institution Optimization",
-          "href": "/casestudies/north-american-financial-institution-optimization"
+          "href": "/resources/casestudies/52percent-reduction-in-internal-lead-processing-costs-for-a-north-american-financial-institution"
         },
         {
           "title": "Enterprise IT",
           "description": "RegTech Company Increases SQL Growth by +210% Through ABM.",
-          "image": "/header/enterprise-it.webp",
+          "image": "/header/regtech-company-increases-sales-qualified-leads-by-210-through-account-based-marketing.webp",
           "imageAlt": "RegTech Company Increases SQL Growth by +210% Through ABM.",
-          "href": "/casestudies/regtech-company-increases-sql-growth-by-210-through-abm"
+          "href": "/resources/casestudies/regtech-company-increases-sales-qualified-leads-by-210percent-through-account-based-marketing"
         }
       ]
     }
@@ -469,7 +476,7 @@
           },
           "fintechFinancialServices": {
             "label": "FinTech & Financial Services",
-            "href": "/verticals/finTech-and-financial-services"
+            "href": "/verticals/fintech-and-financial-services"
           },
           "lifeSciencesHealthcare": {
             "label": "Life Sciences & Healthcare",
@@ -485,7 +492,7 @@
           },
           "publicandPhianthropic": {
             "label": "Public & Philanthropic",
-            "href": "/verticals/public-philanthropic"
+            "href": "/verticals/public-and-philanthropic"
           }
         }
       },
@@ -498,15 +505,15 @@
           },
           "clientSuccessStories": {
             "label": "Client Success Stories",
-            "href": "/casestudies/north-american-financial-institution-optimization"
+            "href": "/resources/casestudies"
           },
           "industryBlogs": {
             "label": "Industry Blogs",
-            "href": "/blogs"
+            "href": "/resources/blog"
           },
           "researchReports": {
             "label": "Research Reports",
-            "href": "/research"
+            "href": "/resources/research"
           },
           "roiValueTools": {
             "label": "ROI & Value Tools",
@@ -644,7 +651,7 @@
     "hero": {
       "title": "Privacy Policy",
       "subtitle": "What we collect, why we collect it, and how you stay in control of it.",
-      "updated": "Last updated: 10 December 2026"
+      "updated": "Last updated: 24th December, 2026"
     },
     "breadcrumb": {
       "home": "Home",
@@ -703,9 +710,7 @@
       {
         "id": "how-we-use-information",
         "title": "How we use your information",
-        "paragraphs": [
-          "We use the information we collect to:"
-        ],
+        "paragraphs": ["We use the information we collect to:"],
         "items": [
           {
             "title": "Provide our services:",
@@ -780,9 +785,7 @@
       {
         "id": "your-rights",
         "title": "Your rights and choices",
-        "paragraphs": [
-          "Depending on where you live, you may have the right to:"
-        ],
+        "paragraphs": ["Depending on where you live, you may have the right to:"],
         "items": [
           {
             "title": "Access:",
@@ -851,7 +854,7 @@
     "hero": {
       "title": "Cookie Policy",
       "subtitle": "What we store in your browser, why, and how to change your mind.",
-      "updated": "Last updated: 10 December 2026"
+      "updated": "Last updated: 24th December, 2026"
     },
     "breadcrumb": {
       "home": "Home",
@@ -881,9 +884,7 @@
       {
         "id": "why-we-use-cookies",
         "title": "Why we use cookies",
-        "paragraphs": [
-          "We use cookies to:"
-        ],
+        "paragraphs": ["We use cookies to:"],
         "items": [
           {
             "title": "Keep the website working:",
@@ -1012,29 +1013,29 @@
       "assets": "Global offices"
     },
     "security": {
-      "heading": "Compliance and trust",
+      "heading": "Working with Revvknew",
       "items": {
         "soc2": {
-          "title": "GDPR compliance",
-          "description": "Operations aligned with European Union data protection standards."
+          "title": "Industry expertise",
+          "description": "Insights shaped by experience across diverse markets."
         },
         "oauth": {
-          "title": "CCPA compliance",
-          "description": "Respecting privacy rights for California residents."
+          "title": "Connected execution",
+          "description": "Aligned teams, channels, and campaigns."
         },
         "audit": {
-          "title": "CASL and ACMA compliance",
-          "description": "Following Canadian and Australian marketing regulations."
+          "title": "Strategic approach",
+          "description": "Every initiative driven by clear business goals."
         },
         "sso": {
-          "title": "Strict opt-in methods",
-          "description": "Regular security audits and robust data hygiene protocols."
+          "title": "Trusted partnership",
+          "description": "Transparent communication and consistent delivery."
         }
       }
     },
     "links": {
-      "existing": "Existing customer or support question? <support>Support</support>",
-      "exploring": "Just exploring?"
+      "existing": "Welcome to Revvknew Media.",
+      "exploring": "Let's grow together."
     },
     "flip": {
       "title": "Let's talk",
@@ -1191,37 +1192,37 @@
         "enterprise": {
           "quote": "The media kit gave our procurement team everything needed in one download, with no back and forth.",
           "name": "Nadia Chen",
-          "role": "Marketing Director, Northstar"
+          "role": "Marketing Director"
         },
         "publisher": {
           "quote": "Clear program details and flexible terms made the partnership easy to approve.",
           "name": "Ethan Brooks",
-          "role": "Partnerships Lead, Clear Press"
+          "role": "Partnerships Lead"
         },
         "agency": {
           "quote": "Our clients receive consistent assets and a clear process every time we work together.",
           "name": "Hana Sato",
-          "role": "Director, Kumo Agency"
+          "role": "Director"
         },
         "leadgen": {
           "quote": "The sponsorship details were clear from the start, so we could plan with confidence.",
           "name": "Martin Keller",
-          "role": "Demand Gen Manager, Labworks"
+          "role": "Demand Generation Manager"
         },
         "events": {
           "quote": "Fast replies, accurate numbers and a team that follows through on every commitment.",
           "name": "Anika Rao",
-          "role": "Event Marketing, Orbit Labs"
+          "role": "Event Marketing"
         },
         "reporting": {
           "quote": "Reporting is transparent and easy to share with leadership across our organization.",
           "name": "James Porter",
-          "role": "VP Growth, Boxline"
+          "role": "VP Growth"
         },
         "partner": {
           "quote": "Working with this team has been one of our strongest partnerships. The audience quality and communication stand out year after year.",
           "name": "Elena Rossi",
-          "role": "CMO, Spectrum"
+          "role": "CMO"
         }
       }
     }
@@ -1235,12 +1236,7 @@
       "primary_href": "/contact-us",
       "secondary_label": "How we work",
       "secondary_href": "#workflow",
-      "pillars": [
-        "Data",
-        "Strategy",
-        "Activation",
-        "Analytics"
-      ],
+      "pillars": ["Data", "Strategy", "Activation", "Analytics"],
       "image": "/images/studio/where-strategy-meets-execution-revenue-follows.webp",
       "image_alt": "The Revvknew team collaborating around laptops in a bright studio"
     },
@@ -1380,8 +1376,8 @@
           "headline": "SaaS demand program",
           "quote": "The program brought us in front of buyers we had not reached before. Our team now has a steady flow of conversations with the right accounts.",
           "name": "Software & SaaS",
-          "role": "VP Marketing",
-          "image": "/images/studio/european-enterprise-it-consultancy-improves-pipeline-opportunity-growth-by-plus36-three.webp",
+          "role": "",
+          "image": "/images/studio/saas-demand-program.webp",
           "icon": "IconCloudComputing",
           "metrics": [
             {
@@ -1401,8 +1397,8 @@
           "headline": "Healthcare engagement campaign",
           "quote": "Our content finally reached the people who make decisions. The team's understanding of healthcare audiences made a real difference.",
           "name": "Healthcare & Life Sciences",
-          "role": "Director of Marketing",
-          "image": "/images/studio/european-enterprise-software-group-improves-mql-qualification-speed-by-29-three.webp",
+          "role": "",
+          "image": "/images/studio/healthcare-engagement-campaign.webp",
           "icon": "IconHeartbeat",
           "metrics": [
             {
@@ -1421,9 +1417,9 @@
           "id": 3,
           "headline": "Financial services pipeline",
           "quote": "We asked for qualified conversations and that is what we got. The appointments were relevant, and our advisors could act on them immediately.",
-          "name": "Laura Bennett",
-          "role": "Head of Growth",
-          "image": "/images/studio/european-technology-leader-increases-sales-acceptance-rate-from-8-to-68-through-banttosql-scoring-onejpg.webp",
+          "name": "FinTech & Financial Services ",
+          "role": "",
+          "image": "/images/studio/financial-services-pipeline.webp",
           "icon": "IconBuildingBank",
           "metrics": [
             {
@@ -1510,30 +1506,21 @@
           "href": "#client-success-stories",
           "title": "Built on Your Data, Not Guesswork",
           "description": "We study your market, your audience, and your competitive landscape first, so every campaign decision is grounded in evidence.",
-          "tags": [
-            "Market Research",
-            "Audience Mapping"
-          ]
+          "tags": ["Market Research", "Audience Mapping"]
         },
         "financialServices": {
           "image": "/images/home/expertise/austin-distel-mpn7xjkq-ns-unsplash.webp",
           "href": "#client-success-stories",
           "title": "One Team, Full-Funnel Coverage",
           "description": "Strategy, creative, activation, and qualification sit with one team, so nothing gets lost between planning and delivery.",
-          "tags": [
-            "Campaign Strategy",
-            "Multi-Channel Execution"
-          ]
+          "tags": ["Campaign Strategy", "Multi-Channel Execution"]
         },
         "healthcare": {
           "image": "/images/home/expertise/brooke-cagle-g1kr4ozfoac-unsplash.webp",
           "href": "#client-success-stories",
           "title": "Accountable From Day One",
           "description": "Clear qualification criteria, agreed reporting, and a lead replacement commitment mean you always know what you're getting.",
-          "tags": [
-            "Quality Assurance",
-            "Performance Commitment "
-          ]
+          "tags": ["Quality Assurance", "Performance Commitment "]
         }
       }
     },
@@ -1550,12 +1537,12 @@
           "alt": "Our team discussing B2B marketing strategy"
         },
         "dashboard": {
-          "src": "/images/home/approach/user-banner-1.webp",
+          "src": "/images/home/approach/modern-marketing-portrait-infographic.png",
           "alt": "Marketing intelligence and campaign performance dashboard"
         },
         "planning": {
-          "src": "/images/home/approach/user-banner-2.webp",
-          "alt": "A marketing team planning content and campaign messaging"
+          "src": "",
+          "alt": ""
         },
         "banner": {
           "src": "/images/home/approach/15-demand-generation-statistics.webp",
@@ -1570,8 +1557,8 @@
           "label": "Average engagement rate achieved"
         },
         "conversations": {
-          "value": "30+",
-          "label": "Decision-maker meetings arranged"
+          "value": "96K+",
+          "label": "Qualified leads generated monthly"
         },
         "timeline": {
           "value": "14 days",
@@ -1761,7 +1748,7 @@
       "cta": "Explore Insights",
       "cards": {
         "buyerIntent": {
-          "image": "/images/home/insights/understanding-b2b-buyer-intent.webp",
+          "image": "/images/home/insights/resource-library.webp",
           "imageAlt": "Marketing professionals exploring B2B buyer intelligence",
           "link": "/resources",
           "tag": "Resource Library",
@@ -1769,9 +1756,9 @@
           "subtitle": "Browse our full collection of practical resources built for enterprise marketing teams; from campaign planning to data quality and beyond."
         },
         "aiMarketing": {
-          "image": "/images/home/insights/ai-in-modern-b2b-marketing.webp",
+          "image": "/images/home/insights/whitepapers.webp",
           "imageAlt": "Marketing professional exploring AI-powered marketing",
-          "link": "/resources/whitepapers",
+          "link": "/resources/whitepaper",
           "tag": "Whitepapers",
           "title": "In-Depth Research",
           "subtitle": "Original whitepapers on buyer behaviour, demand generation, and market trends; written to help your team make informed decisions."
@@ -1995,37 +1982,32 @@
       "eyebrow": "FAQ",
       "title": "Common Inquiries & Operational Insights",
       "lead": "Can't find the answer you need? Our global support team is available 24/7.",
-      "stillHaveQuestion": "Still have a question? Talk to <link>our team</link>.",
+      "stillHaveQuestion": "Still have a question? <link>Talk to our team</link>.",
       "items": [
         {
           "question": "How quickly can a campaign be deployed?",
           "answer": "Standard deployment typically occurs within 5–7 business days post-onboarding. For time-sensitive requirements, our Accelerated Path allows for a 48-hour launch, provided creative assets and targeting parameters are pre-validated.",
-          "img": "/images/home/faq/01-deployment.svg"
+          "img": "/images/home/faq/faq1.webp"
         },
         {
           "question": "Which sectors do you specialize in?",
           "answer": "We maintain deep vertical expertise across 12+ primary industries, including Enterprise Tech, FinTech, Life Sciences, and Industrials. Each campaign is managed by a team with specific experience in your sector’s regulatory and commercial landscape.",
-          "img": "/images/home/faq/02-sectors.svg"
+          "img": "/images/home/faq/faq2.webp"
         },
         {
           "question": "Are there minimum spend thresholds?",
           "answer": "We prioritize partnership scalability. We offer flexible, performance-based pricing models with no mandatory minimum spend or hidden setup fees, allowing you to scale as you see results.",
-          "img": "/images/home/faq/03-no-minimum.svg"
-        },
-        {
-          "question": "How do you handle global data governance?",
-          "answer": "Security is non-negotiable. We are fully compliant with GDPR, CCPA, CASL, and ACMA. Our operations undergo regular audits to ensure we exceed global data protection and privacy standards.",
-          "img": "/images/home/faq/04-data-governance.svg"
+          "img": "/images/home/faq/faq3.webp"
         },
         {
           "question": "What is your lead replacement protocol?",
           "answer": "We stand by our data. Any lead that does not strictly adhere to your agreed-upon qualification criteria is replaced immediately, no questions asked. We guarantee verified quality, not just volume.",
-          "img": "/images/home/faq/05-lead-replacement.svg"
+          "img": "/images/home/faq/faq4.webp"
         },
         {
           "question": "Does your platform integrate with our existing CRM?",
           "answer": "Yes. Our platform is API-first, allowing for seamless, real-time synchronization with Salesforce, HubSpot, Marketo, Pardot, and 50+ other leading MarTech ecosystems.",
-          "img": "/images/home/faq/06-crm-integration.svg"
+          "img": "/images/home/faq/faq5.webp"
         }
       ]
     },

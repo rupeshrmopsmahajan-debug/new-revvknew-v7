@@ -1,6 +1,6 @@
-import { IconArrowRight, IconCheck } from '@tabler/icons-react';
+import { IconCheck } from '@tabler/icons-react';
 
-import { Button } from '@/components/ui/Button';
+// import { Button } from '@/components/ui/Button';
 import { RevealImage } from '@/components/ui/RevealImage';
 
 export function Block_5({ data = {} }) {
@@ -13,7 +13,7 @@ export function Block_5({ data = {} }) {
           {/* Image column (second on mobile, first on desktop) */}
           {image?.src && (
             <div className="order-2 lg:order-1 lg:col-span-6">
-              <div className="overflow-hidden rounded-xl bg-card">
+              <div className="overflow-hidden rounded-xl">
                 <RevealImage
                   effect="aperture"
                   src={image.src}
@@ -63,7 +63,7 @@ export function Block_5({ data = {} }) {
               </ul>
             )}
 
-            {cta?.label && (
+            {/* {cta?.label && (
               <div className="rise flex justify-center lg:justify-start" style={{ '--d': '400ms' }}>
                 <Button
                   href={cta.href}
@@ -75,7 +75,7 @@ export function Block_5({ data = {} }) {
                   {cta.label}
                 </Button>
               </div>
-            )}
+            )} */}
           </div>
         </div>
       </div>

@@ -98,7 +98,7 @@ async function ResourceContent({ params }) {
           {resource.excerpt && <p className="section-lead mt-5">{resource.excerpt}</p>}
 
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
-            {resource.author && (
+            {/* {resource.author && (
               <div className="flex items-center gap-3">
                 <AuthorAvatar author={resource.author} className="size-11" />
                 <div className="text-sm leading-tight">
@@ -108,7 +108,7 @@ async function ResourceContent({ params }) {
                   )}
                 </div>
               </div>
-            )}
+            )} */}
 
             <p className="text-sm text-muted-foreground">
               <time dateTime={resource.publishedAt ?? undefined}>
@@ -210,10 +210,6 @@ async function ResourceContent({ params }) {
             <TableOfContents items={headings} variant="sidebar" />
           </aside>
         </div>
-
-        {/* <div className="mt-20">
-          <AdBanner />
-        </div> */}
 
         {related.length > 0 && (
           <section aria-labelledby="related-title" className="mt-20">
